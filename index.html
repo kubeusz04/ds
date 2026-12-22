@@ -1316,6 +1316,21 @@ html:lang(ko){--body:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-s
 .intro .apk12 small{font-size:14px;color:#504b4b;text-transform:none}
 .intro .apk12:focus-visible{outline:2px solid var(--red);outline-offset:1px}
 :lang(ko) .intro .apk12{font-size:16px}
+#newSave15{position:fixed;left:50%;transform:translateX(-50%);top:max(58px,env(safe-area-inset-top));width:max-content;max-width:92vw;z-index:90}
+#newSave15 .cloud15{margin:0;background:#fffdf6;box-shadow:3px 3px var(--ink);border:2px solid;padding:9px}
+.cloud15{display:flex;align-items:center;justify-content:center;gap:7px;min-height:36px;font:700 16px/1.18 var(--label);padding:4px 8px;color:#332f2c;background:#f8f6f1;border:1px solid #cdc5ba;margin:6px auto 10px}
+.cloud15 svg{flex:none;color:#146047}
+.cloud15[data-state=wait] svg,.cloud15[data-state=pending] svg{color:#925007}
+.cloud15:is([data-state=conflict],[data-state=offline],[data-state=new],[data-state=full]){border-color:var(--red);color:var(--red)}
+.cloud15:is([data-state=conflict],[data-state=offline],[data-state=new],[data-state=full]) svg{color:inherit}
+.cloud15:hover{outline:2px solid currentColor}
+.intro .identity14:has(+.cloud15){margin-bottom:0}
+.intro .cloud15{margin-top:0}
+.branch15{background:#fffcf5;border:2px solid var(--ink);box-shadow:3px 3px var(--ink);margin:14px 0;padding:12px}
+.branch15 p{margin:4px 0}.branch15 strong{font:700 21px var(--label)}
+.branch15>div{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.branch15 .btn{width:auto;font-size:19px;min-height:44px;margin:6px 0;padding:8px 18px}
+.duoNote15{display:block;font:600 16px/1.25 var(--label);padding:6px 0}
 .identity14{width:min(90%,420px);display:flex;align-items:center;justify-content:center;gap:14px;margin:6px auto 10px}
 .identity14 .plain,.tools14 button,.cabinet14 button:not(.row14),.welcome14 button,.friends12 [data-do=cab14]:not(.tabs14 button){display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px}
 .identity14 .plain{margin:0;padding:3px 0;max-width:52%;overflow-wrap:anywhere;line-height:1.04}
@@ -1385,6 +1400,7 @@ html:lang(ko){--body:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-s
 <symbol id="back13" viewBox="0 0 24 24"><path d="M4 12h16M11 5l-7 7 7 7"/></symbol>
 <symbol id="help13" viewBox="0 0 24 24"><path d="M5 21h14V6H5zM3 3h18v3H3zM3 18h18v3H3zM10 10a2.1 2.1 0 1 1 3 2l-1 1m0 2h.01"/></symbol>
 <symbol id="pdf13" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6"/></symbol>
+<symbol id="cloud15" viewBox="0 0 24 24"><path d="M7 17a5 5 0 0 1-1-10 7 7 0 0 1 13 2 4.1 4.1 0 0 1-1 8M8 17l3 3 6-7"/></symbol>
 <symbol id="katana" viewBox="0 0 90 32"><path fill="currentColor" stroke="none" d="M1 29Q23 27 61 12L60 8Q18 23 1 29M57 5L63 19L66 18L60 4ZM62 7L85 0L87 5L64 12Z"/></symbol>
 <symbol id="arrow" viewBox="0 0 30 20"><path d="M1 10H28M19 2L28 10L19 18"/></symbol>
 <symbol id="up" viewBox="0 0 24 24"><path d="M3 14V21H21V14M12 16V3L6 9M12 3L18 9"/></symbol>
@@ -3589,7 +3605,7 @@ function drawOptions(){
  $('#nickname4').oninput=e=>{e.target.setCustomValidity('');p.name=e.target.value;p.manualName=true;const label=$('[data-name13="'+actor+'"]');if(label)label.textContent=displayName(p);persist();updatePaint()};
  updatePaint()
 }
-function setSlot(n){runs[actor]=choices;actor=n;choices=runs[n];persist()}
+function setSlot(n){runs[actor]=choices;actor=n;choices=runs[n];if(!tandem11&&cloud15)cloud15.prefer=vaultId15(n,trips[n],n);persist()}
 function displayPair(on){
  duo=on;$('.left4').classList.toggle('pair',on);
  $('[data-do=solo]').setAttribute('aria-pressed',String(!on));$('[data-do=together]').setAttribute('aria-pressed',String(on));updatePaint()
@@ -3792,7 +3808,7 @@ function progressLabel(){
  return p.phase==='brief'?L5("Skrócone akta","Brief dossier","요약 기록"):p.phase==='full'?L5("Otwórz akta","Open dossier","기록 열기"):choices.length?(L5("Kontynuuj ·","Continue ·","이어 하기 ·")+' ')+choices.length+'/100':L5("Stwórz postać","Create character","캐릭터 만들기")
 }
 function home(){
- restoreSolo11();switchScope14();paused=null;
+ restoreSolo11();switchScope14();paused=null;if(active15(cloud15))later15(50);
  setPage('home',('<section class="intro"><h1 tabindex="-1"><span>'+L5("Droga do","Path to","주(柱)가")+'</span> '+L5("Hashiry","Hashira","되는 길")+'</h1><p>'+L5("Sto decyzji. Jedno życie.","One hundred choices. One life.","백 번의 선택, 단 한 번의 삶.")+'</p>')+
  (choices.length?'<button data-do="edit4" class="selected4"><canvas data-mini="'+actor+'"></canvas>'+safe(displayName(faceNow()))+'</button>':'')+
  homeIdentity14()+'<button id="begin" class="btn" data-do="resume">'+icon('katana',62)+progressLabel()+icon('arrow',31)+'</button>'+titlePair11()+networkTitle11()+'<div class="fields">'+upload+(choices.length?'<button class="plain" data-do="edit4">'+icon('edit13',19)+(L5("Zmień postać","Change character","캐릭터 변경")+'</button>'):'')+('</div></section><footer class="foot">'+L5("Wydanie mangowe","Manga edition","만화판")+'</footer>'))
@@ -3955,7 +3971,7 @@ function decode(s,fallback=actor,pairMode=false){
  return {a,p:f,d:restoreTrip(o.wersja===mark||o.wersja===format11?o.podroz:null,a,o.wersja===format11?{paired:pairMode,id:f.id}:null)}
 }
 function notice(){let e=$('#notice');e.hidden=false;e.textContent=L5("Automatyczny zapis jest niedostępny. Przed wyjściem pobierz zapis do pliku.","Autosave isn’t available. Download your save before leaving.","자동 저장을 사용할 수 없습니다. 나가기 전에 저장 파일을 내려받으세요.")}
-function persist(){runs[actor]=choices;if(tandem11){if(net11)saveAvatarOnline11();else storePair11();return}try{localStorage.setItem(scope14(key)+'.'+actor,pack());localStorage.setItem(scope14(key),String(actor));$('#notice').hidden=true;if(page!=='editor'||trips[actor].path)captureSolo14(actor)}catch{notice()}}
+function persist(){runs[actor]=choices;if(tandem11){if(net11)saveAvatarOnline11();else storePair11();return}try{const raw=pack();localStorage.setItem(scope14(key)+'.'+actor,raw);localStorage.setItem(scope14(key),String(actor));$('#notice').hidden=true;if(page!=='editor'||trips[actor].path)captureSolo14(actor);queue15(raw,actor)}catch{notice()}}
 function download(){
  downloadBlob11(new Blob([pack()],{type:'application/json'}),L5("Droga-do-Hashiry-","Path-to-Hashira-","주가-되는-길-")+(tandem11?fileName13(0)+'-'+fileName13(1):fileName13(actor))+'-'+choices.length+'.json');
 }
@@ -4006,10 +4022,11 @@ function finish(){
 document.addEventListener('click',ev=>{
  const el=ev.target.closest('[data-do]');if(!el)return;let act=el.dataset.do;
  if(page==='busy'&&!['close','ok','sound','mixer','help'].includes(act))return;
+ if(act==='cloud15'){cloudAct15(el.dataset.v).catch(()=>notice());return}
  if(act==='cab14'){runSocial12(()=>cabinetAction14(el));return}
  if(networkBtn11(act,el)||clockBtn11(act,el)||action11(act,el))return;
  switch(act){
- case 'resume':choices.length?resume():enterEditor();break;
+ case 'resume':beforePlay15(()=>choices.length?resume():enterEditor());break;
  case 'proof':case 'go4':case 'png':case 'slot':case 'tab4':case 'paint':case 'shuffle':case 'restore':case 'edit4':case 'together':case 'solo':editAction(el);break;
  case 'home':home();break;
  case 'help':popup(L5("Jak grać?","How to play","게임 방법"), ('<p>'+L5("Wybierz postać i wyrusz w drogę. Odpowiadaj literami A–E lub cyframi 1–5, potem naciśnij Enter. Po potwierdzeniu decyzja trafia na stałe do dziennika.","Choose a character and set out. Select an answer with A–E or 1–5, then press Enter. Confirmed choices become permanent journal entries.","캐릭터를 고르고 여정을 시작하세요. A–E 또는 숫자 1–5로 답을 고른 뒤 Enter를 누르세요. 확정한 선택은 일지에 영구히 남습니다.")+'</p><p><b>'+L5("Mapa","Map","지도")+'</b> '+L5("śledzi trasę. Przesuń oś czasu, żeby zobaczyć wygląd i stan postaci we wcześniejszych dniach. Wybierz przebyty etap, żeby wrócić do wpisów.","tracks your route. Drag the timeline to see your appearance and condition on earlier days. Select a past stage to revisit its entries.","에서 지나온 길을 볼 수 있습니다. 시간 막대를 움직여 지난날의 모습과 상태를 확인하세요. 지나온 구간을 고르면 해당 기록을 다시 읽을 수 있습니다.")+' <b>'+L5("Postać","Character","인물")+'</b> '+L5("pokazuje 16 cech, rany, poznane formy i przygotowania. Wygląd w kreatorze nie zmienia statystyk.","shows 16 attributes, wounds, forms and preparations. Changes to your appearance never affect your stats.","화면에서 능력치 16개와 상처, 배운 형, 준비 사항을 볼 수 있습니다. 꾸미기에서 외모를 바꿔도 능력치는 바뀌지 않습니다.")+'</p><p>'+L5("Między 100 decyzjami czeka 30 krótkich postojów. Premie zadziałają automatycznie przy wskazanych decyzjach. Zmęczenie i obrażenia utrudniają walkę. Trwałe urazy zostają po odpoczynku.","There are 30 short stops between the 100 main decisions. Benefits apply automatically at the indicated decision. Fatigue and wounds make combat harder. Permanent injuries persist after rest.","100번의 주요 선택 사이에 짧은 휴식이 30번 있습니다. 혜택은 표시된 번호의 선택에서 자동으로 적용됩니다. 피로와 부상은 전투를 어렵게 합니다. 영구 부상은 쉬어도 남습니다.")+'</p><p>'+L5("Czas przyspiesza podczas dłuższych ćwiczeń i patroli. Miesiąc w dzienniku ma 30 dni. Na Fujikasane przetrwaj siedem nocy.","Time moves faster on long drills and patrols. A month in the journal is 30 days. Survive seven nights on Mt. Fujikasane.","긴 수련과 순찰 중에는 시간이 빨리 흐릅니다. 일지의 한 달은 30일입니다. 후지카사네산에서 일곱 밤을 살아남으세요.")+'</p><p>'+L5("Po śmierci, przerwaniu Selekcji lub wycofaniu z powodu ran możesz otworzyć skrócone akta albo odpowiadać dalej. Po setnej odpowiedzi 1000 karier pokaże twój potencjał. Dalsze decyzje nie zmienią głównego losu.","If you die, leave Final Selection early or retire because of injuries, open your brief dossier or keep answering. After answer 100, a simulation of 1,000 careers will show your potential. Later answers won’t change your original fate.","사망하거나 선별을 중단하거나 부상으로 은퇴했을 때 요약 기록을 열거나 계속 답할 수 있습니다. 100번째 답을 마치면 모의 여정 1,000회로 잠재력을 보여 드립니다. 이후의 답으로 본편의 운명은 바뀌지 않습니다.")+'</p><p><b>'+L5("Muzyka","Music","음악")+'</b> '+L5("rusza po rozpoczęciu przygody. Ikona głośnika włącza lub wycisza motyw sceny. Obok ustawisz głośność. Po przełączeniu na inną kartę odtwarzanie zatrzymuje się.","starts with your adventure. Use the speaker icon to play or mute the current theme and the control beside it to adjust the volume. Switching tabs pauses the music.","재생은 모험을 시작할 때 함께 시작됩니다. 스피커 아이콘으로 장면에 맞는 음악을 켜거나 끄고 옆에서 음량을 조절하세요. 다른 탭으로 옮기면 음악이 일시 정지됩니다.")+'</p><p><b>'+L5("Zapis","Save","저장")+'</b> '+L5("odbywa się automatycznie po każdym wyborze. Przed przeniesieniem strony pobierz plik. Starsze zapisy zachowują odpowiedzi, bez wstecznego dodawania postojów.","happens automatically after every choice. Download your save before moving the page. Older saves keep your answers without adding past stops retroactively.","기능은 선택할 때마다 자동으로 작동합니다. 페이지를 옮기기 전에 저장 파일을 내려받으세요. 예전 저장 파일의 답변은 유지되며 지나간 휴식은 뒤늦게 추가되지 않습니다.")+'</p><p class="tiny5">'+L5("Fanowska historia osadzona w świecie Demon Slayer. Wyniki opisują fikcyjną postać. Kroje pisma Bangers, Barlow Condensed i Black Han Sans · SIL OFL.","A fan story set in the world of Demon Slayer. Results describe a fictional character. Fonts · Bangers, Barlow Condensed and Black Han Sans · SIL OFL.","귀멸의 칼날 세계관을 바탕으로 한 팬 창작 이야기입니다. 결과는 가상의 인물을 설명합니다. 글꼴 Bangers, Barlow Condensed, Black Han Sans · SIL OFL.")+'</p>'));break;
@@ -4029,7 +4046,7 @@ document.addEventListener('click',ev=>{
  case 'stats':stats5();break;
  case 'log5':log5(Number(el.dataset.v),el.dataset.memory);break;
  case 'backAtlas5':atlas5(null,slide);break;
- case 'files':panel5(L5("Zapis podróży","Save your journey","여정 저장"),'<p><b>'+safe(displayName(faceNow()))+'</b> · '+choices.length+(' / 100</p><p>'+L5("Plik zawiera tę postać, jej decyzje i postoje. Każda postać ma osobny zapis.","The file includes this character, their decisions and stops. Your other character has a separate save.","이 파일에는 현재 프로필의 캐릭터와 주요 선택, 휴식 기록이 담깁니다. 다른 캐릭터는 따로 저장됩니다.")+'</p><div class="fileList">')+saveBtn+upload+'<button class="plain" data-do="edit4">'+icon('edit13',19)+(L5("Zmień postać","Change character","캐릭터 변경")+'</button><button class="plain" data-do="home">')+icon('home13',19)+(L5("Strona tytułowa","Title screen","첫 화면")+'</button><button class="plain" data-do="reset">')+icon('restore13',19)+(L5("Nowa podróż","New journey","새 여정")+'</button></div>'));break;
+ case 'files':panel5(L5("Zapis podróży","Save your journey","여정 저장"),'<p><b>'+safe(displayName(faceNow()))+'</b> · '+choices.length+(' / 100</p><p>'+L5("Plik zawiera tę postać, jej decyzje i postoje. Każda postać ma osobny zapis.","The file includes this character, their decisions and stops. Your other character has a separate save.","이 파일에는 현재 프로필의 캐릭터와 주요 선택, 휴식 기록이 담깁니다. 다른 캐릭터는 따로 저장됩니다.")+'</p>')+cloudBadge15()+'<div class="fileList">'+saveBtn+upload+'<button class="plain" data-do="edit4">'+icon('edit13',19)+(L5("Zmień postać","Change character","캐릭터 변경")+'</button><button class="plain" data-do="home">')+icon('home13',19)+(L5("Strona tytułowa","Title screen","첫 화면")+'</button><button class="plain" data-do="reset">')+icon('restore13',19)+(L5("Nowa podróż","New journey","새 여정")+'</button></div>'));break;
  case 'advance':advance5();break;
  case 'brief':move5('brief');break;
  case 'echo':move5('question');break;
@@ -5360,12 +5377,12 @@ function pairedFile11(){
 }
 function storePair11(){
  pairSave11=pairedFile11();
- try{localStorage.setItem(scope14(slot11),pairSave11);$('#notice').hidden=true}catch{notice()}
+ try{localStorage.setItem(scope14(slot11),pairSave11);$('#notice').hidden=true;if(tandem11?.started)capture14();saveDuo15()}catch{notice()}
 }
 function beginPair11(game=null,editor=false){
  if(!tandem11)solo11={actor,faces,runs,trips};
  const seed=rollWorld11(),epoch=now11();
- tandem11=game?.table||{turn:0,waiting:[-1,-1],reading:[],started:false};
+ tandem11=game?.table||{bond:null,turn:0,waiting:[-1,-1],reading:[],started:false};
  runs=game?.aa||[[],[]];trips=game?.pp||[fresh11(0,seed,true,epoch),fresh11(1,seed,true,epoch)];
  faces=game?.ff||faces.map(f=>({...f,name:''}));
  paused=null;duoCache11=null;results11=null;setMember11(tandem11.turn);
@@ -5389,7 +5406,14 @@ function launchPair11(){
 function embark11(){
  if(tandem11){
     tandem11.started=true;setMember11(tandem11.turn)
- }else if(!trip().path&&!choices.length)trips[actor]=fresh11(actor);
+ }else if(!trip().path&&!choices.length){
+    trips[actor]=fresh11(actor);
+    // Od rozpoczęcia wyprawy zapis jest już identyfikowany przez jej własny przebieg.
+    if(active15(cloud15)){
+      delete cloud15.local.out['draft-'+actor];
+      delete cloud15.conflicts['draft-'+actor]
+    }
+ }
  persist()
 }
 function swapTo11(id){
@@ -5515,8 +5539,8 @@ function editPair11(){
  h.textContent=L5('Stwórzcie duet','Create your duo','두 주인공 만들기');
  p.textContent=L5('Wpiszcie imiona obu postaci i wybierzcie ich wygląd. Gracie na zmianę na jednym ekranie. Po potwierdzeniu obu odpowiedzi każde z was zobaczy własny wynik.','Name both characters and choose their looks. Take turns on one screen. Each of you sees your own outcome once both answers are sealed.','두 사람의 이름을 입력하고 외모를 정한다. 한 화면에서 번갈아 선택하고 두 답이 확정되면 각자의 결과를 본다.');
  if(account12&&!net11&&!tandem11.started){
-    p.insertAdjacentHTML('afterend','<label class="role14">'+tag14()+' · '+L5('Moja postać','My character','내 캐릭터')+' <select id="ownerRole14">'+players.map((v,i)=>'<option value="'+i+'" '+(localRole14()===i?'selected':'')+'>'+v+'</option>').join('')+'</select></label>');
-    $('#ownerRole14').onchange=e=>localStorage.setItem(scope14(slot11)+'.role.'+run14(trips[0],0,1),e.target.value)
+    p.insertAdjacentHTML('afterend','<label class="role14">'+tag14()+' · '+L5('Moja postać','My character','내 캐릭터')+' <select id="ownerRole14">'+players.map((v,i)=>'<option value="'+i+'" '+(localRole14()===i?'selected':'')+'>'+v+'</option>').join('')+'</select></label><small class="duoNote15">'+L5('Obie postacie duetu zapiszą się na tym profilu w chmurze.','Both characters will be saved to this profile’s cloud storage.','두 캐릭터가 이 프로필의 클라우드에 저장됩니다.')+'</small>');
+    $('#ownerRole14').onchange=e=>{localStorage.setItem(scope14(slot11)+'.role.'+run14(trips[0],0,1),e.target.value);storePair11()}
  }
 }
 const goPairLabel11=()=>tandem11.started?L5('Wróć do wspólnej gry','Continue shared game','함께 이어하기'):L5('Wyruszcie razem','Set out together','함께 출발');
@@ -6199,7 +6223,7 @@ function socialPanel12(which,info=''){
  let h='';
  if(logged){
     h=tabs14(listing?'friends':'profile')+'<div class="me12"><b>@'+safe(account12.nick||'…')+'</b>'+logout+'</div>';
-    if(!listing)h+='<div class="welcome14"><h3>'+heroes14()+' · <span id="amount14">'+book14.length+'</span></h3><p>'+L5('Nick identyfikuje twoje konto. Każda postać ma własne imię, wygląd i historię.','Your nickname identifies your account. Each character has a separate name, look and story.','닉네임은 계정을 나타냅니다. 각 캐릭터의 이름, 외모, 이야기는 별개입니다.')+'</p>'+btn14('gallery',L5('Moje postacie','My characters','내 캐릭터'),'',true,'journal5')+btn14('new',newLabel14(),'',false,'edit13')+'</div>';
+    if(!listing)h+=cloudBadge15()+'<div class="welcome14"><h3>'+heroes14()+' · <span id="amount14">'+book14.length+'</span></h3><p>'+L5('Nick identyfikuje twoje konto. Każda postać ma własne imię, wygląd i historię.','Your nickname identifies your account. Each character has a separate name, look and story.','닉네임은 계정을 나타냅니다. 각 캐릭터의 이름, 외모, 이야기는 별개입니다.')+'</p>'+btn14('gallery',L5('Moje postacie','My characters','내 캐릭터'),'',true,'journal5')+btn14('new',newLabel14(),'',false,'edit13')+'</div>';
     if(!listing)h+='<details><summary>'+L5('Kopia profilu','Profile backup','프로필 백업')+'</summary><small>'+L5('To prywatny plik. Każdy, kto go ma, może grać jako ty. Przechowuj go osobno i nie wysyłaj znajomym.','Anyone with this private file can use your profile. Keep it safe and never send it to friends.','이 파일이 있으면 누구나 내 프로필을 사용할 수 있어요. 안전하게 보관하고 친구에게 보내지 마세요.')+'</small>'+fbtn12('backup',backupLabel12())+'</details>';
     if(loading)h+=fbtn12('refresh',L5('Odśwież','Refresh','새로 고침'));
     else if(listing)h+='<div class="search12">'+nick+fbtn12('find',L5('Dodaj znajomego','Add friend','친구 추가'),'',true)+'</div><div class="me12"><h3>'+L5('Znajomi i zaproszenia','Friends & invitations','친구와 초대')+'</h3>'+fbtn12('refresh',L5('Odśwież','Refresh','새로 고침'))+'</div><div id="roster12">'+socialRows12()+'</div>';
@@ -6218,7 +6242,7 @@ function socialPanel12(which,info=''){
    runSocial12(async()=>{
      if(f.size>4096)throw Error('invalid');
      let p;try{p=JSON.parse(await f.text())}catch{throw Error('invalid')}
-     await restore12(p);remember12();home();await loadSocial12()
+     await restore12(p);remember12();home();await Promise.all([flush15(),loadSocial12()])
    })
  };
  schedule12()
@@ -6340,7 +6364,7 @@ function switchScope14(){
  }catch{notice()}
  choices=runs[actor];
  for(let i=0;i<2;i++)if(runs[i].length&&typedName13(faces[i].name)&&!book14.some(c=>c.run===run14(trips[i],i,0)))captureSolo14(i);
- if(id)laterBook14(1000)
+ launch15();if(id)laterBook14(1000)
 }
 function record14(r,p,mode,raw='',chance=-1,who=owner14){
  if(!p||!typedName13(p.name)||(!r.p.path&&!r.n))return;
@@ -6372,10 +6396,10 @@ function capture14(chance=-1){
  try{
    const story=pairData11().stories;
    const ids=net11?[net11.id]:owner14?[localRole14()]:[0,1];
-   for(const i of ids)record14(story[i],faces[i],net11?2:1,'',actor===i?chance:-1)
+   for(const i of ids)record14(story[i],faces[i],net11?2:1,net11||!owner14?'':pairedFile11(),actor===i?chance:-1)
  }catch{notice()}
 }
-// W chmurze przechowywane są tylko karty, bez odpowiedzi i zapisów lokalnych.
+// Indeks galerii zawiera tylko karty. Pełne zapisy są w osobnym prywatnym dokumencie.
 async function privateBookKey14(user){
  const digest=await crypto.subtle.digest('SHA-256',encode11('meiji/gallery/v1/'+user.secret));
  return roomKey11(b64out11(new Uint8Array(digest).slice(0,24)))
@@ -6445,7 +6469,7 @@ function tabs14(tab){
  return '<nav class="tabs14">'+[['profile',profile14()],['gallery',heroes14()],['friends',friends14()]].map(([k,t])=>'<button data-do="cab14" data-v="'+k+'" '+(tab===k?'aria-current="page"':'')+'>'+t+'</button>').join('')+'</nav>'
 }
 function homeIdentity14(){
- return '<div class="identity14">'+btn14('profile',account12?tag14():L5('Utwórz profil','Create profile','프로필 만들기'),' ',false,'person5')+btn14('gallery',account12?L5('Moje postacie','My characters','내 캐릭터'):L5('Postacie gościa','Guest characters','게스트 캐릭터'),'',false,'journal5')+'</div>'
+ return '<div class="identity14">'+btn14('profile',account12?tag14():L5('Utwórz profil','Create profile','프로필 만들기'),' ',false,'person5')+btn14('gallery',account12?L5('Moje postacie','My characters','내 캐릭터'):L5('Postacie gościa','Guest characters','게스트 캐릭터'),'',false,'journal5')+'</div>'+cloudBadge15()
 }
 function show14(title,body,tab='gallery'){
  clearTimeout(poll12);mode12='cabinet';
@@ -6478,11 +6502,11 @@ function detailBody14(c,title){
  metric(L5('Data zapisu','Saved on','저장일'),new Date(c.stamp).toLocaleDateString(['pl','en','ko'][lang5]))+'</dl></article>'
 }
 function gallery14(){
- const caption=account12?L5('Klucz profilu przywraca 60 ostatnich kart. Pełne zapisy solo zostają na tym urządzeniu.','Your profile key restores the latest 60 cards. Solo saves stay on this device.','프로필 키로 최근 카드 60장을 복원할 수 있어요. 개인 게임 저장은 이 기기에 남습니다.'):L5('Postacie gościa są dostępne tylko na tym urządzeniu. Możesz je później przypisać do swojego profilu.','Guest characters stay on this device. You can assign them to your profile later.','게스트 캐릭터는 이 기기에 저장됩니다. 나중에 프로필에 연결할 수 있어요.');
+ const caption=account12?L5('Klucz profilu przywraca pełne zapisy solo i duet na jednym ekranie. Znajomi widzą tylko udostępnione karty.','Your profile key restores solo saves and same-screen duos. Friends only see cards you share.','프로필 키로 개인 기록과 한 기기에서 하는 2인 여정을 복원합니다. 친구에게는 공유한 카드만 표시됩니다.'):L5('Postacie gościa są dostępne tylko na tym urządzeniu. Możesz je później przypisać do swojego profilu.','Guest characters stay on this device. You can assign them to your profile later.','게스트 캐릭터는 이 기기에 저장됩니다. 나중에 프로필에 연결할 수 있어요.');
  show14(heroes14(),'<div class="owner14"><b>'+tag14()+'</b>'+btn14('new',newLabel14(),'',true,'edit13')+'</div><small>'+caption+'</small>'+
- (account12?'<div class="line14">'+btn14('claim',L5('Przypisz postać gościa','Assign guest character','게스트 캐릭터 연결'),'',false,'folder13')+btn14('refresh',L5('Odśwież','Refresh','새로고침'),'',false,'restore13')+'</div><small id="albumState14">'+bookStatus14()+'</small>':'')+
+ (account12?cloudBadge15()+'<div class="line14">'+btn14('claim',L5('Przypisz postać gościa','Assign guest character','게스트 캐릭터 연결'),'',false,'folder13')+btn14('refresh',L5('Odśwież','Refresh','새로고침'),'',false,'restore13')+'</div><small id="albumState14">'+bookStatus14()+'</small>':'')+
  '<div id="shelf14">'+rows14(book14,'detail')+'</div>');
- paint14(book14);if(account12)syncBook14()
+ paint14(book14);if(account12){syncBook14();flush15()}
 }
 function guestCards14(){
  const all=readBook14('');
@@ -6511,9 +6535,18 @@ function assign14(c){
  const copy={...c,id:code11(),stamp:Date.now()};delete copy.guestRaw;
  if(raw&&c.mode===0){decode(raw,c.avatar.id);localStorage.setItem(saveKey14(copy.id),raw)}
  const list=[copy,...book14.filter(o=>o.run!==copy.run)];localStorage.setItem(archiveKey14(),JSON.stringify(list));book14=list;
+ if(raw&&c.mode===0)queue15(raw,c.avatar.id,copy,false);
  candidates14=[];gallery14()
 }
 function start14(c=null){
+ if(c?.mode===1){
+    const raw=localStorage.getItem(saveKey14(c.id));
+    if(!raw)throw Error('missing');
+    const g=readPair11(JSON.parse(raw));
+    localStorage.setItem(scope14(slot11)+'.role.'+run14(g.pp[0],0,1),String(c.avatar.id));
+    const s=cloud15;if(s)s.prefer=run14(g.pp[0],0,1);
+    beginPair11(g);storePair11();return
+ }
  const raw=c&&localStorage.getItem(saveKey14(c.id));
  if(c&&!raw)throw Error('missing');
  const old=c?decode(raw,c.avatar.id):null;
@@ -6523,12 +6556,12 @@ function start14(c=null){
  const active=trips[i];
  if((runs[i].length||active.path&&typedName13(faces[i].name))&&!book14.some(o=>o.run===run14(active,i,0)&&localStorage.getItem(saveKey14(o.id)))){notice();return}
  actor=i;faces[i]=old?.p||initialFace(i);runs[i]=old?.a||[];trips[i]=old?.d||newTrip();
- choices=runs[i];drawn=null;paused=null;results11=null;persist();
+ choices=runs[i];drawn=null;paused=null;results11=null;if(c&&cloud15)cloud15.prefer=c.run;persist();
  if(c&&choices.length)resume();else enterEditor()
 }
 function ownDetail14(c){
- const playable=!c.mode&&!!localStorage.getItem(saveKey14(c.id))&&page==='home';
- const open=playable?btn14('open',c.final?L5('Otwórz akta','Open report','기록 열기'):L5('Wznów wyprawę','Resume journey','여정 계속하기'),c.id,true,'journal5'):'';
+ const playable=c.mode!==2&&!!localStorage.getItem(saveKey14(c.id))&&page==='home';
+ const open=playable?btn14('open',c.final?L5('Otwórz akta','Open report','기록 열기'):L5('Wznów wyprawę','Resume journey','여정 계속하기'),c.id,true,'journal5'):(page==='home'&&c.mode===0&&account12?'<small>'+L5('Dostępna jest tylko karta. Otwórz aktualną grę na urządzeniu z zapisem i poczekaj na synchronizację.','Card only. Open the updated game on the device with the save and wait for sync.','카드만 있습니다. 저장 기록이 있는 기기에서 최신 게임을 열고 동기화를 기다리세요.')+'</small>':'');
  show14(heroes14(),detailBody14(c,tag14())+'<div class="tools14">'+open+(account12?btn14('pickFriend',shareLabel14(),c.id,!playable,'send13'):btn14('profile',L5('Utwórz lub wybierz profil','Create or select a profile','프로필 만들기 또는 선택'),'',true,'person5'))+'</div>'+
  (page==='home'?btn14('gallery',L5('Wszystkie postacie','All characters','전체 캐릭터'),'',false,'back13'):''));
  paint14([c])
@@ -6557,8 +6590,8 @@ async function cabinetAction14(el){
  if(cmd==='profile')return account12?socialPanel12('profile'):socialPanel12('signup');
  if(cmd==='friends')return lobby12();
  if(cmd==='gallery')return gallery14();
- if(cmd==='refresh'){await syncBook14();$('#status12').textContent='';return}
- if(cmd==='new')return start14();
+ if(cmd==='refresh'){await Promise.all([syncBook14(),flush15()]);$('#status12').textContent='';return}
+ if(cmd==='new')return beforePlay15(()=>start14());
  if(cmd==='claim'&&account12)return claim14();
  if(cmd==='confirmClaim'&&account12){
    const item=candidates14.find(o=>o.id===id);
@@ -6573,8 +6606,11 @@ async function cabinetAction14(el){
     show14('@'+safe(who),detailBody14(o,'@'+who)+btn14('friendCards',heroes14(),who,false,'back13'),'friends');paint14([o]);return
  }
  if(!c)throw Error('missing');
- if(cmd==='open')return start14(c);
- if(cmd==='detail')return ownDetail14(c);
+ if(cmd==='open')return beforePlay15(()=>start14(book14.find(x=>x.run===c.run)||c));
+ if(cmd==='detail'){
+    if(page==='home'&&c.mode!==2&&!localStorage.getItem(saveKey14(c.id)))await flush15();
+    return ownDetail14(book14.find(x=>x.run===c.run)||c)
+ }
  if(cmd==='pickFriend')return chooseFriend14(c);
  if(!account12||!accepted14().includes(peer))throw Error('changed');
  if(cmd==='preview')return preview14(c,peer);
@@ -6583,6 +6619,397 @@ async function cabinetAction14(el){
    $('#status12').textContent=cmd==='send'?L5('Karta udostępniona','Card shared','카드를 공유했습니다')+' · @'+peer:L5('Cofnięto udostępnianie.','Sharing withdrawn.','공유를 취소했습니다.')
  }
 }
+// Prywatna synchronizacja profilu. Treść zapisów nie trafia do dokumentu znajomości.
+// Wersja indeksu jest zatwierdzana przez reguły V11. Części dużego zapisu są
+// niezmienne i powstają przed zapisem indeksu. Nigdy nie scalamy tablic decyzji.
+let cloud15=null;
+const active15=s=>s&&s===cloud15&&s.user===account12&&s.user.id===owner14;
+const vaultId15=(mode,p,i)=>mode==='duo'?run14(p,0,1):p.path?run14(p,i,0):'draft-'+i;
+const copyCloud15=obj=>JSON.parse(JSON.stringify(obj));
+const seedKey15=async user=>{
+ const bytes=await crypto.subtle.digest('SHA-256',encode11('meiji/full-save/v1/'+user.secret));
+ return roomKey11(b64out11(new Uint8Array(bytes).slice(0,24)))
+};
+const hash15=async txt=>digest11(await crypto.subtle.digest('SHA-256',encode11(txt)));
+const count15=s=>Object.keys(s.local.out).length;
+function keep15(s){
+ if(!active15(s))return;
+ try{localStorage.setItem(s.storage,JSON.stringify(s.local))}catch{notice()}
+}
+function launch15(){
+ if(cloud15){clearTimeout(cloud15.timer);clearInterval(cloud15.poll)}
+ cloud15=null;
+ if(!account12||own14()!==owner14)return;
+ const storage=scope14('meiji.full15');
+ let local;
+ try{local=JSON.parse(localStorage.getItem(storage))}catch{}
+ if(!local?.base||!local.out)local={base:{},out:{},last:0};
+ const s=cloud15={user:account12,storage,local,busy:null,conflicts:{},timer:0,backoff:0,status:'wait',pulled:0,changed:false};
+ // Zbierz też lokalne pliki z 12.2, w tym wyprawy odłożone na półkę.
+ for(const c of book14){
+   if(c.mode!==0)continue;
+   const raw=localStorage.getItem(saveKey14(c.id));
+   if(!raw)continue;
+   try{const o=JSON.parse(raw);queue15(raw,o.postac.id,c,false,true)}catch{}
+ }
+ for(const i of [1-actor,actor]){
+   const raw=localStorage.getItem(scope14(key)+'.'+i);
+   if(raw)try{queue15(raw,i,null,true,true)}catch{}
+ }
+ if(pairSave11)try{queue15(pairSave11,'duo',null,true,true)}catch{}
+ keep15(s);
+ s.poll=setInterval(()=>{
+   if(active15(s)&&!document.hidden&&navigator.onLine&&!s.busy&&!net11)pollSave15(s)
+ },18000);
+ later15(50)
+}
+async function pollSave15(s){
+ if(!s.key||s.status==='offline'||count15(s)||s.changed&&page==='home'){await flush15();return}
+ try{
+   const rev=await wire11(s.key,'/state/rev');
+   if(active15(s)&&!s.busy&&(rev||0)!==s.pulled)await flush15()
+ }catch{if(active15(s)&&!s.busy){s.status='offline';paintCloud15()}}
+}
+function later15(ms=350){
+ const s=cloud15;if(!active15(s))return;
+ clearTimeout(s.timer);s.timer=setTimeout(()=>{if(active15(s))flush15()},ms);
+ paintCloud15()
+}
+function queue15(raw,slot,card=null,select=true,migrate=false,role=null){
+ const s=cloud15;if(!active15(s)||!raw)return;
+ const obj=JSON.parse(raw),pair=slot==='duo',p=pair?obj.lowcy[0].podroz:obj.podroz;
+ const id=vaultId15(slot,p,slot),base=s.local.base[id],pending=s.local.out[id];
+ if(migrate&&(base||pending&&(!select||pending.select)))return;
+ if(pair&&role===null)role=+(localStorage.getItem(scope14(slot11)+'.role.'+id)==='1');
+ if(!pair&&!p?.path&&!obj.wybory.length&&!obj.postac.name&&!Object.keys(fieldSizes).some(k=>obj.postac[k]!==initialFace(slot)[k]))return;
+ const mine=pair?obj.lowcy[role]:obj;
+ const ref=card||book14.find(o=>o.run===run14(mine.podroz,mine.postac.id,pair?1:0));
+ const item={raw,slot,role,card:ref?copyCloud15(ref):null,select,when:Date.now()};
+ if(pending&&pending.raw===raw&&pending.role===role&&(!select||pending.select)&&pending.card?.stamp===item.card?.stamp)return;
+ s.local.out[id]=item;
+ if(!migrate){s.status='pending';keep15(s);later15(page==='editor'?750:280)}
+}
+function saveDuo15(){
+ if(net11||!account12||!pairSave11)return;
+ queue15(pairSave11,'duo')
+}
+function validate15(id,item){
+ if(!item||typeof item.raw!=='string'||item.raw.length>1048576)throw Error('save');
+ let p,who;
+ if(item.slot==='duo'){
+   if(![0,1].includes(item.role))throw Error('save');
+   const g=readPair11(JSON.parse(item.raw));p=g.pp[0];who=item.role
+ }else{
+   if(![0,1].includes(item.slot))throw Error('save');
+   const d=decode(item.raw,item.slot);
+   if(d.p.id!==item.slot)throw Error('save');
+   p=d.d;who=d.p.id
+ }
+ if(id!==vaultId15(item.slot,p,who))throw Error('save');
+ if(item.card&&(!validCard14(item.card)||item.card.run!==run14(p,who,item.slot==='duo'?1:0)))throw Error('save');
+ return item
+}
+async function split15(text,created){
+ const data=encode11(text),parts=[];
+ for(let i=0;i<data.length;i+=48000){
+   const code=code11(),k=await roomKey11(code);
+   await putRoom11(k,{data:b64out11(data.subarray(i,i+48000))},1);
+   parts.push(code);created.push(code)
+ }
+ return parts
+}
+async function join15(parts){
+ if(!Array.isArray(parts)||!parts.length||parts.length>256)throw Error('save');
+ const out=new Uint8Array(parts.length*48000);let n=0;
+ for(const code of parts){
+   const part=(await getRoom11(await roomKey11(code))).doc;
+   const b=b64in11(part.data);if(b.length>48000)throw Error('save');
+   out.set(b,n);n+=b.length
+ }
+ return new TextDecoder('utf-8',{fatal:true}).decode(out.subarray(0,n))
+}
+async function retire15(parts){
+ for(const code of parts)try{await closeRoom11(await roomKey11(code),1)}catch{}
+}
+async function manifest15(k){
+ const state=await wire11(k,'/state');
+ if(!state)return {idx:{version:1,files:{},slots:{},focus:0},rev:0,pages:[]};
+ const packet=await unseal11(k,state),pages=packet.pages||[];
+ const idx=pages.length?JSON.parse(await join15(pages)):packet;
+ if(idx.version!==1||!idx.files||!idx.slots||![0,1].includes(idx.focus))throw Error('save');
+ return {idx,rev:state.rev,pages}
+}
+async function publish15(k,idx,rev,created){
+ // Mały indeks mieści się w pojedynczym zapisie.
+ let json=JSON.stringify(idx);
+ if(encode11(json).length>60000){
+   for(const row of Object.values(idx.files).filter(r=>r.body).sort((a,b)=>b.body.length-a.body.length)){
+     row.parts=await split15(row.body,created);delete row.body;
+     json=JSON.stringify(idx);if(encode11(json).length<44000)break
+   }
+ }
+ const payload=encode11(json).length>60000?{pages:await split15(json,created)}:idx;
+ await putRoom11(k,payload,rev+1)
+}
+async function body15(id,row){
+ const item=JSON.parse(row.body||await join15(row.parts));
+ if(await fingerprint15(item)!==row.hash)throw Error('save');
+ return validate15(id,item)
+}
+function ordered15(k,v){
+ if(!v||typeof v!=='object'||Array.isArray(v))return v;
+ return Object.fromEntries(Object.keys(v).sort().map(key=>[key,v[key]]))
+}
+const fingerprint15=item=>hash15(JSON.stringify([item.slot,item.role,JSON.parse(item.raw)],ordered15));
+function storeCard15(item){
+ const c=item.card;if(!c)return;
+ const old=book14.find(x=>x.run===c.run);
+ const card={...c,id:old?.id||c.id};
+ localStorage.setItem(saveKey14(card.id),item.raw);
+ if(old?.odds>=0&&old.n===c.n&&c.odds<0)card.odds=old.odds;
+ const rest=book14.filter(x=>x.run!==card.run);
+ book14=[card,...rest].sort((a,b)=>b.stamp-a.stamp);
+ localStorage.setItem(archiveKey14(),JSON.stringify(book14))
+}
+function adopt15(item,id){
+ if(item.slot==='duo'){
+   const k=scope14(slot11);
+   localStorage.setItem(k+'.role.'+id,String(item.role));localStorage.setItem(k,item.raw);pairSave11=item.raw
+ }else{
+   const i=item.slot,d=decode(item.raw,i);
+   localStorage.setItem(scope14(key)+'.'+i,item.raw);
+   faces[i]=d.p;runs[i]=d.a;trips[i]=d.d
+ }
+}
+function redraw15(){
+ if(page!=='home'||tandem11)return;
+ const old=$('#begin');if(!old)return;
+ old.innerHTML=icon('katana',62)+progressLabel()+icon('arrow',31);
+ const current=$('.intro .selected4');current?.remove();
+ if(choices.length){
+   $('.identity14').insertAdjacentHTML('beforebegin','<button data-do="edit4" class="selected4"><canvas data-mini="'+actor+'"></canvas>'+safe(displayName(faceNow()))+'</button>');
+   updatePaint()
+ }
+ const pair=$('.intro [data-do=pair11]');if(pair)pair.outerHTML=titlePair11();
+ const fields=$('.intro .fields');
+ const edit=fields?.querySelector('[data-do=edit4]');
+ if(fields&&choices.length&&!edit)fields.querySelector('[data-do=upload]')?.insertAdjacentHTML('afterend',b11('edit4',0,L5('Zmień postać','Edit character','캐릭터 수정')));
+ if(!choices.length&&edit)edit.remove();
+ updateBook14()
+}
+async function reconcile15(s){
+ const k=s.key||(s.key=await seedKey15(s.user));
+ for(let pass=0;pass<4;pass++){
+   if(!active15(s))return;
+   const created=[],stale=[];
+   try{
+     const {idx,rev,pages}=await manifest15(k);if(!active15(s))return;
+     const {base,out}=s.local,done={},incoming={},conflicts={};
+     let write=false,defer=false;
+     const queue=Object.entries(out).sort((a,b)=>a[1].when-b[1].when);
+     for(const [id,item] of queue){
+       const row=idx.files[id],hash=await fingerprint15(item);
+       if(!active15(s))return;
+       if(row?.hash===hash){
+         done[id]={item,version:row.v};
+         if(item.select&&s.prefer===id&&(idx.slots[item.slot]!==id||item.slot!=='duo'&&idx.focus!==item.slot)){
+           idx.slots[item.slot]=id;if(item.slot!=='duo')idx.focus=item.slot;write=true
+         }
+         continue
+       }
+       if(row&&base[id]!==row.v){
+         const remote=await body15(id,row);
+         conflicts[id]={item,remote,version:row.v};continue
+       }
+       validate15(id,item);
+       if(row?.parts)stale.push(...row.parts);
+       const version=code11();
+       idx.files[id]={v:version,hash,body:JSON.stringify(item)};
+       if(item.select){idx.slots[item.slot]=id;if(item.slot!=='duo')idx.focus=item.slot}
+       done[id]={item,version};write=true
+     }
+     const homeNow=()=>page==='home'&&!tandem11;
+     for(const [id,row] of Object.entries(idx.files)){
+       if(done[id]||base[id]===row.v||out[id])continue;
+       if(!homeNow()){defer=true;continue}
+       incoming[id]=await body15(id,row);
+       if(!active15(s))return
+     }
+     if(!active15(s))return;
+     if(write)await publish15(k,idx,rev,created);
+     if(write)retire15([...pages,...stale]);
+     if(!active15(s))return;
+     const touched=new Set();
+     for(const [id,{item,version}] of Object.entries(done)){
+       base[id]=version;
+       if(out[id]===item){delete out[id];if(s.prefer===id)s.prefer=''}
+     }
+     for(const [id,item] of Object.entries(incoming)){
+       if(out[id]||!homeNow()){defer=true;continue}
+       storeCard15(item);
+       if(idx.slots[item.slot]===id&&!Object.values(out).some(o=>o.slot===item.slot)){
+          adopt15(item,id);touched.add(item.slot)
+       }
+       base[id]=idx.files[id].v
+     }
+     if(homeNow()&&!Object.keys(out).length){
+       for(const slot of [0,1,'duo']){
+         const id=idx.slots[slot];if(!id||touched.has(slot)||s.local.slots?.[slot]===id)continue;
+         const item=done[id]?.item||incoming[id]||await body15(id,idx.files[id]);
+         if(!active15(s)||!homeNow()||Object.keys(out).length){defer=true;break}
+         adopt15(item,id);touched.add(slot)
+       }
+       if(homeNow()&&!Object.keys(out).length&&!defer){
+         s.local.slots={...idx.slots};
+         if(idx.slots[idx.focus]&&(touched.size||s.local.focus!==idx.focus)){
+           actor=idx.focus;localStorage.setItem(scope14(key),String(actor))
+         }
+         s.local.focus=idx.focus
+       }
+     }
+     if(!active15(s))return;
+     if(touched.size||Object.keys(incoming).length){
+       choices=runs[actor];drawn=null;results11=null;duoCache11=null;redraw15()
+     }
+     s.conflicts=conflicts;s.changed=defer;s.pulled=rev+Number(write);s.backoff=0;
+     s.status=Object.keys(conflicts).length?'conflict':defer?'new':count15(s)?'pending':'ok';
+     if(s.status==='ok')s.local.last=Date.now();
+     keep15(s);
+     if(s.status==='pending')later15(160);
+     if(s.status==='conflict'&&!dlg.open&&s.warned!==s.pulled){
+        s.warned=s.pulled;toast(L5('Dwie wersje zapisu. Wybierz jedną w menu zapisów.','Two versions found. Choose one in the save menu.','저장 기록이 두 개입니다. 저장 메뉴에서 선택하세요.'))
+     }
+     return
+   }catch(e){
+     if(e.message==='denied')retire15(created);
+     if(pass===3||!['denied','gone','box'].includes(e.message))throw e
+   }
+ }
+}
+function flush15(){
+ const s=cloud15;if(!active15(s))return Promise.resolve();
+ if(s.busy)return s.busy;
+ clearTimeout(s.timer);
+ if(!navigator.onLine){s.status='offline';paintCloud15();return Promise.resolve()}
+ if(s.status!=='ok')s.status='wait';paintCloud15();
+ s.busy=reconcile15(s).catch(err=>{
+   if(!active15(s))return;
+   s.status=err.name==='QuotaExceededError'?'full':'offline';
+   s.backoff=Math.min(60000,(s.backoff||1500)*2);later15(s.backoff)
+ }).finally(()=>{if(active15(s)){s.busy=null;paintCloud15()}});
+ return s.busy
+}
+function cloudText15(){
+ const s=cloud15;if(!s)return '';
+ const words={
+   wait:L5('Synchronizuję zapis…','Syncing save…','저장 동기화 중…'),
+   ok:L5('Zapis w chmurze','Save synced','저장 동기화 완료'),
+   new:L5('Nowy zapis na innym urządzeniu','New save on another device','다른 기기에 새 저장이 있습니다'),
+   pending:L5('Zapis czeka na wysłanie','Save pending','동기화 대기 중'),
+   offline:L5('Brak synchronizacji · ponów','Not synced · retry','동기화 안 됨 · 재시도'),
+   conflict:L5('Dwie wersje zapisu · wybierz','Save conflict · choose','저장 충돌 · 선택'),
+   full:L5('Brak miejsca na zapis','Storage full','저장 공간 부족')
+ };
+ return words[s.status]+(s.status==='ok'&&s.local.last?' · '+new Date(s.local.last).toLocaleTimeString(['pl','en','ko'][lang5],{hour:'2-digit',minute:'2-digit'}):'')
+}
+function cloudBadge15(){
+ if(!active15(cloud15)||net11)return '';
+ return '<button class="cloud15" data-do="cloud15" data-v="check" data-state="'+cloud15.status+'">'+icon('cloud15',20)+'<span>'+cloudText15()+'</span></button>'
+}
+function paintCloud15(){
+ const banner=$('#newSave15');
+ if(!active15(cloud15)||page==='home'||net11||!['new','conflict'].includes(cloud15.status))banner?.remove();
+ else if(!banner)document.body.insertAdjacentHTML('beforeend','<aside id="newSave15" role="status">'+cloudBadge15()+'</aside>');
+ if(!active15(cloud15))return;
+ for(const btn of document.querySelectorAll('button.cloud15')){
+   btn.dataset.state=cloud15.status;
+   btn.querySelector('span').textContent=cloudText15()
+ }
+}
+const cloudTitle15=()=>L5('Zapisy w chmurze','Cloud saves','클라우드 저장');
+const time15=n=>new Date(n).toLocaleString(['pl','en','ko'][lang5]);
+function conflicts15(){
+ const s=cloud15;if(!active15(s))return;
+ const id=Object.keys(s.conflicts)[0],conflict=s.conflicts[id];
+ if(!conflict)return cloudPanel15();
+ const card=(item,remote)=>{
+   const data=JSON.parse(item.raw),party=data.lowcy||[data];
+   return '<div class="branch15"><strong>'+ (remote?L5('Firebase','Firebase','클라우드'):L5('To urządzenie','This device','이 기기'))+'</strong><p>'+
+     party.map(o=>safe(displayName(o.postac))+' · '+o.wybory.length+'/100'+(o.wybory.length?' · '+L5('Ostatni wybór','Last choice','마지막 선택')+' '+String.fromCharCode(65+o.wybory.at(-1)):'')).join('<br>')+'</p><small>'+time15(item.when)+'</small>'+
+     '<div><button class="plain" data-do="cloud15" data-v="'+(remote?'copyRemote':'copyLocal')+'">'+icon('save13',16)+L5('Pobierz kopię','Download copy','사본 저장')+'</button>'+
+     '<button class="btn" data-do="cloud15" data-v="'+(remote?'remote':'local')+'">'+L5('Wybierz','Use this save','선택')+'</button></div></div>'
+ };
+ panel5(L5('Dwie wersje wyprawy','Two versions of a journey','두 가지 여정 기록'),'<section class="vault11"><p>'+L5('Na obu urządzeniach zmieniła się ta sama wyprawa. Wybierz wersję do dalszej gry. Przedtem możesz pobrać obie kopie.','Both devices changed this journey. You can download both copies before choosing which one to continue.','두 기기에서 같은 여정이 변경됐습니다. 두 사본을 저장한 뒤 계속할 기록을 선택하세요.')+'</p>'+card(s.local.out[id]||conflict.item,false)+card(conflict.remote,true)+'</section>','cloudPanel15')
+}
+function cloudPanel15(){
+ if(!active15(cloud15))return;
+ const toast15=$('#toast');if(toast15)toast15.hidden=true;
+ if(Object.keys(cloud15.conflicts).length)return conflicts15();
+ const s=cloud15;
+ panel5(cloudTitle15(),'<section class="vault11"><h3>'+tag14()+'</h3>'+cloudBadge15()+
+ '<p>'+L5('Na drugim urządzeniu wczytaj ten sam klucz profilu. Przed zmianą urządzenia zaczekaj na potwierdzenie „Zapis w chmurze”. Postacie solo i duet na jednym ekranie zapisują się automatycznie.','Load the same profile key on your other device. Wait for “Save synced” before switching devices. Solo journeys and same-screen duos save automatically.','다른 기기에서 같은 프로필 키를 불러오세요. 기기를 바꾸기 전에 저장 동기화 완료를 확인하세요. 개인 여정과 한 기기에서 하는 2인 여정은 자동 저장됩니다.')+'</p>'+
+ (s.local.last?'<small>'+L5('Ostatnia synchronizacja','Last sync','마지막 동기화')+' · '+time15(s.local.last)+'</small>':'')+
+ '<div class="fileList"><button class="btn" data-do="cloud15" data-v="sync">'+L5('Synchronizuj teraz','Sync now','지금 동기화')+'</button>'+
+ (s.changed&&page!=='home'?'<button class="plain" data-do="cloud15" data-v="load">'+L5('Wróć do menu i pobierz zmiany','Return to title and load changes','첫 화면에서 변경 내용 불러오기')+'</button>':'')+
+ (s.local.backup?'<button class="plain" data-do="cloud15" data-v="backup">'+L5('Pobierz poprzednią wersję','Download previous version','이전 버전 다운로드')+'</button>':'')+'</div></section>','cloudPanel15')
+}
+function download15(item){
+ downloadBlob11(new Blob([item.raw],{type:'application/json'}),'Meiji-'+item.when+'.json')
+}
+async function resolve15(s,id,conflict,remote){
+ if(!active15(s)||s.conflicts[id]!==conflict)return;
+ if(s.busy)await s.busy;
+ if(!active15(s)||s.conflicts[id]!==conflict)return;
+ const local=s.local.out[id]||conflict.item;
+ const chosen=remote?conflict.remote:local;
+ s.local.backup=remote?local:conflict.remote;
+ s.local.base[id]=conflict.version;
+ s.local.out[id]={...chosen,select:true};s.prefer=id;
+ delete s.conflicts[id];keep15(s);
+ if(page!=='home')home();
+ storeCard15(chosen);adopt15(chosen,id);
+ if(chosen.slot!=='duo'){actor=chosen.slot;choices=runs[actor];localStorage.setItem(scope14(key),String(actor))}
+ redraw15();await flush15();if(active15(s)&&page==='home')cloudPanel15()
+}
+async function cloudAct15(cmd){
+ const s=cloud15;if(!active15(s))return;
+ if(cmd==='check')return cloudPanel15();
+ if(cmd==='backup')return download15(s.local.backup);
+ if(cmd==='load')home();
+ if(cmd==='sync'||cmd==='load'){
+    await flush15();if(active15(s)&&(dlg.open||cmd==='load'))cloudPanel15();return
+ }
+ const id=Object.keys(s.conflicts)[0],c=s.conflicts[id];if(!c)return;
+ if(cmd==='copyLocal')return download15(s.local.out[id]||c.item);
+ if(cmd==='copyRemote')return download15(c.remote);
+ const remote=cmd==='remote';
+ popup(cloudTitle15(),'<p>'+(remote?L5('Kontynuować wersję z Firebase na obu urządzeniach?','Use the cloud version on both devices?','두 기기에서 클라우드 기록을 사용할까요?'):L5('Zastąpić zapis w Firebase wersją z tego urządzenia?','Replace the cloud save with this device’s version?','이 기기 기록으로 클라우드 저장을 교체할까요?'))+'</p>',L5('Potwierdź','Confirm','확인'),()=>resolve15(s,id,c,remote).catch(()=>notice()))
+}
+let opening15=false;
+async function beforePlay15(fn){
+ const s=cloud15;
+ if(!active15(s)||page!=='home'){fn();return}
+ if(opening15)return;
+ opening15=true;
+ try{
+   if(navigator.onLine)await flush15();
+   if(!active15(s)||page!=='home')return;
+   if(s.changed&&navigator.onLine)await flush15();
+   if(!active15(s)||page!=='home')return;
+   if(Object.keys(s.conflicts).length)return conflicts15();
+   fn()
+ }finally{opening15=false}
+}
+function onWake15(){
+ if(!active15(cloud15))return;
+ if(document.hidden){if(count15(cloud15))flush15();return}
+ later15(50)
+}
+document.addEventListener('visibilitychange',onWake15);
+window.addEventListener('pageshow',onWake15);
+window.addEventListener('online',onWake15);
+window.addEventListener('offline',()=>{if(active15(cloud15)){cloud15.status='offline';paintCloud15()}});
+window.addEventListener('pagehide',()=>{if(active15(cloud15)&&count15(cloud15))flush15()});
 // Trzy odseparowane zapisy: postacie solo, duet na jednym ekranie i pokój dwóch urządzeń.
 // Operacje są przypisane do roli i kadru. Serwer przyjmuje całą następną rewizję albo żadną jej część.
 const netKey11='korpus.v11.internet';
@@ -7916,6 +8343,7 @@ function rail11(r){
  return '<div class="rail11">'+b11('hub11','people',L5('Korpus','Corps','귀살대'))+b11('hub11','forms',L5('Techniki','Forms','형'))+b11('hub11','kit',L5('Ekwipunek','Gear','장비'))+b11('hub11','mail',L5('Listy','Mail','편지')+(x.mailEnd?' <i>'+x.mailEnd+'</i>':''))+'</div>'
 }
 function decorate11(name){
+ paintCloud15();
  if(name==='play'||name==='result')capture14();
  if(name==='editor'&&!tandem11){
     const t=$('.right4 h1');
@@ -7931,9 +8359,9 @@ function decorate11(name){
    const fields=$('.intro .fields');
    if(fields&&!window.MeijiExport&&!$('.apk12')){
      const label=L5('Pobierz APK','Download APK','APK 다운로드');
-     fields.insertAdjacentHTML('beforeend','<a class="apk12" href="./Kroniki-Meiji-v12.apk" download="Kroniki-Meiji-v12.apk">'+icon('android13',23)+'<span>'+label+'</span><small>Android · 31 MB</small></a>')
+     fields.insertAdjacentHTML('beforeend','<a class="apk12" href="./Kroniki-Meiji-v12.apk?v=12.3" download="Kroniki-Meiji-v12.apk">'+icon('android13',23)+'<span>'+label+'</span><small>Android · 31 MB</small></a>')
    }
-   const f=$('.foot');if(f)f.innerHTML=L5('Kroniki Meiji','Meiji Chronicles','메이지 연대기')+' &nbsp; / &nbsp; 1884 &nbsp; — &nbsp; V12.2'
+   const f=$('.foot');if(f)f.innerHTML=L5('Kroniki Meiji','Meiji Chronicles','메이지 연대기')+' &nbsp; / &nbsp; 1884 &nbsp; — &nbsp; V12.3'
  }
  if(!['play','result'].includes(name)||!here11())return;
  const r=activeJourney(),x=r.state.x;
@@ -7950,14 +8378,14 @@ function decorate11(name){
 }
 
 function files11(){
- panel5(L5('Zapis podróży','Journey save','여정 저장'),'<p><b>'+safe(faces.map(displayName).join(' & '))+'</b> · '+runs.map(a=>a.length).join(' + ')+' / 200</p><p>'+L5('Ten plik zawiera obie postacie, zapieczętowane decyzje i wspólną kronikę. Profile solo mają własne zapisy.','This file contains both characters, sealed choices and the shared chronicle. Solo saves stay separate.','두 주인공, 봉인한 선택과 공동 기록이 한 파일에 저장된다. 개인 기록은 따로 보관된다.')+'</p><div class="fileList">'+saveBtn+upload+b11('edit4',0,L5('Wygląd postaci','Edit portraits','외모 변경'))+b11('home',0,L5('Strona tytułowa','Title screen','첫 화면'))+b11('reset',0,L5('Nowy duet','Restart duo','공동 여정 초기화'))+'</div>')
+ panel5(L5('Zapis podróży','Journey save','여정 저장'),'<p><b>'+safe(faces.map(displayName).join(' & '))+'</b> · '+runs.map(a=>a.length).join(' + ')+' / 200</p><p>'+L5('Ten plik zawiera obie postacie, zapieczętowane decyzje i wspólną kronikę. Profile solo mają własne zapisy.','This file contains both characters, sealed choices and the shared chronicle. Solo saves stay separate.','두 주인공, 봉인한 선택과 공동 기록이 한 파일에 저장된다. 개인 기록은 따로 보관된다.')+'</p>'+cloudBadge15()+'<div class="fileList">'+saveBtn+upload+b11('edit4',0,L5('Wygląd postaci','Edit portraits','외모 변경'))+b11('home',0,L5('Strona tytułowa','Title screen','첫 화면'))+b11('reset',0,L5('Nowy duet','Restart duo','공동 여정 초기화'))+'</div>')
 }
 function help11(){
  panel5(L5('Kroniki Meiji','Meiji Chronicles','메이지 연대기'),clockHelp11()+'<p>'+L5('Rok 1884. Do czasów Tanjiro pozostało jeszcze całe pokolenie. Dziewięcioro Hashirów próbuje zamknąć szlak do twierdzy. Zwycięstwo ocali dolinę. Korpus będzie nadal walczył w innych prowincjach.','It is 1884, a generation before Tanjiro. Nine Hashira try to seal the route to a fortress. Victory can save the valley. The Corps will keep fighting in other provinces.','1884년, 탄지로가 활약하기 한 세대 전이다. 아홉 주가 요새로 통하는 길을 봉쇄하려 한다. 승리하면 계곡을 지킬 수 있다. 다른 지방에서는 귀살대의 전투가 계속된다.')+'</p><p>'+L5('Masz 100 głównych decyzji. Klawisze A–G lub 1–7 wybierają odpowiedź, Enter ją potwierdza. Dodatkowe sceny na szlaku rozwijają umiejętności, zmieniają relacje i zasoby. Pod portretem znajdziesz Korpus, techniki, ekwipunek i pocztę.','Make 100 main decisions. Use A–G or 1–7 to select, Enter to confirm. Extra scenes affect skills, relationships and resources. Below your portrait are the Corps, forms, gear and mail.','주요 선택은 100개다. A~G 또는 1~7로 고르고 Enter로 확정한다. 추가 장면은 능력과 인연, 자원에 영향을 준다. 초상화 아래에서 귀살대, 형, 장비, 편지를 볼 수 있다.')+'</p><p>'+L5('W duecie każde z was podejmuje 100 decyzji. Na jednym ekranie grajcie na zmianę. Na osobnych urządzeniach wybierzcie „Gracze i znajomi”. Dodajcie się po nazwie gracza, a potem zaproście do wyprawy. Każde z was może ustawić własny język.','Each of you makes 100 decisions. On one device, take turns. On separate devices, open “Players & friends”. Add each other by player name, then invite your friend to play. You can use different languages.','각자 100번의 선택을 한다. 한 기기에서는 번갈아 플레이한다. 각자 기기에서 ‘플레이어와 친구’를 열고 이름으로 친구를 추가한 후 게임에 초대한다. 언어는 각자 설정할 수 있다.')+'</p><p>'+L5('Po otwarciu obu pieczęci zajrzyjcie do zakładki Duet. We wspólnym dzienniku porównacie swoje odpowiedzi. Podczas oczekiwania można ruszyć w drogę. Bohaterowie poznają się na treningu. Do wspólnej misji oboje muszą pozostać w szyku i w tym samym miejscu.','After both seals open, go to Duo to compare choices in your shared journal. You can travel while waiting. Your characters meet during training. For joint missions both of you must stay together in formation.','두 사람의 선택이 모두 공개되면 동행 탭의 공동 일지에서 서로의 답을 볼 수 있다. 기다리면서 이동할 수도 있다. 주인공들은 수련 중 처음 만난다. 공동 임무를 수행하려면 두 사람 모두 같은 장소에서 대열을 유지해야 한다.')+'</p><p>'+L5('Śmierć i wycofanie kończą służbę. Dalsze odpowiedzi mierzą wyłącznie potencjał. W pliku zapisu pozostaje prawdziwy los. Do końcowej prognozy w duecie potrzeba 100 odpowiedzi od każdej osoby.','Death and retirement end field service. Further answers explore potential only. The save preserves your actual fate. A full joint forecast requires 100 answers from each person.','사망이나 은퇴 후에는 현역으로 돌아갈 수 없다. 이후 응답은 가능성만 측정하며 실제 운명은 저장된다. 공동 예측에는 두 사람 모두 100번의 응답이 필요하다.')+'</p>'+worldNote11())
 }
 function action11(act,el){
  const v=el.dataset.v;
- if(act==='pair11'){launchPair11();return true}
+ if(act==='pair11'){beforePlay15(launchPair11);return true}
  if(act==='help'&&(here11()||page==='home'||page==='editor')){help11();return true}
  if(!here11())return false;
  if(act==='files'&&tandem11){files11();return true}
