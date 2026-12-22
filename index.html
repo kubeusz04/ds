@@ -1296,7 +1296,14 @@ html:lang(ko){--body:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-s
 .friends12 summary{cursor:pointer;padding:7px 0;font-weight:700}
 .friends12 summary:hover{color:var(--red)}
 .friends12 .me12 .plain{margin:0}
-.friends12 #restore12{display:none}</style></head>
+.friends12 #restore12{display:none}
+.intro .fields{flex-wrap:wrap}
+.intro .apk12{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;flex-basis:100%;text-decoration:none;font:700 18px/1.2 var(--label);text-transform:uppercase;color:var(--ink)}
+.intro .apk12 svg,.intro .apk12:hover span{color:var(--red)}
+.intro .apk12 span{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
+.intro .apk12 small{font-size:14px;color:#504b4b;text-transform:none}
+.intro .apk12:focus-visible{outline:2px solid var(--red);outline-offset:1px}
+:lang(ko) .intro .apk12{font-size:16px}</style></head>
 <body>
 <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
 <symbol id="katana" viewBox="0 0 90 32"><path fill="currentColor" stroke="none" d="M1 29Q23 27 61 12L60 8Q18 23 1 29M57 5L63 19L66 18L60 4ZM62 7L85 0L87 5L64 12Z"/></symbol>
@@ -7516,6 +7523,11 @@ function rail11(r){
 function decorate11(name){
  document.body.classList.toggle('era11',here11()||name==='home');
  if(name==='home'){
+   const fields=$('.intro .fields');
+   if(fields&&!window.MeijiExport&&!$('.apk12')){
+     const label=L5('Pobierz APK','Download APK','APK 다운로드');
+     fields.insertAdjacentHTML('beforeend','<a class="apk12" href="./Kroniki-Meiji-v12.apk" download="Kroniki-Meiji-v12.apk">'+icon('save5',19)+'<span>'+label+'</span><small>Android · 31 MB</small></a>')
+   }
    const f=$('.foot');if(f)f.innerHTML='KUBA &amp; YUNA &nbsp; / &nbsp; '+L5('Kroniki Meiji','Meiji Chronicles','메이지 연대기')+' &nbsp; / &nbsp; 1884 &nbsp; — &nbsp; V12'
  }
  if(!['play','result'].includes(name)||!here11())return;
