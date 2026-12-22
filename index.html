@@ -1107,7 +1107,19 @@ html:lang(ko){--body:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-s
 .live11 svg{flex:none}.live11 span{display:grid;flex:1;min-width:0}.live11 small{color:#ebdfd3;font-size:14px;letter-spacing:0;text-transform:none;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;margin-top:3px}
 .live11 b{font-variant-numeric:tabular-nums;white-space:nowrap}.era11 .live11:hover{background:#a91920}.era11 .left5{gap:10px}
 .era11 .left5 .mapMini{height:clamp(92px,15svh,170px);min-height:84px}
-.wifi11 .ringIcon11{font:800 26px/1 sans-serif;color:var(--red)}
+.pairGo11>svg:first-child,.intro .fields .plain svg{color:var(--red);flex:none}
+.pairGo11:hover>svg:first-child{color:white}
+.pairGo11>svg:first-child,.intro .fields svg{stroke-width:2}
+.slots4 [data-name13]{display:block;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font:inherit}
+.slots4 button,.slots4 button span{min-width:0}
+.name4 input{scroll-margin-top:min(28vh,245px)}
+.name4 input:user-invalid{outline:2px solid var(--red)}
+.presets4 button,.below4 button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.presets4 button svg,.below4 button svg,.actionIcon13{flex:none}
+.actionIcon13{display:inline-flex;align-items:center;vertical-align:middle;margin-inline-end:5px}
+.actionIcon13 svg,.presets4 svg,.below4 svg{stroke-width:2}
+.netStrip11 span svg,.vowSync11 svg{vertical-align:middle;margin-right:5px}
+.friends12 .connection12 button{overflow-wrap:anywhere}
 .drawer.archive11{width:min(96vw,1080px);max-height:94svh}.drawer.country11{width:min(96vw,1150px);max-height:94svh}
 .drawer:where(.link11,.vows11,.transfer11){width:min(94vw,670px)}
 .drawer:where(.archive11,.country11,.link11,.vows11,.transfer11) .inside5{padding:18px clamp(14px,2.4vw,36px) 25px}
@@ -1306,6 +1318,23 @@ html:lang(ko){--body:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-s
 :lang(ko) .intro .apk12{font-size:16px}</style></head>
 <body>
 <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="folder13" viewBox="0 0 24 24"><path d="M2 18V5a1 1 0 0 1 1-1h6l2 3h8a1 1 0 0 1 1 1v2M2 19l3-8h17l-3 9H3z"/><path d="M10 15h5m-2-2 2 2-2 2"/></symbol>
+<symbol id="save13" viewBox="0 0 24 24"><path d="M4 3h12l4 4v14H4zM8 3v6h8V3M8 21v-7h8v7"/><path d="M13 5v2"/></symbol>
+<symbol id="android13" viewBox="0 0 24 24"><path d="m6 3 2 3m10-3-2 3M2 14a10 9 0 0 1 20 0Z" fill="currentColor"/><circle cx="8" cy="10" r="1" fill="white" stroke="none"/><circle cx="16" cy="10" r="1" fill="white" stroke="none"/><path d="M12 15v7m-4-4 4 4 4-4"/></symbol>
+<symbol id="twin13" viewBox="0 0 24 24"><path d="M2 3l4 1 12 12-2 2L4 6zm12 16 5-5m-2 3 5 5M22 3l-4 1-4 4 2 2 4-4zM9 13l-4 4 2 2 4-4M4 14l6 6m-4-2-4 4"/></symbol>
+<symbol id="friend13" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2Z M19 6v6m-3-3h6"/><path d="m6 14 5 7m1-7-3 4"/></symbol>
+<symbol id="edit13" viewBox="0 0 24 24"><path d="M19 13v7H3V5h8M8 16l1-5L18 2l4 4-9 9zM15 5l4 4M9 11l4 4"/></symbol>
+<symbol id="image13" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="8" cy="9" r="2"/><path d="m3 18 5-5 3 3 5-6 6 7"/></symbol>
+<symbol id="restore13" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8M12 7v5l3 2"/></symbol>
+<symbol id="dice13" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 7h.1M7 17h.1M17 7h.1M17 17h.1M12 12h.1" stroke-width="3"/></symbol>
+<symbol id="key13" viewBox="0 0 24 24"><path d="M10 10a6 6 0 1 1 4 4l-2 2H9v3H6v3H2v-4z"/><circle cx="16" cy="7" r="1"/></symbol>
+<symbol id="home13" viewBox="0 0 24 24"><path d="M2 11 12 2l10 9M5 10v11h14V10M10 21v-7h4v7"/></symbol>
+<symbol id="check13" viewBox="0 0 24 24"><path stroke-width="2.7" d="m3 12 6 6L21 5"/></symbol>
+<symbol id="close13" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+<symbol id="send13" viewBox="0 0 24 24"><path d="m2 10 20-8-7 20-4-9zM11 13 22 2"/></symbol>
+<symbol id="back13" viewBox="0 0 24 24"><path d="M4 12h16M11 5l-7 7 7 7"/></symbol>
+<symbol id="help13" viewBox="0 0 24 24"><path d="M5 21h14V6H5zM3 3h18v3H3zM3 18h18v3H3zM10 10a2.1 2.1 0 1 1 3 2l-1 1m0 2h.01"/></symbol>
+<symbol id="pdf13" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6"/></symbol>
 <symbol id="katana" viewBox="0 0 90 32"><path fill="currentColor" stroke="none" d="M1 29Q23 27 61 12L60 8Q18 23 1 29M57 5L63 19L66 18L60 4ZM62 7L85 0L87 5L64 12Z"/></symbol>
 <symbol id="arrow" viewBox="0 0 30 20"><path d="M1 10H28M19 2L28 10L19 18"/></symbol>
 <symbol id="up" viewBox="0 0 24 24"><path d="M3 14V21H21V14M12 16V3L6 9M12 3L18 9"/></symbol>
@@ -1333,7 +1362,7 @@ html:lang(ko){--body:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-s
 <label for="level5"><span id="volumeLabel5">Głośność</span> <output id="vol5" for="level5"></output></label>
 <input id="level5" type="range" min="0" max="100" step="1" value="34">
 </div>
-</div><button class="round" data-do="help" aria-label="Pomoc">?</button></div></header>
+</div><button class="round" data-do="help" aria-label="Pomoc"><svg aria-hidden="true" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#help13"/></svg></button></div></header>
 <p id="notice" hidden role="alert"></p><main id="main"></main>
 <input type="file" id="file" accept=".json,application/json" hidden>
 <dialog id="dialog" aria-labelledby="modalHeading"></dialog><div id="toast" role="status" hidden></div>
@@ -3110,11 +3139,11 @@ function toast(msg){
  }
  e.textContent=msg;e.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.hidden=true,2400)
 }
-let upload;bind5(()=>{upload='<button class="plain" data-do="upload">'+icon('up')+(L5("Wczytaj zapis","Load save","불러오기")+'</button>')});
-let saveBtn;bind5(()=>{saveBtn='<button class="plain" data-do="download">'+icon('up',22,true)+(L5("Pobierz zapis","Download save","저장 파일 받기")+'</button>')});
+let upload;bind5(()=>{upload='<button class="plain" data-do="upload">'+icon('folder13')+(L5("Wczytaj zapis","Load save","불러오기")+'</button>')});
+let saveBtn;bind5(()=>{saveBtn='<button class="plain" data-do="download">'+icon('save13',22)+(L5("Pobierz zapis","Download save","저장 파일 받기")+'</button>')});
 
 // Każda próba ma własny portret. Żadne z tych pól nie jest argumentem symulacji.
-let players,robes,cloth,irises,eyeNames;bind5(()=>{players=['Kuba','Yuna'],robes=[L5("Laguna","Lagoon","청록"),L5("Szafir","Sapphire","사파이어"),L5("Śliwka","Plum","자두"),L5("Karmazyn","Crimson","진홍"),L5("Sakura","Cherry blossom","벚꽃"),L5("Bursztyn","Amber","호박색"),L5("Sosna","Pine","솔잎"),L5("Srebro","Silver","은색"),L5("Grafit","Graphite","흑연색")],
+let players,robes,cloth,irises,eyeNames;bind5(()=>{players=[L5("Postać 1","Character 1","인물 1"),L5("Postać 2","Character 2","인물 2")],robes=[L5("Laguna","Lagoon","청록"),L5("Szafir","Sapphire","사파이어"),L5("Śliwka","Plum","자두"),L5("Karmazyn","Crimson","진홍"),L5("Sakura","Cherry blossom","벚꽃"),L5("Bursztyn","Amber","호박색"),L5("Sosna","Pine","솔잎"),L5("Srebro","Silver","은색"),L5("Grafit","Graphite","흑연색")],
 cloth=['#008c92','#4067c8','#9553c2','#c13243','#f1849e','#e9a23c','#4d9166','#c3cdda','#414960'],
 irises=['#81705b','#74b1fa','#82dbac','#fac059','#c696ff','#fc5961'],
 eyeNames=[L5("Naturalne","Natural","기본"),L5("Błękit","Sky blue","하늘색"),L5("Jadeit","Jade","비취"),L5("Złoto","Gold","금색"),L5("Ametyst","Amethyst","자수정"),L5("Rubin","Ruby","루비")]});
@@ -3122,16 +3151,27 @@ let looks,skins,skinNames,hairNames,hairShades,hairColors,faceNames,eyeShapes,mo
 hairNames=[L5("Na bok","Side-swept","옆가르마"),L5("Rozpuszczone","Loose","긴 생머리"),L5("Burza","Wild","헝클어진 머리"),L5("Kucyk","Ponytail","포니테일"),L5("Bob","Bob","단발"),L5("Kitsune","Kitsune","여우"),L5("Kwiaty","Blossoms","꽃장식"),L5("Warkocze","Braids","땋은 머리"),L5("Grzywa","Mane","갈기")],
 hairShades=['#32211f','#10101b','#74513b','#bf5226','#eac377','#e2e7fa','#90233b','#6d458b','#134777','#087d79','#dd7796'],
 hairColors=[L5("Ciemny brąz","Dark brown","짙은 갈색"),L5("Czerń","Black","검정"),L5("Kasztan","Chestnut","밤색"),L5("Miedź","Copper","구리색"),L5("Blond","Blond","금발"),L5("Srebro","Silver","은색"),L5("Wiśnia","Cherry","체리"),L5("Śliwka","Plum","자두"),L5("Granat","Navy","남색"),L5("Turkus","Turquoise","청록색"),L5("Róż","Pink","분홍색")],
-faceNames=['Kuba','Yuna',L5("Kanciasta","Angular","각진 얼굴"),L5("Owalna","Oval","타원형")],
+faceNames=[L5("Wyrazista","Defined","뚜렷한 얼굴"),L5("Łagodna","Soft","부드러운 얼굴"),L5("Kanciasta","Angular","각진 얼굴"),L5("Owalna","Oval","타원형")],
 eyeShapes=[L5("Spokojne","Calm","차분한 눈"),L5("Migdałowe","Almond","아몬드형"),L5("Ostre","Sharp","날카로운 눈"),L5("Duże","Wide","큰 눈")],mouthNames=[L5("Uśmiech","Smile","미소"),L5("Delikatne","Soft","부드러움"),L5("Poważne","Serious","진지함"),L5("Półuśmiech","Half-smile","옅은 미소")],
 browNames=[L5("Gęste","Thick","짙은 눈썹"),L5("Subtelne","Fine","가는 눈썹"),L5("Skośne","Slanted","치켜올린 눈썹"),L5("Łuk","Arched","아치형")],lenses=[L5("Brak","None","없음"),L5("Prostokątne","Rectangular","사각테"),L5("Okrągłe","Round","둥근 테"),L5("Złote","Gold","금테")],
 piercing=[L5("Brak","None","없음"),L5("Złoto","Gold","금색"),L5("Krople","Drops","물방울"),L5("Rubiny","Rubies","루비")],
 places=[L5("Gospoda","Inn","여관"),L5("Glicynia","Wisteria","등꽃"),L5("Most","Bridge","다리"),L5("Twierdza","Fortress","요새")],
 scars4=[L5("Brak","None","없음"),L5("Cięcie","Slash","칼자국"),L5("Krzyż","Cross","십자 흉터"),L5("Dwa ślady","Two scars","흉터 두 줄"),L5("Piegi","Freckles","주근깨")]});
 const fieldSizes={id:2,look:4,coat:cloth.length,eye:irises.length,scar:5,sky:4,hair:9,shade:11,face:4,skin:6,shape:4,brow:4,mouth:4,glasses:4,ear:4};
-const initialFace=id=>({id,name:players[id],look:id,coat:id?2:0,eye:0,scar:0,sky:id?1:3,hair:id,shade:id,face:id,skin:0,shape:id,brow:id,mouth:id,glasses:id?0:1,ear:0});let actor=0,faces=[initialFace(0),initialFace(1)],runs=[[],[]],duo=false,tab4=0,paused=null;
+const initialFace=id=>({id,name:'',look:id,coat:id?2:0,eye:0,scar:0,sky:id?1:3,hair:id,shade:id,face:id,skin:0,shape:id,brow:id,mouth:id,glasses:id?0:1,ear:0});let actor=0,faces=[initialFace(0),initialFace(1)],runs=[[],[]],duo=false,tab4=0,paused=null;
 const safe=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
-const displayName=p=>p.name.trim()||players[p.id];
+const typedName13=value=>value.replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/gu,"").trim();
+const displayName=p=>typedName13(p.name)||players[p.id];
+const mapLetter13=i=>safe(Array.from(typedName13(faces[i].name))[0]?.toUpperCase()||String(i+1));
+const fileName13=i=>typedName13(faces[i].name).replace(/[^\p{L}\p{N}_-]+/gu,'-').replace(/^-+|-+$/g,'')||('P'+(i+1));
+function requireName13(){
+ const missing=[actor,...(tandem11&&!net11?[1-actor]:[])].find(i=>!typedName13(faces[i].name));
+ if(missing===undefined){for(const i of tandem11&&!net11?[0,1]:[actor])faces[i].name=typedName13(faces[i].name);return true}
+ if(missing!==actor){setSlot(missing);drawOptions()}
+ const input=$('#nickname4');
+ input.setCustomValidity(L5("Wpisz imię lub pseudonim.","Enter a name or nickname.","이름 또는 별명을 입력하세요."));
+ input.focus({preventScroll:true});input.scrollIntoView({block:"center"});input.reportValidity();return false
+}
 const faceNow=()=>faces[actor];
 const loadedImage=src=>{const i=new Image();i.src=src;return i};
 
@@ -3466,13 +3506,13 @@ function updatePaint(){
 async function saveArt(pair){
  await loadedArt;await document.fonts.ready;
  const c=document.createElement('canvas'),p=faceNow();drawCard(c,p,pair,page==='editor'?null:activeJourney());
- c.toBlob(blob=>downloadBlob11(blob,(pair?L5("Kuba-i-Yuna","Kuba-and-Yuna","쿠바와-유나"):players[p.id])+'-Manga.png'),'image/png')
+ c.toBlob(blob=>downloadBlob11(blob,(pair?fileName13(0)+'-'+fileName13(1):fileName13(p.id))+'-Manga.png'),'image/png')
 }
 function enterEditor(){
  if(page==='play')paused={id:actor,current,selected};else if(page!=='editor')paused=null;
  if(page!=='editor'){duo=false;tab4=0;printColor=false}
  $('#art').className='scene';$('#art').style.setProperty('--pos','0 0');
- setPage('editor',('<section class="atelier"><div class="left4"><div class="stand4"><canvas id="preview4" width="900" height="1080" role="img" aria-label="'+L5("Podgląd portretu","Portrait preview","초상화 미리보기")+'"></canvas></div><div class="previewTools"><div class="toggle4"><button data-do="solo" aria-pressed="true">'+L5("Solo","Solo","혼자")+'</button><button data-do="together" aria-pressed="false">'+L5("Razem","Together","함께")+'</button></div><button class="plain" data-do="proof" aria-pressed="false">'+L5("Kolor","Color","컬러")+'</button><button class="plain" data-do="png">')+icon('up',19,true)+(L5("Pobierz PNG","Save PNG","PNG 저장")+'</button></div></div><div class="right4"><h1 tabindex="-1">'+L5("Stwórz postać","Create character","캐릭터 만들기")+'</h1><p class="hint4">'+L5("Każda postać ma własną podróż. Rany z wyprawy zobaczysz w grze.","Each character has a separate journey. Wounds appear on your portrait as you play.","캐릭터마다 여정이 따로 저장됩니다. 여행 중 입은 상처는 게임 속 모습에 나타납니다.")+'</p><div id="options4"></div></div></section>'));
+ setPage('editor',('<section class="atelier"><div class="left4"><div class="stand4"><canvas id="preview4" width="900" height="1080" role="img" aria-label="'+L5("Podgląd portretu","Portrait preview","초상화 미리보기")+'"></canvas></div><div class="previewTools"><div class="toggle4"><button data-do="solo" aria-pressed="true">'+L5("Solo","Solo","혼자")+'</button><button data-do="together" aria-pressed="false">'+L5("Razem","Together","함께")+'</button></div><button class="plain" data-do="proof" aria-pressed="false">'+L5("Kolor","Color","컬러")+'</button><button class="plain" data-do="png">')+icon('image13',19)+(L5("Pobierz PNG","Save PNG","PNG 저장")+'</button></div></div><div class="right4"><h1 tabindex="-1">'+L5("Stwórz postać","Create character","캐릭터 만들기")+'</h1><p class="hint4">'+L5("Każda postać ma własną podróż. Rany z wyprawy zobaczysz w grze.","Each character has a separate journey. Wounds appear on your portrait as you play.","캐릭터마다 여정이 따로 저장됩니다. 여행 중 입은 상처는 게임 속 모습에 나타납니다.")+'</p><div id="options4"></div></div></section>'));
  if(tandem11)editPair11();drawOptions();if(net11)netEditor11()
 }
 function drawOptions(){
@@ -3490,13 +3530,13 @@ function drawOptions(){
  ()=>label(L5("Okulary","Glasses","안경"))+choices4('glasses',lenses)+label(L5("Kolczyki","Earrings","귀걸이"))+choices4('ear',piercing)+label(L5("Ślady na twarzy","Facial marks","얼굴의 흔적"))+choices4('scar',scars4),
  ()=>label(L5("Tło portretu","Portrait background","초상화 배경"),places[p.sky])+'<div class="places4">'+places.map((x,i)=>button4('sky',i,'<span class="sheet" style="'+spot(cardScenes[i])+'"></span>'+x)).join('')+'</div>'
  ][tab4]();
- $('#options4').innerHTML='<div class="slots4">'+players.map((x,i)=>'<button data-do="slot" data-v="'+i+'" aria-pressed="'+(i===actor)+'"><canvas data-mini="'+i+'"></canvas><span>'+x+'<small>'+(runs[i].length===100?L5("Akta gotowe","Dossier ready","기록 완성"):runs[i].length?runs[i].length+' / 100':L5("Nowa próba","New attempt","다시 도전"))+'</small></span></button>').join('')+'</div>'+
- ('<label class="name4">'+L5("Imię lub pseudonim","Name or nickname","이름 또는 별명")+'<input id="nickname4" autocomplete="off" maxlength="24" placeholder="')+players[actor]+'" value="'+safe(p.name)+'"></label>'+
+ $('#options4').innerHTML='<div class="slots4">'+players.map((x,i)=>'<button data-do="slot" data-v="'+i+'" aria-pressed="'+(i===actor)+'"><canvas data-mini="'+i+'"></canvas><span><b data-name13="'+i+'">'+safe(displayName(faces[i]))+'</b><small>'+(runs[i].length===100?L5("Akta gotowe","Dossier ready","기록 완성"):runs[i].length?runs[i].length+' / 100':L5("Nowa próba","New attempt","다시 도전"))+'</small></span></button>').join('')+'</div>'+
+ ('<label class="name4">'+L5("Imię lub pseudonim","Name or nickname","이름 또는 별명")+'<input id="nickname4" autocomplete="off" required maxlength="24" placeholder="')+L5("Wpisz imię","Enter a name","이름 입력")+'" value="'+safe(p.name)+'"></label>'+
  '<div class="tabs4">'+[L5("Włosy","Hair","머리"),L5("Twarz","Face","얼굴"),L5("Oczy","Eyes","눈"),L5("Strój","Outfit","의상"),L5("Detale","Details","장식"),L5("Tło","Backdrop","배경")].map((t,i)=>'<button data-do="tab4" data-v="'+i+'" aria-pressed="'+(tab4===i)+'">'+t+'</button>').join('')+'</div><div class="body4">'+box+'</div>'+
- ('<div class="presets4"><button data-do="restore">'+L5("Przywróć podobieństwo","Restore likeness","원래 모습으로")+'</button><button data-do="shuffle">'+L5("Losuj wygląd","Randomize","무작위 외모")+'</button></div><button class="btn continue4" data-do="go4">')+(tandem11?goPairLabel11():a?progressLabel():L5("Wyrusz w drogę","Begin journey","여정 시작"))+icon('arrow',27)+'</button>'+
- ('<div class="below4"><button data-do="home">'+L5("Wróć","Back","뒤로")+'</button>')+(a?('<button data-do="reset">'+L5("Nowa próba","New attempt","다시 도전")+'</button>'):('<button data-do="upload">'+L5("Wczytaj zapis","Load save","불러오기")+'</button>'))+'</div>';
+ '<div class="presets4"><button data-do="restore">'+icon('restore13',17)+(L5("Przywróć wygląd","Reset look","외모 초기화")+'</button><button data-do="shuffle">')+icon('dice13',17)+(L5("Losuj wygląd","Randomize","무작위 외모")+'</button></div><button class="btn continue4" data-do="go4">')+(tandem11?goPairLabel11():a?progressLabel():L5("Wyrusz w drogę","Begin journey","여정 시작"))+icon('arrow',27)+'</button>'+
+ '<div class="below4"><button data-do="home">'+icon('back13',18)+(L5("Wróć","Back","뒤로")+'</button>')+(a?'<button data-do="reset">'+icon('restore13',18)+(L5("Nowa próba","New attempt","다시 도전")+'</button>'):'<button data-do="upload">'+icon('folder13',19)+(L5("Wczytaj zapis","Load save","불러오기")+'</button>'))+'</div>';
  if(net11)netEditor11();
- $('#nickname4').oninput=e=>{p.name=e.target.value;persist();updatePaint()};
+ $('#nickname4').oninput=e=>{e.target.setCustomValidity('');p.name=e.target.value;p.manualName=true;const label=$('[data-name13="'+actor+'"]');if(label)label.textContent=displayName(p);persist();updatePaint()};
  updatePaint()
 }
 function setSlot(n){runs[actor]=choices;actor=n;choices=runs[n];persist()}
@@ -3511,6 +3551,7 @@ function editAction(el){
  if(a==='png')saveArt(page==='editor'&&duo);
  if(a==='together'||a==='solo')displayPair(a==='together');
  if(a==='go4'){
+   if(!requireName13())return;
    if(net11){readyNet11();return}
    embark11();
    const x=paused;paused=null;resume();if(x&&x.id===actor&&x.current===current&&x.selected>=0&&['question','event'].includes(trip().phase))pick(x.selected)
@@ -3519,7 +3560,7 @@ function editAction(el){
    if(a==='slot')setSlot(id);
    if(a==='tab4')tab4=id;
    if(a==='paint')p[el.dataset.key]=id;
-   if(a==='restore')faces[actor]={...initialFace(actor),name:p.name};
+   if(a==='restore')faces[actor]={...initialFace(actor),name:p.name,manualName:true};
    if(a==='shuffle'){for(let [k,n] of Object.entries(fieldSizes))if(k!=='id')p[k]=Math.floor(Math.random()*n)}
    persist();drawOptions();
    const selector='[data-do="'+a+'"]'+(el.dataset.key?'[data-key="'+el.dataset.key+'"]':'')+(Number.isInteger(id)?'[data-v="'+id+'"]':'');
@@ -3532,7 +3573,7 @@ function decorate4(){
  if(page==='result'){
    $('.cover').insertAdjacentHTML('afterbegin',('<button class="card4" data-do="stats" title="'+L5("Stan na koniec podróży","Condition at journey’s end","여정이 끝날 때의 상태")+'"><canvas id="dossier4" width="900" height="1080" aria-label="'+L5("Portret na koniec podróży","Portrait at journey’s end","여정이 끝날 때의 초상화")+'"></canvas></button>'));
    $('.cover h1').insertAdjacentHTML('afterend','<p class="pname4">'+safe(displayName(p))+'</p>');
-   $('.end').insertAdjacentHTML('afterbegin','<button class="plain" data-do="png">'+icon('up',18,true)+(L5("Portret PNG","Portrait PNG","초상화 PNG")+'</button>'))
+   $('.end').insertAdjacentHTML('afterbegin','<button class="plain" data-do="png">'+icon('image13',18)+(L5("Portret PNG","Portrait PNG","초상화 PNG")+'</button>'))
  }
  if(page==='play'||page==='result'||page==='home')updatePaint()
 }
@@ -3704,9 +3745,10 @@ function home(){
  restoreSolo11();paused=null;
  setPage('home',('<section class="intro"><h1 tabindex="-1"><span>'+L5("Droga do","Path to","주(柱)가")+'</span> '+L5("Hashiry","Hashira","되는 길")+'</h1><p>'+L5("Sto decyzji. Jedno życie.","One hundred choices. One life.","백 번의 선택, 단 한 번의 삶.")+'</p>')+
  (choices.length?'<button data-do="edit4" class="selected4"><canvas data-mini="'+actor+'"></canvas>'+safe(displayName(faceNow()))+'</button>':'')+
- '<button id="begin" class="btn" data-do="resume">'+icon('katana',62)+progressLabel()+icon('arrow',31)+'</button>'+titlePair11()+networkTitle11()+'<div class="fields">'+upload+(choices.length?('<button class="plain" data-do="edit4">'+L5("Zmień postać","Change character","캐릭터 변경")+'</button>'):'')+('</div></section><footer class="foot">'+L5("Kuba i Yuna &nbsp; / &nbsp; Wydanie mangowe &nbsp; / &nbsp; Spoilery z mangi i anime","Kuba &amp; Yuna &nbsp; / &nbsp; Manga edition &nbsp; / &nbsp; Manga and anime spoilers","쿠바와 유나 &nbsp; / &nbsp; 만화판 &nbsp; / &nbsp; 원작 만화와 애니메이션 스포일러 포함")+'</footer>'))
+ '<button id="begin" class="btn" data-do="resume">'+icon('katana',62)+progressLabel()+icon('arrow',31)+'</button>'+titlePair11()+networkTitle11()+'<div class="fields">'+upload+(choices.length?'<button class="plain" data-do="edit4">'+icon('edit13',19)+(L5("Zmień postać","Change character","캐릭터 변경")+'</button>'):'')+('</div></section><footer class="foot">'+L5("Wydanie mangowe","Manga edition","만화판")+'</footer>'))
 }
 function resume(){
+ if(!net11&&(tandem11?faces:[faceNow()]).some(f=>!typedName13(f.name))){enterEditor();return}
  if(net11&&networkWait11())return;
  if(trip().phase==='full'){finish();return}
  if(trip().phase==='brief'){shortReport();return}
@@ -3853,7 +3895,9 @@ function decode(s,fallback=actor,pairMode=false){
  if(![mark,format11,'droga-do-hashiry/4','droga-do-hashiry/3','droga-do-hashiry/2','droga-do-hashiry/1'].includes(o?.wersja)||!Array.isArray(a)||a.length>100||!a.every((v,i)=>Number.isInteger(v)&&v>=0&&v<Q[i].opts.length))throw Error(L5("zapis","save","저장"));
  const p=[mark,format11,'droga-do-hashiry/4'].includes(o.wersja)?o.postac:faces[fallback];
  if(!p||typeof p.name!=='string'||p.name.length>24||/[\x00-\x1f]/.test(p.name))throw Error(L5("postać","character","캐릭터"));
- const f={name:p.name};
+ // Only old templates need a new name. A player can still deliberately type the same name.
+ const preset=p.manualName!==true&&p.name===["Kuba","Yuna"][p.id];
+ const f={name:preset?"":p.name,...(p.manualName===true?{manualName:true}:{})};
  for(const [k,n] of Object.entries(fieldSizes)){
    if(!Number.isInteger(p[k])||p[k]<0||p[k]>=n)throw Error(L5("postać","character","캐릭터"));f[k]=p[k]
  }
@@ -3863,7 +3907,7 @@ function decode(s,fallback=actor,pairMode=false){
 function notice(){let e=$('#notice');e.hidden=false;e.textContent=L5("Automatyczny zapis jest niedostępny. Przed wyjściem pobierz zapis do pliku.","Autosave isn’t available. Download your save before leaving.","자동 저장을 사용할 수 없습니다. 나가기 전에 저장 파일을 내려받으세요.")}
 function persist(){runs[actor]=choices;if(tandem11){if(net11)saveAvatarOnline11();else storePair11();return}try{localStorage.setItem(key+'.'+actor,pack());localStorage.setItem(key,String(actor));$('#notice').hidden=true}catch{notice()}}
 function download(){
- downloadBlob11(new Blob([pack()],{type:'application/json'}),L5("Droga-do-Hashiry-","Path-to-Hashira-","주가-되는-길-")+(tandem11?"Kuba-Yuna":players[actor])+'-'+choices.length+'.json');
+ downloadBlob11(new Blob([pack()],{type:'application/json'}),L5("Droga-do-Hashiry-","Path-to-Hashira-","주가-되는-길-")+(tandem11?fileName13(0)+'-'+fileName13(1):fileName13(actor))+'-'+choices.length+'.json');
 }
 $('#file').onchange=async e=>{
  const f=e.target.files[0];e.target.value='';if(!f)return;
@@ -3934,7 +3978,7 @@ document.addEventListener('click',ev=>{
  case 'stats':stats5();break;
  case 'log5':log5(Number(el.dataset.v),el.dataset.memory);break;
  case 'backAtlas5':atlas5(null,slide);break;
- case 'files':panel5(L5("Zapis podróży","Save your journey","여정 저장"),'<p><b>'+safe(displayName(faceNow()))+'</b> · '+choices.length+(' / 100</p><p>'+L5("W pliku znajdą się postać, decyzje i postoje z tego profilu. Druga postać ma oddzielny zapis.","The file includes this character, their decisions and stops. Your other character has a separate save.","이 파일에는 현재 프로필의 캐릭터와 주요 선택, 휴식 기록이 담깁니다. 다른 캐릭터는 따로 저장됩니다.")+'</p><div class="fileList">')+saveBtn+upload+('<button class="plain" data-do="edit4">'+L5("Zmień postać","Change character","캐릭터 변경")+'</button><button class="plain" data-do="home">'+L5("Strona tytułowa","Title screen","첫 화면")+'</button><button class="plain" data-do="reset">'+L5("Nowa podróż","New journey","새 여정")+'</button></div>'));break;
+ case 'files':panel5(L5("Zapis podróży","Save your journey","여정 저장"),'<p><b>'+safe(displayName(faceNow()))+'</b> · '+choices.length+(' / 100</p><p>'+L5("W pliku znajdą się postać, decyzje i postoje z tego profilu. Druga postać ma oddzielny zapis.","The file includes this character, their decisions and stops. Your other character has a separate save.","이 파일에는 현재 프로필의 캐릭터와 주요 선택, 휴식 기록이 담깁니다. 다른 캐릭터는 따로 저장됩니다.")+'</p><div class="fileList">')+saveBtn+upload+'<button class="plain" data-do="edit4">'+icon('edit13',19)+(L5("Zmień postać","Change character","캐릭터 변경")+'</button><button class="plain" data-do="home">')+icon('home13',19)+(L5("Strona tytułowa","Title screen","첫 화면")+'</button><button class="plain" data-do="reset">')+icon('restore13',19)+(L5("Nowa podróż","New journey","새 여정")+'</button></div>'));break;
  case 'advance':advance5();break;
  case 'brief':move5('brief');break;
  case 'echo':move5('question');break;
@@ -3942,7 +3986,7 @@ document.addEventListener('click',ev=>{
  case 'upload':if(dlg.open)dlg.close();$('#file').click();break;
  case 'download':download();break;
  case 'print':if(window.MeijiExport)exportComic11();else window.print();break;
- case 'reset':if(tandem11){resetPair11();break}popup(L5("Rozpocząć nową próbę?","Start a new attempt?","다시 도전할까요?"),('<p>'+L5("Usuniesz odpowiedzi z profilu","This will clear the answers for","답변을 지울 프로필 —")+' ')+players[actor]+(L5(". Wygląd i drugi profil pozostaną bez zmian. Możesz najpierw pobrać jego kopię.",". Appearance and the other profile will stay as they are. You can download a backup first.",". 외모와 다른 프로필은 그대로 남습니다. 먼저 저장 파일을 내려받아 보관할 수 있습니다.")+'</p>')+saveBtn,L5("Rozpocznij","Start","시작"),()=>{choices=[];paused=null;trips[actor]=fresh11(actor);persist();enterEditor()});break;
+ case 'reset':if(tandem11){resetPair11();break}popup(L5("Rozpocząć nową próbę?","Start a new attempt?","다시 도전할까요?"),('<p>'+L5("Usuniesz odpowiedzi z profilu","This will clear the answers for","답변을 지울 프로필 —")+' ')+safe(displayName(faceNow()))+(L5(". Wygląd i drugi profil pozostaną bez zmian. Możesz najpierw pobrać jego kopię.",". Appearance and the other profile will stay as they are. You can download a backup first.",". 외모와 다른 프로필은 그대로 남습니다. 먼저 저장 파일을 내려받아 보관할 수 있습니다.")+'</p>')+saveBtn,L5("Rozpocznij","Start","시작"),()=>{choices=[];paused=null;trips[actor]=fresh11(actor);persist();enterEditor()});break;
  }
 });
 document.addEventListener('keydown',e=>{
@@ -5272,7 +5316,7 @@ function beginPair11(game=null,editor=false){
  const seed=rollWorld11(),epoch=now11();
  tandem11=game?.table||{turn:0,waiting:[-1,-1],reading:[],started:false};
  runs=game?.aa||[[],[]];trips=game?.pp||[fresh11(0,seed,true,epoch),fresh11(1,seed,true,epoch)];
- faces=game?.ff||faces.map(f=>({...f}));
+ faces=game?.ff||faces.map(f=>({...f,name:''}));
  paused=null;duoCache11=null;results11=null;setMember11(tandem11.turn);
  if(editor||!tandem11.started){enterEditor();displayPair(true)}
  else resume()
@@ -5350,7 +5394,7 @@ function titlePair11(){
      if(data.stol.started){n=' · '+Math.min(...data.lowcy.map(o=>o.wybory.length))+'/100';label=L5('Wróć do duetu','Continue together','함께 이어하기')}
    }
  }catch{}
- return '<button class="pairGo11" data-do="pair11">'+icon('person5',23)+icon('person5',23)+'<b>'+label+n+'</b>'+icon('arrow',25)+'</button>'
+ return '<button class="pairGo11" data-do="pair11">'+icon('twin13',26)+'<b>'+label+n+'</b>'+icon('arrow',25)+'</button>'
 }
 function verifyPath11(raw,id,paired,a){
  if(!raw||!Number.isInteger(raw.seed)||raw.seed<0||raw.seed>4294967295||id!==raw.slot||raw.paired!==paired||!raw.steps||typeof raw.steps!=='object'||Array.isArray(raw.steps))throw Error('dane');
@@ -5418,7 +5462,7 @@ try{pairSave11=localStorage.getItem(slot11)}catch{}
 function editPair11(){
  const h=$('.right4 h1'),p=h.nextElementSibling;
  h.textContent=L5('Stwórzcie duet','Create your duo','두 주인공 만들기');
- p.textContent=L5('Wybierzcie wygląd obojga. Gracie na zmianę na jednym ekranie. Po potwierdzeniu obu odpowiedzi każde z was zobaczy własny wynik.','Edit both portraits. Take turns on one screen. Each of you sees your own outcome once both answers are sealed.','두 사람의 외모를 정한다. 한 화면에서 번갈아 선택하고 두 답이 확정되면 각자의 결과를 본다.');
+ p.textContent=L5('Wpiszcie imiona obu postaci i wybierzcie ich wygląd. Gracie na zmianę na jednym ekranie. Po potwierdzeniu obu odpowiedzi każde z was zobaczy własny wynik.','Name both characters and choose their looks. Take turns on one screen. Each of you sees your own outcome once both answers are sealed.','두 사람의 이름을 입력하고 외모를 정한다. 한 화면에서 번갈아 선택하고 두 답이 확정되면 각자의 결과를 본다.');
 }
 const goPairLabel11=()=>tandem11.started?L5('Wróć do wspólnej gry','Continue shared game','함께 이어하기'):L5('Wyruszcie razem','Set out together','함께 출발');
 const tally11=()=>({counts:Array(11).fill(0),summary:{shifts:0,blends:0,originals:0,branches:0,focus:0,scarlet:0,sight:0,allThree:0,recruits:0,schools:Array(14).fill(0),colors:Array(14).fill(0),kills:0,years:0,duel:0,patrol:0,mark:0,selection:0,retired:0,dawn:0,late:0,injured:0,limbs:0,applicants:0,noSeat:0,health:0,rivals:0,moons:0,marks:0,record:0,fallen:Array(10).fill(0)}})
@@ -5654,7 +5698,7 @@ function wedding11(who=actor){
  const rr=pairData11().stories,b=tandem11.bond,f=meetStatus11(rr),us=faces.map(p=>safe(displayName(p)));
  const joint=tandem11.waiting.every(v=>v<0),asked=b?.status==='asked',can=f.ok&&joint&&(!asked||f.site===b.site);
  const ok=t=>t?'✓':'–';
- let text=(net11?'<div class="vowSync11">◎ '+players[who]+' · '+netStatus11()+'</div>':'')+rolePick11(who)+weddingStamp11(rr,true);
+ let text=(net11?'<div class="vowSync11">'+icon('friend13',18)+safe(displayName(faces[who]))+' · '+netStatus11()+'</div>':'')+rolePick11(who)+weddingStamp11(rr,true);
  if(!f.living){
    text+='<p>'+L5('Po śmierci nie można złożyć przysięgi.','A vow cannot be made after death.','사후에는 서약할 수 없다.')+'</p>'
  }else if(b?.status!=='married'){
@@ -6023,7 +6067,7 @@ async function enterGame12(peer){
  }
  const doc=await unseal11(key,state);cleanRoom11(doc);
  if(doc.seats[role]!==claim||account12!==s)throw Error('changed');
- if(!doc.ready[role])doc.data.lowcy[role].postac=copy11(faces[role]);
+ if(!doc.ready[role])doc.data.lowcy[role].postac={...copy11(faces[role]),name:''};
  attachNet11({...profile,line:[],confirmed:doc,rev:state.rev})
 }
 const label12=()=>L5('Gracze i znajomi','Players & friends','플레이어와 친구');
@@ -6091,7 +6135,7 @@ function schedule12(){
 function socialPanel12(which,info=''){
  mode12=which;clearTimeout(poll12);
  const logged=!!account12,listing=which==='list',loading=which==='loading';
- const nick='<label class="netInput11">'+(listing?L5('Pełna nazwa znajomego','Friend’s exact name','친구의 정확한 이름'):nickLabel12())+'<input id="nick12" type="text" maxlength="20" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+(listing?'yuna':'kuba')+'"></label>';
+ const nick='<label class="netInput11">'+(listing?L5('Pełna nazwa znajomego','Friend’s exact name','친구의 정확한 이름'):nickLabel12())+'<input id="nick12" type="text" maxlength="'+(listing?21:20)+'" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+(listing?L5('Nick znajomego','Friend’s name','친구 이름'):L5('Twój nick','Your name','내 이름'))+'"></label>';
  const logout=fbtn12('logout',L5('Zmień profil','Switch profile','프로필 전환'));
  let h='';
  if(logged){
@@ -6215,7 +6259,7 @@ function asRecord11(g){
 function newRoom11(id,claim,appearance){
  const seed=rollWorld11(),epoch=now11();
  const g={aa:[[],[]],pp:[fresh11(0,seed,true,epoch),fresh11(1,seed,true,epoch)],ff:[initialFace(0),initialFace(1)],table:{turn:0,waiting:[-1,-1],reading:[],started:false,bond:null}};
- g.ff[id]=copy11(appearance);
+ g.ff[id]={...copy11(appearance),name:''};
  const doc={schema:11,seats:[null,null],ready:[false,false],head:[{n:0,id:''},{n:0,id:''}],data:asRecord11(g)};
  doc.seats[id]=claim;return doc
 }
@@ -6307,7 +6351,7 @@ function attachNet11(s){
  if(tandem11)restoreSolo11();
  net11=s;s.errors=0;s.syncing=false;s.destroyed=false;
  localNet11(s,s.view||s.confirmed);persistNet11(s);
- if(!s.view.ready[s.id]){
+ if(!s.view.ready[s.id]||!typedName13(faces[s.id].name)){
    try{const t=JSON.parse(localStorage.getItem((s.cache||netKey11)+'.draft'));if(t?.id===s.id&&t.address===s.key.address){const g=copy11(s.view);g.data.lowcy[s.id].postac=t.face;faces[s.id]=cleanRoom11(g).ff[s.id]}}catch{}
    enterEditor()
  }else resume();
@@ -6454,7 +6498,7 @@ window.addEventListener('online',()=>{if(net11)laterNet11(net11,10)});
 window.addEventListener('offline',()=>{displayNet11()});
 function networkTitle11(){
  const label=label12();
- return b11('link11','open','<i class="ringIcon11" aria-hidden="true">◎</i><b>'+label+(account12?.nick?' · @'+safe(account12.nick):'')+'</b>'+icon('arrow',25),'pairGo11 wifi11')
+ return b11('link11','open',icon('friend13',26)+'<b>'+label+(account12?.nick?' · @'+safe(account12.nick):'')+'</b>'+icon('arrow',25),'pairGo11 wifi11')
 }
 const netStatus11=()=>'<b data-sync11>'+syncText11()+'</b>';
 const pairPrompt11=()=>L5('Pokój duetu','Duo room','두 사람의 방');
@@ -6469,12 +6513,12 @@ function networkPanel11(){
  if(saved){
    const doc=saved.view||saved.confirmed,role=saved.id;
    const partner=doc.seats[1-role];
-   h='<h3>'+players[role]+' · '+(net11?netStatus11():L5('Na tym urządzeniu','On this device','이 기기'))+'</h3>'+
-      '<p>'+doc.data.lowcy.map((m,i)=>players[i]+' '+m.wybory.length+'/100').join(' &nbsp; / &nbsp; ')+'</p>';
+   h='<h3>'+safe(displayName(faces[role]))+' · '+(net11?netStatus11():L5('Na tym urządzeniu','On this device','이 기기'))+'</h3>'+
+      '<p>'+doc.data.lowcy.map((m,i)=>safe(displayName(faces[i]))+' '+m.wybory.length+'/100').join(' &nbsp; / &nbsp; ')+'</p>';
    if(!net11)h+=b11('link11','resume',L5('Otwórz pokój','Open room','방 열기')+icon('arrow',22),'btn');
    if(!partner){
      h+='<p>'+L5('Wyślij zaproszenie na drugi telefon. Druga osoba wybiera „Dwa telefony” i wkleja kod. Wolna rola','Send the invitation to the second device. Your partner opens “Two phones” and pastes the code. Open role','두 번째 기기에 초대 코드를 보낸다. 상대방은 ‘두 기기로 함께’에서 코드를 붙여넣는다. 남은 역할')+' · '+players[1-role]+'</p>'+keyBox11('ME11.'+saved.code);
-   }else h+='<p>'+players[1-role]+' · '+(doc.ready[1-role]?L5('W drodze','On the road','여정 중'):L5('Tworzy postać','Creating character','인물 생성 중'))+'</p>';
+   }else h+='<p>'+safe(displayName(faces[1-role]))+' · '+(doc.ready[1-role]?L5('W drodze','On the road','여정 중'):L5('Tworzy postać','Creating character','인물 생성 중'))+'</p>';
    h+='<div class="fileList">'+
     (net11?b11('link11','refresh',L5('Sprawdź połączenie','Check connection','연결 확인'))+saveBtn+b11('edit4',0,L5('Mój wygląd','My portrait','내 외모'))+b11('home',0,L5('Strona tytułowa','Title screen','첫 화면')):'')+
     (net11?.conflict?b11('link11','resolve',L5('Sprawdź rozbieżność','Review conflict','충돌 확인')):'')+
@@ -6548,7 +6592,7 @@ async function connect11(action){
        if(doc.seats[id]!==await seat11(parts[3]))throw Error('moved')
      }else{
        id=doc.seats.indexOf(null);if(id<0)throw Error('full');
-       doc.data.lowcy[id].postac=copy11(faces[id])
+       doc.data.lowcy[id].postac={...copy11(faces[id]),name:''}
      }
      doc.seats[id]=claim;
      rev=await putRoom11(key,doc,rev+1)
@@ -6580,7 +6624,7 @@ function networkWait11(){
  return true
 }
 function netStrip11(){
- return '<button class="netStrip11" data-do="link11" data-v="open"><span>◎ '+players[actor]+' · '+pairPrompt11()+'</span>'+netStatus11()+'</button>'
+ return '<button class="netStrip11" data-do="link11" data-v="open"><span>'+icon('friend13',18)+safe(displayName(faceNow()))+' · '+pairPrompt11()+'</span>'+netStatus11()+'</button>'
 }
 function networkBtn11(act,el){
  if(act==='social12'){runSocial12(()=>socialAct12(el));return true}
@@ -6601,7 +6645,7 @@ function networkBtn11(act,el){
  }else if(v==='move'){
    const a=net11||archivedNet11;
    if(a.line?.length)networkWarning11('queue');
-   else panel5(L5('Kod przeniesienia','Transfer code','이전 코드'),'<section class="vault11 network11"><p>'+players[a.id]+' · '+L5('To jest prywatny kod Twojej postaci. Wpisz go w polu zaproszenia na nowym urządzeniu. Po przeniesieniu stary telefon utraci możliwość zapisu. Nie wysyłaj tego kodu partnerowi.','This private code transfers your role. Paste it in the invite box on the new device. Your old phone will lose write access after the transfer. Keep this code to yourself.','내 역할을 옮기는 개인 코드다. 새 기기에서 초대 코드 칸에 입력한다. 이전한 뒤 기존 기기에서는 저장할 수 없다. 다른 사람에게 보내지 말자.')+'</p>'+keyBox11('MOVE11.'+a.code+'.'+a.id+'.'+a.device)+'</section>','transfer11')
+   else panel5(L5('Kod przeniesienia','Transfer code','이전 코드'),'<section class="vault11 network11"><p>'+safe(displayName(faces[a.id]))+' · '+L5('To jest prywatny kod Twojej postaci. Wpisz go w polu zaproszenia na nowym urządzeniu. Po przeniesieniu stary telefon utraci możliwość zapisu. Nie wysyłaj tego kodu partnerowi.','This private code transfers your role. Paste it in the invite box on the new device. Your old phone will lose write access after the transfer. Keep this code to yourself.','내 역할을 옮기는 개인 코드다. 새 기기에서 초대 코드 칸에 입력한다. 이전한 뒤 기존 기기에서는 저장할 수 없다. 다른 사람에게 보내지 말자.')+'</p>'+keyBox11('MOVE11.'+a.code+'.'+a.id+'.'+a.device)+'</section>','transfer11')
  }else if(v==='leave'){
    popup(L5('Odłączyć telefon?','Disconnect this device?','기기 연결을 해제할까요?'),'<p>'+L5('Na tym urządzeniu zniknie dostęp do pokoju i niewysłane zmiany. Pokój w Firebase zostanie zachowany. Aby wrócić, zachowaj najpierw kod przeniesienia swojej postaci.','This device will lose access and any unsent changes. The room stays in Firebase. Save your personal transfer code first if you want to return.','이 기기에서 방 접근 권한과 미전송 변경이 사라진다. Firebase의 방은 유지된다. 돌아오려면 먼저 개인 이전 코드를 보관하자.')+'</p>',L5('Odłącz','Disconnect','연결 해제'),()=>{
       home();archivedNet11=null;try{localStorage.removeItem(netKey11);localStorage.removeItem(netKey11+'.draft')}catch{notice()}home()
@@ -6867,7 +6911,7 @@ function mapActors11(){
 }
 function partyMark11(id,from,to,whole){
  const muted=id!==actor?' secondary11':'',ink=id?'#131a24':'#bc1821';
- return '<g id="traveller'+id+'" class="traveller11'+muted+'" fill="'+ink+'"><circle r="19" fill="none" stroke="'+ink+'" stroke-width="1.8" stroke-dasharray="3 4"/><path d="M0 5 Q-17 -10 -17 -19 A17 17 0 1 1 17 -19 Q17 -10 0 5" stroke="white" stroke-width="3"/><text fill="white" font-size="21" x="0" y="-13" text-anchor="middle" font-weight="900">'+players[id].slice(0,1)+'</text></g>'
+ return '<g id="traveller'+id+'" class="traveller11'+muted+'" fill="'+ink+'"><circle r="19" fill="none" stroke="'+ink+'" stroke-width="1.8" stroke-dasharray="3 4"/><path d="M0 5 Q-17 -10 -17 -19 A17 17 0 1 1 17 -19 Q17 -10 0 5" stroke="white" stroke-width="3"/><text fill="white" font-size="21" x="0" y="-13" text-anchor="middle" font-weight="900">'+mapLetter13(id)+'</text></g>'
 }
 const coord11=(f,whole)=>[f.start,f.dest].map(k=>whole?locations11[k%10]:localPoint11(k));
 function japan11(z,target,r,pair){
@@ -6953,7 +6997,7 @@ function country11(val=0,who=actor,zone=null,nation=false){
  const head='<div class="pagehead11"><div><span class="eyebrow11">'+L5('Zegar wędrówki','Travel clock','여정 시계')+'</span><h3 data-clock11></h3></div><b class="weather11">'+seasons11()[f.season]+' · '+sky11()[sky]+'<small>'+riskNames11()[hazard]+'</small></b></div>';
  const selector=rolePick11(who,'freeMap11');
  const area=Array.from({length:10},(_,i)=>'<option value="'+i+'" '+(i===j?'selected':'')+' '+(i>f.zone?'disabled':'')+'>'+roman[i]+' · '+(i>f.zone?'? ? ?':stations11()[i])+'</option>').join('');
- const camp=party.map(({r,i})=>'<div class="partyLoc11 '+(i===who?'here':'')+'"><i>'+players[i][0]+'</i><strong>'+safe(displayName(faces[i]))+'</strong><span data-place11="'+i+'"></span></div>').join('');
+ const camp=party.map(({r,i})=>'<div class="partyLoc11 '+(i===who?'here':'')+'"><i>'+mapLetter13(i)+'</i><strong>'+safe(displayName(faces[i]))+'</strong><span data-place11="'+i+'"></span></div>').join('');
  const scope='<div class="selectRole11">'+b11('routes11','near',L5('Okolica','Local','주변'),'plain','aria-pressed="'+!nation+'"')+b11('routes11','far',L5('Japonia','Japan','일본'),'plain','aria-pressed="'+nation+'"')+b11('local11',-1,L5('Oś czasu','Replay','시간순 보기')+' ↗')+'</div>';
  const place='<section class="whereGo11"><label>'+L5('Obszar','District','지역')+'<select id="where11">'+area+'</select></label>'+
  '<div class="jobs11 sites11">'+district11().map((a,i)=>{
@@ -7311,7 +7355,7 @@ async function exportComic11(keepsake=false){
       }
       if(keepsake){
          const file=await new Promise(ok=>a.toBlob(ok,'image/png'));
-         await downloadBlob11(file,'Kuba-Yuna-'+L5('Slub','Wedding','혼례')+'-'+bond.day+'.png');
+         await downloadBlob11(file,fileName13(0)+'-'+fileName13(1)+'-'+L5('Slub','Wedding','혼례')+'-'+bond.day+'.png');
          return
       }
       await next()
@@ -7355,7 +7399,7 @@ async function exportComic11(keepsake=false){
         await next()
       }
    }
-   await downloadBlob11(doc.finish(),'Kroniki-Meiji-'+(cast.length===2?'Kuba-Yuna':players[chosen])+'-'+languages5[locale]+'.pdf')
+   await downloadBlob11(doc.finish(),'Kroniki-Meiji-'+(cast.length===2?fileName13(0)+'-'+fileName13(1):fileName13(chosen))+'-'+languages5[locale]+'.pdf')
  }catch(e){console.error(e);toast(keepsake?L5('Nie udało się przygotować pamiątki.','Could not create the keepsake.','기념 그림 생성 실패.'):L5('Nie udało się przygotować PDF.','Could not make the PDF.','PDF 생성 실패.'))}
  finally{buttons.forEach(b=>{b.disabled=false;delete b.dataset.count});langPicker5.disabled=old||page==='busy';printing11=false}
 }
@@ -7451,7 +7495,14 @@ function sceneSound11(r){
 // Strona komiksu, czytana od lewej do prawej. Wszystkie wartości wylicza bieżący kadr.
 const pic11=(group,n,cls='',label='')=>'<span class="tile11 '+group+'Tile '+cls+'" style="--dx:'+(n%3*50)+'%;--dy:'+(Math.floor(n/3)*50)+'%" '+(label?'role="img" aria-label="'+safe(label)+'"':'aria-hidden="true"')+'></span>';
 const castPic11=(id,cls='')=>pic11(id>=9?'ally':'mentor',id>=9?id-9:id,cls,npc11(id));
-const b11=(act,v,txt,cls='plain',extra='')=>'<button type="button" class="'+cls+'" data-do="'+act+'" data-v="'+v+'" '+extra+'>'+txt+'</button>';
+function actionIcon13(act,v,txt,cls){
+ if(!['btn','plain'].includes(cls)||typeof txt!=='string'||txt.includes('<'))return '';
+ const name=act==='social12'?({logout:'person5',find:'friend13',refresh:'restore13',submit:'edit13',backup:'key13',restore:'folder13',choose:'send13',play:'check13',remove:'close13',enter:'map5',forget:'close13',end:'close13',switch:'person5',legacy:'restore13'})[v]:
+ act==='link11'?({open:'friend13',refresh:'restore13',resume:'map5'})[v]:
+ ({home:'home13',edit4:'edit13',files:'folder13',upload:'folder13',download:'save13',japan11:'map5',png:'image13',print:'pdf13',reset:'restore13',atlas:'map5',close:'back13'})[act];
+ return name?'<span class="actionIcon13" aria-hidden="true">'+icon(name,18)+'</span>':''
+}
+const b11=(act,v,txt,cls='plain',extra='')=>'<button type="button" class="'+cls+'" data-do="'+act+'" data-v="'+v+'" '+extra+'>'+actionIcon13(act,v,txt,cls)+txt+'</button>';
 const readout11=(label,val)=>'<div class="read11"><span>'+label+'</span><b>'+val+'</b></div>';
 const fee11=x=>x.funds+' '+unit11();
 const tag11=text=>'<span class="tag11">'+text+'</span>';
@@ -7526,9 +7577,9 @@ function decorate11(name){
    const fields=$('.intro .fields');
    if(fields&&!window.MeijiExport&&!$('.apk12')){
      const label=L5('Pobierz APK','Download APK','APK 다운로드');
-     fields.insertAdjacentHTML('beforeend','<a class="apk12" href="./Kroniki-Meiji-v12.apk" download="Kroniki-Meiji-v12.apk">'+icon('save5',19)+'<span>'+label+'</span><small>Android · 31 MB</small></a>')
+     fields.insertAdjacentHTML('beforeend','<a class="apk12" href="./Kroniki-Meiji-v12.apk" download="Kroniki-Meiji-v12.apk">'+icon('android13',23)+'<span>'+label+'</span><small>Android · 31 MB</small></a>')
    }
-   const f=$('.foot');if(f)f.innerHTML='KUBA &amp; YUNA &nbsp; / &nbsp; '+L5('Kroniki Meiji','Meiji Chronicles','메이지 연대기')+' &nbsp; / &nbsp; 1884 &nbsp; — &nbsp; V12'
+   const f=$('.foot');if(f)f.innerHTML=L5('Kroniki Meiji','Meiji Chronicles','메이지 연대기')+' &nbsp; / &nbsp; 1884 &nbsp; — &nbsp; V12'
  }
  if(!['play','result'].includes(name)||!here11())return;
  const r=activeJourney(),x=r.state.x;
