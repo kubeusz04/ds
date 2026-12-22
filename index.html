@@ -1678,7 +1678,7 @@ body.creator17 header{width:min(94%,1350px);padding:11px 0 10px;border-bottom:2p
 .partTools17 .square17,.pickerLabel17 .square17{border:1px solid #cec7b9;background:var(--white);color:var(--ink);min-height:32px;min-width:33px}
 .partTools17 .square17[aria-pressed=true],.pickerLabel17 .square17[aria-pressed=true]{color:#fff;background:#a60c20}
 .rack17{position:relative;min-width:0;overflow-y:auto;overflow-x:hidden;height:clamp(194px,27.8svh,337px);overscroll-behavior:contain;scrollbar-color:#746859 #ede8dd;scrollbar-width:thin;padding:2px 5px 4px 1px;flex:auto;scrollbar-gutter:stable}
-.rack17:has(.sheetBio17),.rack17:has(.models17),.rack17:has(.options17[data-part=haori]),.rack17:has(.switches17){height:clamp(276px,35svh,408px)}
+.rack17:has(.sheetBio17),.rack17:has(.models17),.rack17:has(.options17:is([data-part=haori],[data-part=outfit],[data-part=weapon],[data-part=sheath])),.rack17:has(.switches17){height:clamp(276px,35svh,408px)}
 .options17{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}
 .options17.models17{grid-template-columns:repeat(5,minmax(0,1fr))}
 .look17{border:1.5px solid #b8afa1;background:linear-gradient(135deg,#fffdfa,#eee6d9);display:grid;grid-template-rows:1fr auto;align-content:stretch;min-width:0;position:relative;isolation:isolate;overflow:hidden}
@@ -1802,7 +1802,7 @@ html:is(:lang(ja),:lang(ko)) .community17 p{font-size:14px;line-height:1.75}
  .actions17{padding-top:6px}
  .submit17 .continue4,.exports17 .t17{min-height:44px;padding-block:6px}
  .artboard17{min-height:390px}
- .work17 .rack17:has(.options17[data-part=haori]){height:clamp(210px,calc(100svh - 530px),290px)}
+ .work17 .rack17:has(.options17:is([data-part=haori],[data-part=outfit],[data-part=weapon],[data-part=sheath])){height:clamp(210px,calc(100svh - 545px),350px)}
 }
 @media(min-width:1000px) and (max-height:784px){
  .opening17 .right4 h1{font-size:33px}
@@ -1881,7 +1881,7 @@ html:is(:lang(ja),:lang(ko)) .community17 p{font-size:14px;line-height:1.75}
  .partTools17{margin-block:5px}
  .partTools17 b{font-size:19px}
  .rack17{height:clamp(190px,32svh,350px);scrollbar-gutter:auto}
- .rack17:has(.sheetBio17),.rack17:has(.models17),.rack17:has(.options17[data-part=haori]),.rack17:has(.switches17){height:clamp(228px,35svh,391px)}
+ .rack17:has(.sheetBio17),.rack17:has(.models17),.rack17:has(.options17:is([data-part=haori],[data-part=outfit],[data-part=weapon],[data-part=sheath])),.rack17:has(.switches17){height:clamp(228px,35svh,391px)}
  .helper17{display:none}
  .actions17{gap:5px;padding-top:8px}
  .topTools17{gap:5px}
@@ -1974,7 +1974,45 @@ html:lang(ja) .home .intro .fields .apk12 small{font-size:11px}
  html:lang(ja) .home .intro :is(.identity14,.fields) :is(.plain,.apk12){font-size:clamp(11.5px,3.55vw,14px)}
  html:lang(ja) .home .intro :is(.identity14,.fields) svg{width:16px}
 }
-@media(prefers-reduced-motion:reduce){.sponsors17 a,.sponsors17 a svg,.live17 img,.t17,.look17{transition:none!important}}</style><!--
+@media(prefers-reduced-motion:reduce){.sponsors17 a,.sponsors17 a svg,.live17 img,.t17,.look17{transition:none!important}}
+
+/* Logowanie i odzyskiwanie profilu. */
+.passTabs18{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:2px solid var(--ink);margin:0 0 15px}
+.passTabs18 button{display:flex;align-items:center;justify-content:center;gap:8px;background:#fffef8;min-height:44px;font:700 19px/1.1 var(--label);padding:7px;overflow-wrap:anywhere}
+.passTabs18 button[aria-pressed=true]{color:white;background:var(--ink);box-shadow:inset 0 -4px 0 var(--red)}
+.passTabs18 button:focus-visible,.view18:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.passTabs18 svg{flex:none;color:var(--red)}
+.passTabs18 button[aria-pressed=true] svg{color:#fff3e0}
+.friends12 .passField18>div{display:grid;grid-template-columns:minmax(0,1fr) 46px;align-items:stretch;margin-top:5px}
+.friends12 .passField18 input{margin-top:0;border-right:0;border-radius:0;font:18px/1.3 var(--body);min-height:46px;color:var(--ink)}
+.passField18 .view18{display:grid;place-items:center;background:#f6f1e7;border:2px solid var(--ink);min-height:46px}
+.passField18 .view18:hover,.passField18 .view18[aria-pressed=true]{color:var(--red)}
+.pass18 .btn{font-size:clamp(21px,4vw,27px);min-height:48px;margin:12px 0}
+.pass18 .btn:disabled{opacity:.63;cursor:progress}
+.passNote18,.passOverview18{background:#f6f0e2;border-left:4px solid var(--red);padding:11px 14px;margin:12px 0;font:17px/1.35 var(--label)}
+.passOverview18{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.passOverview18>div{flex:1 1 211px;min-width:0}
+.passOverview18 strong{display:flex;align-items:center;gap:5px;margin-bottom:4px}
+.passOverview18 svg{color:var(--red)}
+.friends12 .passOverview18 .plain{margin:0}
+.localNames18{padding-bottom:10px;border-bottom:1px solid #b9b1a2;font:17px/1.3 var(--label)}
+.localNames18>div{display:flex;flex-wrap:wrap;gap:7px;max-height:132px;overflow:auto;padding:3px 4px 3px 1px}
+.friends12 .localNames18 .plain{margin:0;padding:5px 9px;min-height:40px;font-size:16px;justify-content:flex-start;overflow-wrap:anywhere}
+.friends12 #status12:empty{margin:0}
+.friends12 #status12{z-index:3;overflow-wrap:anywhere}
+.friends12 #status12.success18{color:#26554c}
+.friends12 .accessActions18{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:7px}
+.friends12 .accessActions18 button{margin:0}
+@media(max-width:540px){
+ :is(:lang(ja),:lang(ko)) .link11:has(.friends12) #modalHeading{font-size:clamp(19px,5.8vw,27px);line-height:1.28}
+ :is(:lang(ja),:lang(ko)) .passTabs18 button{font-size:clamp(12px,3.55vw,16px);letter-spacing:0}
+ .passTabs18 button{font-size:16px;gap:4px}
+ .friends12 .pass18 small,.passNote18,.friends12 .passOverview18 small{font-size:15px}
+ .friends12 .pass18 .netInput11{font-size:16px;margin-top:10px}
+ .friends12 .pass18 .btn{margin-bottom:5px}
+ .passOverview18{gap:7px}
+ .friends12 .passOverview18 button,.friends12 .accessActions18 button{width:100%;max-width:100%;justify-content:center}
+}</style><!--
 Meiji card font derivatives, based on the following typefaces.
 sourcesans3
 Copyright 2010-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States and/or other countries.
@@ -6938,20 +6976,20 @@ async function closeRoom11(key,rev){
  await putRoom11(key,{closed:true},rev+1,true);
  await wire11(key,'','DELETE')
 }
-// Profil urządzenia. Wyłącznie lokalne klucze prywatne. Nie ma hasła ani konta dostawcy.
+// MeijiPlayer12 pozostaje kluczem odzyskiwania. Nowe logowania otwierają jego zaszyfrowaną kopię tylko na czas sesji.
 const sessionKey12='meiji.local.12',nickOK12=/^[a-z0-9_가-힣ąćęłńóśźżぁ-ゖァ-ヺー々〇㐀-䶿一-鿿]{3,20}$/u;
 const idOK12=v=>typeof v==='string'&&nickOK12.test(v)&&!['__proto__','constructor','prototype'].includes(v);
 let syncingList12=null;
-let account12=null,contacts12={},names12=new Map(),mode12='signup',busy12=false,poll12=0;
+let activeLock18=null,account12=null,contacts12={},names12=new Map(),mode12='signup',busy12=false,poll12=0;
 const curve12=name=>({name,namedCurve:'P-256'}),signature12={name:'ECDSA',hash:'SHA-256'};
 const pub12=k=>crypto.subtle.exportKey('raw',k).then(x=>b64out11(new Uint8Array(x)));
 const importPub12=(str,alg)=>crypto.subtle.importKey('raw',b64in11(str),curve12(alg),false,alg==='ECDH'?[]:['verify']);
 const secret12=k=>crypto.subtle.exportKey('pkcs8',k).then(x=>b64out11(new Uint8Array(x)));
 const readPrivate12=(str,alg)=>crypto.subtle.importKey('pkcs8',b64in11(str),curve12(alg),false,alg==='ECDH'?['deriveBits']:['sign']);
 const shape12=s=>s?.format==='MeijiPlayer12'&&idOK12(s.id)&&s.nick===s.id&&[s.secret,s.pen].every(v=>typeof v==='string'&&v.length<500);
-try{const s=JSON.parse(localStorage.getItem(sessionKey12));if(shape12(s))account12=s}catch{}
+try{const s=JSON.parse(localStorage.getItem(sessionKey12));if(shape12(s)&&!localStorage.getItem('meiji.lock18.'+s.id))account12=s}catch{}
 function saveSession12(){
- if(account12)localStorage.setItem(sessionKey12,JSON.stringify(account12));else localStorage.removeItem(sessionKey12)
+ if(account12&&!activeLock18&&!cached18(account12.id))localStorage.setItem(sessionKey12,JSON.stringify(account12));else localStorage.removeItem(sessionKey12)
 }
 // Publiczne wizytówki i kolejne koperty są jednokrotnego zapisu. Bilet kolejnej wersji
 // jest losowy i nie jest zachowywany. Adresy należą tylko do przestrzeni gry V11.
@@ -6969,12 +7007,13 @@ async function card12(id){
  if(!state)throw Error('missing');
  try{
    const {box,verify}=parse12(state);
-   const item={box:await importPub12(box,'ECDH'),verify:await importPub12(verify,'ECDSA'),raw:box};
+   const item=await getCard18(box,verify);
    cards12.set(id,item);return item
  }catch{throw Error('invalid')}
 }
-async function create12(id){
+async function create12(id,pass){
  if(!idOK12(id))throw Error('nick');
+ pass=cleanPass18(pass,true);
  if(!globalThis.crypto?.subtle)throw Error('key');
  const slot=await slot12('name/'+id);
  if(await wire11(slot,'/state'))throw Error('taken');
@@ -6982,24 +7021,26 @@ async function create12(id){
  const pen=await crypto.subtle.generateKey(curve12('ECDSA'),true,['sign','verify']);
  const profile={format:'MeijiPlayer12',nick:id,id,secret:await secret12(box.privateKey),pen:await secret12(pen.privateKey)};
  const card={box:await pub12(box.publicKey),verify:await pub12(pen.publicKey)};
- localStorage.setItem(sessionKey12+'.pending',JSON.stringify(profile));
- try{await publish12(slot,card)}
- catch(e){
-   if(e.message==='denied'){localStorage.removeItem(sessionKey12+'.pending');throw Error('taken')}
-   const state=await wire11(slot,'/state');
-   if(!state||parse12(state).box!==card.box)throw e
+ // Najpierw zabezpiecz dane. Do momentu publikacji wizytówki nick pozostaje wolny.
+ const publicKeys=await getCard18(card.box,card.verify);
+ const state=await writeLock18(profile,pass,publicKeys,null);
+ try{await publish12(slot,card)}catch(e){
+   const saved=await wire11(slot,'/state');
+   if(!saved)throw e;
+   const actual=parse12(saved);
+   if(actual.box!==card.box||actual.verify!==card.verify)throw Error('taken')
  }
- account12=profile;saveSession12();localStorage.removeItem(sessionKey12+'.pending')
+ cards12.set(id,publicKeys);
+ rememberLock18(profile,publicKeys,state);account12=profile
+
 }
 async function restore12(profile){
  if(!shape12(profile))throw Error('invalid');
- profile={format:'MeijiPlayer12',nick:profile.id,id:profile.id,secret:profile.secret,pen:profile.pen};
- const card=await card12(profile.id),challenge=randomBytes11(32);
- const sig=await crypto.subtle.sign(signature12,await readPrivate12(profile.pen,'ECDSA'),challenge);
- const test=await crypto.subtle.generateKey(curve12('ECDH'),true,['deriveBits']);
- const left=await shared12(test.privateKey,card.box,'test'),right=await shared12(await readPrivate12(profile.secret,'ECDH'),test.publicKey,'test');
- if(left.address!==right.address||!await crypto.subtle.verify(signature12,card.verify,sig,challenge))throw Error('invalid');
- account12=profile;saveSession12()
+ const card=await card12(profile.id),owner=await verifyPair18(profile,card);
+ const state=await getLock18(owner.id,card);
+ if(state)rememberLock18(owner,card,state,true);else activeLock18=null;
+ account12=owner;saveSession12()
+
 }
 async function shared12(secret,peer,label){
  const bits=await crypto.subtle.deriveBits({name:'ECDH',public:peer},secret,256);
@@ -7157,6 +7198,7 @@ const createLabel12=()=>L5('Utwórz profil','Create profile','프로필 만들�
 const backupLabel12=()=>L5('Pobierz klucz profilu','Save profile key','프로필 키 저장',"プロフィールの鍵を保存");
 const fbtn12=(value,label,id='',primary=false)=>b11('social12',value,label,primary?'btn':'plain',id?'data-peer="'+id+'"':'');
 function failure12(type){
+ if(Object.hasOwn(text18,type))return word18(type);
  return ({
  tooManyCards:L5('Możesz udostępnić tej osobie 8 kart. Wycofaj jedną, aby dodać kolejną.','This friend already has eight cards. Withdraw one first.','친구당 카드 8장까지 공유할 수 있어요. 먼저 공유를 하나 취소하세요.',"このフレンドにはすでに8枚のカードを共有しています。先に一枚の共有を解除してください。"),
  invalid:L5('Nieprawidłowy klucz profilu. Wybierz prywatny plik gracza.','Invalid profile key. Select your private player file.','올바른 개인 프로필 키 파일을 선택하세요.',"プロフィールの鍵が正しくありません。自分専用のプレイヤーファイルを選んでください。"),
@@ -7217,33 +7259,34 @@ function schedule12(){
  },6500)
 }
 function socialPanel12(which,info=''){
+ if(!account12&&which==='access')which=previous18().length?'login':'signup';
  mode12=which;clearTimeout(poll12);
  const logged=!!account12,listing=which==='list',loading=which==='loading';
  const nick='<label class="netInput11">'+(listing?L5('Pełna nazwa znajomego','Friend’s exact name','친구의 정확한 이름',"フレンドの正確なプレイヤー名"):nickLabel12())+'<input id="nick12" type="text" maxlength="'+(listing?21:20)+'" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+(listing?L5('Nick znajomego','Friend’s name','친구 이름',"フレンドの名前"):L5('Twój nick','Your name','내 이름',"あなたの名前"))+'"></label>';
- const logout=fbtn12('logout',L5('Zmień profil','Switch profile','프로필 전환',"プロフィールを切り替える"));
+ const logout=fbtn12('logout',word18('logout'));
  let h='';
- if(logged){
+ if(logged&&which==='password'){
+    h='<div class="me12"><b>@'+safe(account12.id)+'</b></div>'+prompt18(which,nick)
+ }else if(logged){
     h=tabs14(listing?'friends':'profile')+'<div class="me12"><b>@'+safe(account12.nick||'…')+'</b>'+logout+'</div>';
-    if(!listing)h+=cloudBadge15()+'<div class="welcome14"><h3>'+heroes14()+' · <span id="amount14">'+book14.length+'</span></h3><p>'+L5('Nick identyfikuje twoje konto. Każda postać ma własne imię, wygląd i historię.','Your nickname identifies your account. Each character has a separate name, look and story.','닉네임은 계정을 나타냅니다. 각 캐릭터의 이름, 외모, 이야기는 별개입니다.',"ニックネームはアカウントを見分けるために使います。人物ごとに名前、外見、物語が別に保存されます。")+'</p>'+btn14('gallery',L5('Moje postacie','My characters','내 캐릭터',"自分の人物"),'',true,'journal5')+btn14('new',newLabel14(),'',false,'edit13')+'</div>';
+    if(!listing)h+=cloudBadge15()+passOverview18()+'<div class="welcome14"><h3>'+heroes14()+' · <span id="amount14">'+book14.length+'</span></h3><p>'+L5('Nick identyfikuje twoje konto. Każda postać ma własne imię, wygląd i historię.','Your nickname identifies your account. Each character has a separate name, look and story.','닉네임은 계정을 나타냅니다. 각 캐릭터의 이름, 외모, 이야기는 별개입니다.',"ニックネームはアカウントを見分けるために使います。人物ごとに名前、外見、物語が別に保存されます。")+'</p>'+btn14('gallery',L5('Moje postacie','My characters','내 캐릭터',"自分の人物"),'',true,'journal5')+btn14('new',newLabel14(),'',false,'edit13')+'</div>';
     if(!listing)h+='<details><summary>'+L5('Kopia profilu','Profile backup','프로필 백업',"プロフィールのバックアップ")+'</summary><small>'+L5('To prywatny plik. Każdy, kto go ma, może grać jako ty. Przechowuj go osobno i nie wysyłaj znajomym.','Anyone with this private file can use your profile. Keep it safe and never send it to friends.','이 파일이 있으면 누구나 내 프로필을 사용할 수 있어요. 안전하게 보관하고 친구에게 보내지 마세요.',"このファイルがあれば、誰でもあなたのプロフィールを使えます。厳重に保管し、フレンドにも渡さないでください。")+'</small>'+fbtn12('backup',backupLabel12())+'</details>';
     if(loading)h+=fbtn12('refresh',L5('Odśwież','Refresh','새로 고침',"更新"));
     else if(listing)h+='<div class="search12">'+nick+fbtn12('find',L5('Dodaj znajomego','Add friend','친구 추가',"フレンドを追加"),'',true)+'</div><div class="me12"><h3>'+L5('Znajomi i zaproszenia','Friends & invitations','친구와 초대',"フレンドと招待")+'</h3>'+fbtn12('refresh',L5('Odśwież','Refresh','새로 고침',"更新"))+'</div><div id="roster12">'+socialRows12()+'</div>';
  }else{
-    const locals=profiles12();
-    h='<p class="intro14">'+L5('Wybierz nick do zaproszeń. Imię bohatera wpiszesz osobno w kreatorze postaci.','Choose a nickname for invitations. Name your hero separately in the character editor.','초대에 사용할 닉네임을 고르세요. 캐릭터 이름은 나중에 따로 정합니다.',"招待に使うニックネームを決めましょう。主人公の名前は人物作成画面で別に決めます。")+'</p>'+(locals.length?'<h3>'+L5('Na tym urządzeniu','On this device','이 기기',"この端末")+'</h3><small>'+L5('Każdy z dostępem do tego urządzenia może otworzyć zapisane profile.','Anyone using this device can open saved profiles.','이 기기를 사용하는 누구나 저장된 프로필을 열 수 있습니다.',"この端末を使う人は誰でも、保存されたプロフィールを開けます。")+'</small>'+locals.map(p=>fbtn12('switch','@'+safe(p.nick),p.id)).join(''):'')+
-    nick+'<small>'+failure12('nick')+'</small>'+fbtn12('submit',createLabel12(),'',true)+
-    '<p class="note11">'+L5('Wybierz unikalny nick. Profil zostaje na tym urządzeniu. Zapisz klucz w zakładce „Kopia profilu” przed zmianą telefonu lub wyczyszczeniem danych. Bez niego nie odzyskasz profilu.','Choose a unique name. Your profile stays on this device. Save your key under “Profile backup” before switching phones or clearing data. You cannot recover your profile without it.','고유한 이름을 정하세요. 프로필은 이 기기에 저장됩니다. 휴대폰을 바꾸거나 데이터를 지우기 전에 ‘프로필 백업’에서 키를 저장하세요. 키가 없으면 복구할 수 없습니다.',"ほかの人と重ならない名前を選んでください。プロフィールはこの端末に残ります。機種変更やデータ消去の前に「プロフィールのバックアップ」から鍵を保存してください。鍵がないとプロフィールを復元できません。")+'</p>'+
+    h=prompt18(which,nick)+'<div class="accessActions18">'+
     fbtn12('restore',L5('Wczytaj klucz profilu','Load profile key','프로필 키 불러오기',"プロフィールの鍵を読み込む"))+'<input type="file" id="restore12" accept=".json,application/json" hidden>'
  }
- if(!logged)h+=btn14('guest',L5('Graj jako gość','Play as guest','게스트로 플레이',"ゲストで遊ぶ"),'',false,'person5');
+ if(!logged)h+=btn14('guest',L5('Graj jako gość','Play as guest','게스트로 플레이',"ゲストで遊ぶ"),'',false,'person5')+'</div>';
  if(!logged&&archivedNet11)h+=fbtn12('legacy',L5('Wróć do dawnej wyprawy V11','Resume previous V11 journey','기존 V11 여정 열기',"以前のV11の旅に戻る"));
- panel5(listing?friends14():label12(),'<section class="vault11 network11 friends12">'+h+'<p id="status12" role="status">'+safe(info)+'</p></section>','link11');
+ panel5(listing?friends14():label12(),'<section class="vault11 network11 friends12">'+h+'<p id="status12" role="status" class="'+(info?'success18':'')+'">'+safe(info)+'</p></section>','link11');
+ bindPass18();
  if($('#restore12'))$('#restore12').onchange=e=>{
    const f=e.target.files[0];e.target.value='';if(!f)return;
    runSocial12(async()=>{
      if(f.size>4096)throw Error('invalid');
      let p;try{p=JSON.parse(await f.text())}catch{throw Error('invalid')}
-     await restore12(p);remember12();home();await Promise.all([flush15(),loadSocial12()])
+     await restore12(p);remember12();home();socialPanel12('profile');await flush15()
    })
  };
  schedule12()
@@ -7253,23 +7296,27 @@ function profiles12(){
  try{return JSON.parse(localStorage.getItem(profileList12)||'[]').filter(shape12)}catch{return []}
 }
 function remember12(){
+ if(!account12||activeLock18||cached18(account12.id))return;
  localStorage.setItem(profileList12,JSON.stringify([...profiles12().filter(p=>p.id!==account12.id),account12]))
 }
 function runSocial12(fn){
  if(busy12)return;
  busy12=true;
  const status=dlg.open?$('#status12'):null;
+ const action=dlg.open?$('#pass18 .btn'):null;
+ if(action)action.disabled=true;
+ if(status)status.classList.remove('success18');
  if(status)status.textContent=L5('Łączenie…','Connecting…','연결 중…',"接続中…");
  Promise.resolve(syncingList12).catch(()=>{}).then(fn).catch(err=>{
     const m=failure12(err.message);
-    if(dlg.open&&$('#status12'))$('#status12').textContent=m;else toast(m)
- }).finally(()=>{busy12=false})
+    if(dlg.open&&$('#status12')){$('#status12').textContent=m;$('#status12').scrollIntoView({block:'nearest'})}else toast(m)
+ }).finally(()=>{if(action)action.disabled=false;busy12=false})
 }
 async function loadSocial12(){
  await listFriends12();socialPanel12(mode12)
 }
 function lobby12(switching=false){
- if(!account12)return socialPanel12('signup');
+ if(!account12)return socialPanel12('access');
  if(!Object.keys(contacts12).length)try{
    const stored=JSON.parse(localStorage.getItem('friends.12.'+account12.id));
    if(stored?.all){contacts12=stored.all;names12=new Map(stored.people)}
@@ -7282,7 +7329,8 @@ function lobby12(switching=false){
 }
 async function socialAct12(el){
  const cmd=el.dataset.v,id=el.dataset.peer;
- const nick=($('#nick12')?.value||'').trim().normalize('NFC').toLowerCase();
+ const nick=($('#nick12')?.value||'').trim().normalize('NFC').toLowerCase().replace(/^@/,'');
+ if(['submit','login','signup','unlock','editPass','cancelPass','savePass'].includes(cmd))return authAction18(cmd,nick)
  if(cmd==='backup'){
    if(!account12)return;
    downloadBlob11(new Blob([JSON.stringify(account12)],{type:'application/json'}),'Meiji-'+account12.nick+'.json');
@@ -7290,17 +7338,17 @@ async function socialAct12(el){
  }
  if(cmd==='restore'){$('#status12').textContent='';$('#restore12').click();return}
  if(cmd==='switch'){
+   if(cached18(id))return showSignIn18(id);
    const player=profiles12().find(p=>p.id===id);if(!player)throw Error('invalid');
-   account12=player;saveSession12();home();return lobby12(true)
+   if(navigator.onLine){const card=await card12(id);if(await getLock18(id,card))return showSignIn18(id);await verifyPair18(player,card)}
+   activeLock18=null;account12=player;saveSession12();home();return lobby12(true)
  }
  if(cmd==='refresh')return loadSocial12();
  if(cmd==='legacy')return connect11('resume');
  if(cmd==='logout'){
-   remember12();account12=null;saveSession12();contacts12={};names12.clear();home();return socialPanel12('signup')
+   remember12();account12=null;activeLock18=null;saveSession12();contacts12={};names12.clear();home();return socialPanel12('access')
  }
- if(cmd==='submit'){
-    await create12(nick);remember12();home();socialPanel12('profile');return
- }
+
  if(cmd==='find'){
     const peer=nick.replace(/^@/,'');if(!idOK12(peer))throw Error('nick');
     if(Object.hasOwn(contacts12,peer))throw Error('exists');
@@ -7320,7 +7368,7 @@ async function socialAct12(el){
  socialPanel12('list')
 }
 document.addEventListener('keydown',e=>{
- if(e.key==='Enter'&&dlg.open&&e.target.matches('.friends12 input')){
+ if(!e.isComposing&&e.key==='Enter'&&dlg.open&&e.target.matches('.friends12 input')){
     e.preventDefault();dlg.querySelector('.friends12 [data-do=social12].btn')?.click()
  }
 });
@@ -7470,7 +7518,7 @@ function tabs14(tab){
  return '<nav class="tabs14">'+[['profile',profile14()],['gallery',heroes14()],['friends',friends14()]].map(([k,t])=>'<button data-do="cab14" data-v="'+k+'" '+(tab===k?'aria-current="page"':'')+'>'+t+'</button>').join('')+'</nav>'
 }
 function homeIdentity14(){
- return '<div class="identity14">'+btn14('profile',account12?tag14():L5('Utwórz profil','Create profile','프로필 만들기',"プロフィールを作成"),' ',false,'person5')+btn14('gallery',account12?L5('Moje postacie','My characters','내 캐릭터',"自分の人物"):L5('Postacie gościa','Guest characters','게스트 캐릭터',"ゲストの人物"),'',false,'journal5')+'</div>'+cloudBadge15()
+ return '<div class="identity14">'+btn14('profile',account12?tag14():word18('entry'),' ',false,'person5')+btn14('gallery',account12?L5('Moje postacie','My characters','내 캐릭터',"自分の人物"):L5('Postacie gościa','Guest characters','게스트 캐릭터',"ゲストの人物"),'',false,'journal5')+'</div>'+cloudBadge15()
 }
 function show14(title,body,tab='gallery'){
  clearTimeout(poll12);mode12='cabinet';
@@ -7589,7 +7637,7 @@ function friendGallery14(peer){
 async function cabinetAction14(el){
  const cmd=el.dataset.v,[id,peer]=String(el.dataset.ref||'').split(':'),c=book14.find(o=>o.id===id);
  if(cmd==='guest'){dlg.close();return}
- if(cmd==='profile')return account12?socialPanel12('profile'):socialPanel12('signup');
+ if(cmd==='profile')return account12?socialPanel12('profile'):socialPanel12('access');
  if(cmd==='friends')return lobby12();
  if(cmd==='gallery')return gallery14();
  if(cmd==='refresh'){await Promise.all([syncBook14(),flush15()]);$('#status12').textContent='';return}
@@ -7949,7 +7997,7 @@ function cloudPanel15(){
  if(Object.keys(cloud15.conflicts).length)return conflicts15();
  const s=cloud15;
  panel5(cloudTitle15(),'<section class="vault11"><h3>'+tag14()+'</h3>'+cloudBadge15()+
- '<p>'+L5('Na drugim urządzeniu wczytaj ten sam klucz profilu. Przed zmianą urządzenia zaczekaj na potwierdzenie „Zapis w chmurze”. Postacie solo i duet na jednym ekranie zapisują się automatycznie.','Load the same profile key on your other device. Wait for “Save synced” before switching devices. Solo journeys and same-screen duos save automatically.','다른 기기에서 같은 프로필 키를 불러오세요. 기기를 바꾸기 전에 저장 동기화 완료를 확인하세요. 개인 여정과 한 기기에서 하는 2인 여정은 자동 저장됩니다.',"もう一台の端末で同じプロフィールの鍵を読み込んでください。端末を替える前に「記録の同期完了」と表示されるのをお待ちください。一人旅と一台で遊ぶ二人旅は自動で保存されます。")+'</p>'+
+ '<p>'+(activeLock18?word18('synced'):L5('Na drugim urządzeniu wczytaj ten sam klucz profilu. Przed zmianą urządzenia zaczekaj na potwierdzenie „Zapis w chmurze”. Postacie solo i duet na jednym ekranie zapisują się automatycznie.','Load the same profile key on your other device. Wait for “Save synced” before switching devices. Solo journeys and same-screen duos save automatically.','다른 기기에서 같은 프로필 키를 불러오세요. 기기를 바꾸기 전에 저장 동기화 완료를 확인하세요. 개인 여정과 한 기기에서 하는 2인 여정은 자동 저장됩니다.',"もう一台の端末で同じプロフィールの鍵を読み込んでください。端末を替える前に「記録の同期完了」と表示されるのをお待ちください。一人旅と一台で遊ぶ二人旅は自動で保存されます。"))+'</p>'+
  (s.local.last?'<small>'+L5('Ostatnia synchronizacja','Last sync','마지막 동기화',"前回の同期")+' · '+time15(s.local.last)+'</small>':'')+
  '<div class="fileList"><button class="btn" data-do="cloud15" data-v="sync">'+L5('Synchronizuj teraz','Sync now','지금 동기화',"今すぐ同期")+'</button>'+
  (s.changed&&page!=='home'?'<button class="plain" data-do="cloud15" data-v="load">'+L5('Wróć do menu i pobierz zmiany','Return to title and load changes','첫 화면에서 변경 내용 불러오기',"タイトルに戻って変更を読み込む")+'</button>':'')+
@@ -10466,7 +10514,7 @@ const wardrobeNames17={
    ["Gwiazda","Star","별","星形"]
  ]
 };
-function body17(v={}){
+function body17(v={},only=null){
 
  // Rysunek powstaje w układzie o osi x=0, czubek podbródka w y=285.
  // Każda warstwa ma pełną transformację do eksportu w osobnym pliku.
@@ -10511,7 +10559,7 @@ function body17(v={}){
    return `<g clip-path="${ref(id)}">${data}</g>`
  }
  function layer(k,content,t=""){
-   if(content)body+=`<g data-layer="${k}" transform="${frame}${t?" "+t:""}" stroke-linecap="round" stroke-linejoin="round">${content}</g>`
+   if(content&&(!only||only.includes(k)))body+=`<g data-layer="${k}" transform="${frame}${t?" "+t:""}" stroke-linecap="round" stroke-linejoin="round">${content}</g>`
  }
  function gradient(id,colors,x=0,y=0,u=1,z=0){
    defs+=`<linearGradient id="w17${id}" x1="${x}" y1="${y}" x2="${u}" y2="${z}">`+colors.map((c,i)=>`<stop offset="${n(i/(colors.length-1))}" stop-color="${c}"/>`).join("")+"</linearGradient>";
@@ -13487,7 +13535,16 @@ const random17=n=>Math.floor(Math.random()*n);
 function dye17(k){return k==='skin'?swatches17.skin:k==='hairColor'||k==='hairEnd'?swatches17.hair:k==='rightEye'||k==='leftEye'?swatches17.iris:swatches17.ink}
 function shuffle17(group){
  const s=journal17(),v=data17();
- if(group&&lab17.group==='identity')return applyLook17(sample17(random17(samples17.length)).studio,true);
+ if(group&&lab17.group==='identity'){
+   const choices=samples17.map((a,i)=>i).filter(i=>samples17[i][1]===v.sex&&i!==selected17('examples'));
+   if(choices.length)return applyLook17(sample17(choices[random17(choices.length)]).studio,true)
+ }
+ if(group&&lab17.key==='palette'){
+   const usable=palettes17.filter(p=>tintKeys17.some((k,i)=>!s.locks.has(k)&&v[k]!==p[i]));
+   if(!usable.length)return;
+   const palette=usable[random17(usable.length)];
+   return edit17(v=>tintKeys17.forEach((k,i)=>{if(!s.locks.has(k))v[k]=palette[i]}))
+ }
  const bag=group?cabinet17[lab17.group]:[...variantKeys17.filter(k=>k!=='sex'),...colors17];
  const pick=(k,n)=>{if(!s.locks.has(k))v[k]=n};
  const palette=palettes17[random17(palettes17.length)];
@@ -13513,7 +13570,7 @@ function shuffle17(group){
  })
 }
 function restoreAppearance17(group){
- const base=default17(data17().sex),keys=group?cabinet17[lab17.group]:[...variantKeys17,...colors17];
+ const base=default17(data17().sex),keys=group&&lab17.key==='palette'?tintKeys17:group&&lab17.key!=='examples'?cabinet17[lab17.group]:[...variantKeys17,...colors17];
  edit17(v=>{
    if(group&&lab17.group==='identity'){
      if(lab17.key==='layers'){v.hidden=[];return}
@@ -13581,7 +13638,15 @@ function square17(p,k,n){
  }
  if(wardrobeNames17[k]){
    Object.assign(v,{body:0,pose:0,sex:0,weapon:1,necklace:0,haori:['haori','pattern'].includes(k)?1:0});
-   v[k]=n;return stamp17({studio:v},{part:'body',crop:rect,transparent:true})
+   v[k]=n;
+   if(k==='weapon'&&n===0)return stamp17({studio:v},{part:'body',crop:[563,683,200,215],transparent:true});
+   const isolate={weapon:[-43,662,1106,748],sheath:[-55,164,1014,518],hilt:[-47,674,784,210],guard:[0,661,892,202]}[k];
+   if(isolate){
+     const [angle,x,y,size]=isolate;
+     const art=body17(v,k==='weapon'?['weapon','guard','hilt']:[k]);
+     return svg17([0,0,size,size],'<g transform="translate('+size/2+' '+size/2+') rotate('+angle+') translate(-'+x+' -'+y+')">'+art+'</g>')
+   }
+   return stamp17({studio:v},{part:'body',crop:rect,transparent:true})
  }
  if(k==='collection')setHair17(v,n);
  else if(k==='fringe'){v.sides=1;v.back=0}
@@ -13689,9 +13754,15 @@ function chooseTab17(group,k=''){
  lab17.tab[group]=lab17.key;
  autoZoom17(lab17.key);mountPanel17();refreshStudio17()
 }
+let sampleIds17;
+const sampleLooks17=()=>sampleIds17??=samples17.map((_,i)=>JSON.stringify(compact17(sample17(i).studio).slice(0,6)));
 function selected17(k){
  const v=data17();
  if(k==='collection')return hairId17(v);
+ if(k==='examples'){
+   const key=JSON.stringify(compact17(v).slice(0,6));
+   return sampleLooks17().indexOf(key)
+ }
  if(k==='palette')return palettes17.findIndex(a=>a.every((t,i)=>v[tintKeys17[i]]===t));
  return v[k]
 }
@@ -13732,7 +13803,7 @@ function grid17(k){
 function syncFields17(){
  const v=data17(),k=lab17.key,s=selected17(k),hid=v.hidden.includes(k);
  const title=$('#optionName17');
- if(title)title.textContent=hid?msg17('hidden'):k==='collection'&&s<0?msg17('mixed'):k==='examples'?msg17('firstExample'):(k==='collection'||option17[k])?display17(v,k,s):className17(k);
+ if(title)title.textContent=hid?msg17('hidden'):k==='collection'&&s<0?msg17('mixed'):k==='examples'?(s>=0?samples17[s][0]:msg17('firstExample')):(k==='collection'||option17[k])?display17(v,k,s):className17(k);
  const total=$('#total17');if(total)total.textContent=(s>=0?String(s+1).padStart(2,'0')+' / ':'')+String(k==='collection'?30:option17[k]?.length||samples17.length).padStart(2,'0');
  for(const b of document.querySelectorAll('#group17 [data-lab=group]'))b.setAttribute('aria-pressed',b.dataset.kind===lab17.group);
  for(const b of document.querySelectorAll('#parts17 [data-lab=tab]'))b.setAttribute('aria-pressed',b.dataset.kind===k);
@@ -13766,12 +13837,16 @@ function mountPanel17(keep=false){
    (group==='eyesGroup'?eyeSwitch17():'')+(hasColor?picker17(second,true):'')+
    (k==='collection'?'<p class="shelfNote17 helper17">'+msg17('collectionHint')+'</p>':'');
  el.innerHTML=content;
- if(ordinary||k==='profile'||k==='layers')$('#resetSection17').hidden=false;else $('#resetSection17').hidden=true;
- $('#rollSection17').hidden=!ordinary;
+ $('#resetSection17').hidden=false;
+ $('#rollSection17').hidden=!ordinary&&k!=='examples';
  syncFields17();thumbnails17($('#rack17'),k,v);
  const current=$('#rack17 [aria-pressed=true]');
- if(keep)$('#rack17').scrollTop=old;
- else if(current&&current.offsetTop>$('#rack17').clientHeight-30)$('#rack17').scrollTop=current.offsetTop-8;
+ const rack=$('#rack17');
+ if(keep)rack.scrollTop=old;
+ if(current){
+   const edge=current.getBoundingClientRect(),box=rack.getBoundingClientRect();
+   if(edge.bottom>box.bottom||edge.top<box.top)rack.scrollTop+=edge.top-box.top-3
+ }
  for(const bar of [$('#parts17'),$('#group17')]){
    const item=bar.querySelector('[aria-pressed=true]');if(!item)continue;
    const box=item.getBoundingClientRect(),host=bar.getBoundingClientRect();
@@ -14073,10 +14148,298 @@ function afterPage17(name){
  if(name!=='home')return;
  const footer=$('.foot');if(!footer)return;
  const anchor=(i,t)=>'<a href="'+sponsorURL17+'" target="_blank" rel="noopener noreferrer" aria-label="'+t+'">'+mark17(i,19)+'<span>'+t+'</span></a>';
- footer.innerHTML='<div class="credits17"><div class="studio16"><span>'+tr17('Projekt fanowski','A fan project by','팬 프로젝트 제작','ファン作品・制作')+'</span><strong>Secret Passage Studio</strong><small>V13</small></div><p>'+
+ footer.innerHTML='<div class="credits17"><div class="studio16"><span>'+tr17('Projekt fanowski','A fan project by','팬 프로젝트 제작','ファン作品・制作')+'</span><strong>Secret Passage Studio</strong><small>V13.1</small></div><p>'+
    tr17('Wesprzyj rozwój gry lub odkryj inne projekty studia.','Help the game grow or explore more work from the studio.','게임의 발전을 응원하거나 스튜디오의 다른 작품을 만나 보세요.','ゲームの開発を応援したり、スタジオのほかの作品をのぞいてみませんか。')+
    '</p></div><div class="sponsors17">'+anchor('coffee',tr17('Wesprzyj twórcę','Support the Creator','창작자 후원하기','作者を応援する'))+
    anchor('spark',tr17('Odkryj inne projekty','Discover More Projects','다른 프로젝트 보기','ほかの作品を見る'))+'</div>'+community17()
+}
+// Ochrona dostępu do istniejącej tożsamości MeijiPlayer12. Zaszyfrowana kopia
+// kluczy jest oddzielona od karty publicznej, zapisów i kanałów znajomych.
+// Przed wysłaniem do bazy przeglądarka szyfruje oba klucze prywatne.
+// format 1 = PBKDF2-HMAC-SHA256, 600 000 iteracji, AES-256-GCM, podpis ECDSA.
+const accessPrefix18='meiji.lock18.';
+const lockSlot18=(id,pub)=>slot12('password/v1/'+id+'/'+pub);
+const privateShape18=p=>({format:'MeijiPlayer12',nick:p.id,id:p.id,secret:p.secret,pen:p.pen});
+const signedBytes18=(id,rev,record)=>encode11(JSON.stringify(['Meiji lock 1',id,rev,record.s,record.i,record.c]));
+const lockAad18=(id,rev,s)=>encode11(JSON.stringify(['Meiji lock 1',id,rev,s]));
+function cleanPass18(value,creating=false){
+ const v=value.normalize('NFC');
+ if(!v||!v.trim())throw Error('passEmpty');
+ const n=Array.from(v).length;
+ if(n>256||creating&&(n<15||new Set(v).size===1))throw Error('passLength');
+ return v
+}
+async function passKey18(pass,salt){
+ const subtle=globalThis.crypto?.subtle;if(!subtle)throw Error('key');
+ const bytes=encode11(pass);
+ let k;
+ try{k=await subtle.importKey('raw',bytes,'PBKDF2',false,['deriveKey'])}finally{bytes.fill(0)}
+ return subtle.deriveKey({name:'PBKDF2',salt,hash:'SHA-256',iterations:600000},k,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+}
+async function verifyPair18(profile,card){
+ if(!shape12(profile))throw Error('invalid');
+ const challenge=randomBytes11(32);
+ try{
+   const sig=await crypto.subtle.sign(signature12,await readPrivate12(profile.pen,'ECDSA'),challenge);
+   const test=await crypto.subtle.generateKey(curve12('ECDH'),true,['deriveBits']);
+   const left=await shared12(test.privateKey,card.box,'test'),right=await shared12(await readPrivate12(profile.secret,'ECDH'),test.publicKey,'test');
+   if(left.address!==right.address||!await crypto.subtle.verify(signature12,card.verify,sig,challenge))throw Error('invalid')
+ }catch{throw Error('invalid')}
+ return privateShape18(profile)
+}
+async function parseLock18(id,card,state){
+ try{
+   if(!state||!Number.isSafeInteger(state.rev)||state.rev<1||state.rev>10000000||state.end!==false||typeof state.box!=='string'||state.box.length>4096)throw Error();
+   const rec=parse12(state);
+   if(rec.v!==1||![rec.s,rec.i,rec.c,rec.proof].every(x=>typeof x==='string'&&/^[A-Za-z0-9_-]+$/.test(x))||
+      rec.s.length!==22||rec.i.length!==16||rec.proof.length!==86||rec.c.length>2500||
+      !await crypto.subtle.verify(signature12,card.verify,b64in11(rec.proof),signedBytes18(id,state.rev,rec)))throw Error();
+   return rec
+ }catch{throw Error('lockBad')}
+}
+async function decodeLock18(id,pass,card,state){
+ const rec=await parseLock18(id,card,state);
+ const key=await passKey18(pass,b64in11(rec.s));
+ let profile;
+ try{
+   const plain=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64in11(rec.i),additionalData:lockAad18(id,state.rev,rec.s)},key,b64in11(rec.c)));
+   try{profile=JSON.parse(new TextDecoder().decode(plain))}finally{plain.fill(0)}
+   if(profile.id!==id)throw Error()
+ }catch{throw Error('badPass')}
+ return verifyPair18(profile,card)
+}
+async function writeLock18(p,pass,card,prior){
+ const rev=(prior?.rev||0)+1,slot=await lockSlot18(p.id,card.raw);
+ const salt=randomBytes11(16),iv=randomBytes11(12),key=await passKey18(cleanPass18(pass,true),salt);
+ const s=b64out11(salt),rec={v:1,s,i:b64out11(iv)};
+ const plain=encode11(JSON.stringify(privateShape18(p)));
+ try{
+   const sealed=await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:lockAad18(p.id,rev,s)},key,plain);
+   rec.c=b64out11(new Uint8Array(sealed))
+ }finally{plain.fill(0)}
+ rec.proof=b64out11(new Uint8Array(await crypto.subtle.sign(signature12,await readPrivate12(p.pen,'ECDSA'),signedBytes18(p.id,rev,rec))));
+ const box=b64out11(encode11(JSON.stringify(rec)));
+ const ticketKey=await seedKey15(p),ticket=r=>ticketKey.sign('password-ticket/v1/'+p.id+'/'+r);
+ const body={ticket:await ticket(rev),next:await ticket(rev+1),state:{box,rev,time:{'.sv':'timestamp'},end:false}};
+ let state;
+ try{
+   const result=await wire11(slot,'','PUT',body);state=result?.state
+ }catch(e){
+   // A lost response after a successful write must not trigger a second revision.
+   try{state=await wire11(slot,'/state')}catch{throw Error('uncertainPass')}
+   if(state?.box!==box)throw Error(e.message==='denied'?'lockChanged':state?.rev===rev?'lockChanged':'passNotSaved')
+ }
+ if(state?.rev!==rev||state?.box!==box)throw Error('uncertainPass');
+ return state
+}
+function cached18(id){
+ try{
+   if(!idOK12(id))return null;
+   const o=JSON.parse(localStorage.getItem(accessPrefix18+id));
+   return o?.id===id&&typeof o.box==='string'&&typeof o.verify==='string'&&o.state?.rev>0?o:null
+ }catch{return null}
+}
+function previous18(){
+ const people=new Map(profiles12().map(p=>[p.id,{id:p.id,locked:false}]));
+ try{
+   for(let i=0;i<localStorage.length;i++){
+     const key=localStorage.key(i);
+     if(!key?.startsWith(accessPrefix18))continue;
+     const id=key.slice(accessPrefix18.length);
+     if(cached18(id))people.set(id,{id,locked:true})
+   }
+ }catch{}
+ return Array.from(people.values())
+}
+function clearRaw18(id){
+ // Zostaw dane pozostałych graczy na wspólnym urządzeniu.
+ for(const k of [sessionKey12,sessionKey12+'.pending']){
+   const raw=localStorage.getItem(k);
+   if(raw&&JSON.parse(raw)?.id===id)localStorage.removeItem(k)
+ }
+ const prev=localStorage.getItem(profileList12);
+ if(prev){
+    const records=JSON.parse(prev);
+    if(Array.isArray(records)&&records.some(p=>p?.id===id))localStorage.setItem(profileList12,JSON.stringify(records.filter(p=>p?.id!==id)))
+ }
+}
+function rememberLock18(p,card,state,recovery=false,offline=false){
+ activeLock18={id:p.id,rev:state.rev,recovery,offline};
+ let fault=false;
+ try{clearRaw18(p.id)}catch{fault=true}
+ try{
+   localStorage.setItem(accessPrefix18+p.id,JSON.stringify({id:p.id,box:card.raw,verify:card.signRaw,state}))
+ }catch{fault=true}
+ if(fault)activeLock18.storageProblem=true
+}
+async function getCard18(box,verify){
+ return {box:await importPub12(box,'ECDH'),verify:await importPub12(verify,'ECDSA'),raw:box,signRaw:verify}
+}
+async function getLock18(id,card){
+ const state=await wire11(await lockSlot18(id,card.raw),'/state');
+ if(state)await parseLock18(id,card,state);
+ return state
+}
+async function enterLock18(id,pass,screen){
+ if(!idOK12(id))throw Error('nick');
+ if(!globalThis.crypto?.subtle)throw Error('key');
+ const cache=cached18(id),offline=!navigator.onLine;
+ let card,state;
+ if(offline){
+   if(!cache)throw Error('firstOnline');
+   try{card=await getCard18(cache.box,cache.verify);state=cache.state}catch{throw Error('lockBad')}
+ }else{
+   try{card=await card12(id)}catch(e){if(e.message==='missing')throw Error('badPass');throw e}
+   state=await getLock18(id,card);
+   if(!state)throw Error(cache?'lockBad':'noPass');
+   if(cache&&state.rev<cache.state.rev)throw Error('lockChanged')
+ }
+ const p=await decodeLock18(id,cleanPass18(pass),card,state);
+ if(screen&&(!screen.isConnected||!dlg.open))return false;
+ if(!offline)rememberLock18(p,card,state);
+ else activeLock18={id,rev:state.rev,recovery:false,offline:true};
+ account12=p;
+ return true
+}
+async function savePassword18(current,next,screen){
+ const p=account12,session=activeLock18;
+ if(!p||!navigator.onLine)throw Error('firstOnline');
+ const card=await card12(p.id);
+ await verifyPair18(p,card);
+ const old=await getLock18(p.id,card);
+ if(old&&!session?.recovery){
+   if(!session||session.rev!==old.rev)throw Error('lockChanged');
+   await decodeLock18(p.id,cleanPass18(current),card,old);
+   if(cleanPass18(current)===next)throw Error('samePass')
+ }else if(!old&&session)throw Error('lockChanged');
+ if(!screen.isConnected||!dlg.open||account12!==p)return;
+ const state=await writeLock18(p,next,card,old);
+ if(account12!==p)return;
+ rememberLock18(p,card,state);
+ if(screen.isConnected&&dlg.open)socialPanel12('profile',word18('saved'));else toast(word18('saved'))
+}
+
+const text18={
+ entry:['Zaloguj / Załóż profil','Sign in / Join','로그인 · 가입','ログイン・新規登録'],
+ login:['Zaloguj się','Sign in','로그인','ログイン'],
+ signed:['Profil z hasłem','Password protected','비밀번호 설정됨','パスワード設定済み'],
+ logout:['Wyloguj się','Sign out','로그아웃','ログアウト'],
+ session:['Po zamknięciu lub odświeżeniu gry zaloguj się ponownie.','Sign in again after closing or reloading the game.','게임을 닫거나 새로고침하면 다시 로그인해야 합니다.','ゲームを閉じた後や再読み込み後は、もう一度ログインしてください。'],
+ password:['Hasło','Password','비밀번호','パスワード'],
+ repeat:['Powtórz hasło','Confirm password','비밀번호 확인','パスワードを再入力'],
+ current:['Obecne hasło','Current password','현재 비밀번호','現在のパスワード'],
+ next:['Nowe hasło','New password','새 비밀번호','新しいパスワード'],
+ change:['Zmień hasło','Change password','비밀번호 변경','パスワードを変更'],
+ set:['Ustaw hasło','Set password','비밀번호 설정','パスワードを設定'],
+ reset:['Ustaw nowe hasło','Reset password','비밀번호 재설정','パスワードを再設定'],
+ show:['Pokaż hasło','Show password','비밀번호 표시','パスワードを表示'],
+ hide:['Ukryj hasło','Hide password','비밀번호 숨기기','パスワードを隠す'],
+ passLength:['Użyj od 15 do 256 znaków. Wybierz kilka niepowiązanych słów lub własne zdanie.','Use 15 to 256 characters. Try a few unrelated words or a sentence of your own.','15~256자로 입력하세요. 서로 관련 없는 단어나 나만의 문장을 써 보세요.','15～256文字で、関連のない単語を組み合わせるか、自分だけの文を使ってください。'],
+ passEmpty:['Wpisz hasło.','Enter your password.','비밀번호를 입력해 주세요.','パスワードを入力してください。'],
+ samePass:['Wybierz hasło inne niż obecne.','Choose a different password.','현재 비밀번호와 다른 비밀번호를 입력해 주세요.','現在とは違うパスワードを設定してください。'],
+ mismatch:['Wpisane hasła różnią się. Powtórz hasło.','The two passwords don’t match. Please confirm again.','비밀번호가 일치하지 않습니다. 다시 확인해 주세요.','パスワードが一致しません。もう一度入力してください。'],
+ badPass:['Sprawdź nick i hasło.','Check your player name and password.','닉네임과 비밀번호를 확인해 주세요.','プレイヤー名とパスワードを確認してください。'],
+ noPass:['Ten profil nie ma jeszcze hasła. Otwórz go na poprzednim urządzeniu lub wczytaj prywatny klucz.','This profile has no password yet. Open it on the original device or load its private key.','아직 비밀번호가 없습니다. 기존 기기에서 프로필을 열거나 개인 키를 불러오세요.','このプロフィールにはまだパスワードがありません。元の端末で開くか、専用の鍵ファイルを読み込んでください。'],
+ lockChanged:['Dane logowania się zmieniły. Zaloguj się ponownie lub użyj prywatnego klucza.','The login details changed. Sign in again or use your private key.','로그인 정보가 바뀌었습니다. 다시 로그인하거나 개인 키를 사용하세요.','ログイン情報が変更されました。再度ログインするか、鍵ファイルを使ってください。'],
+ lockBad:['Nie udało się potwierdzić danych logowania. Spróbuj ponownie online lub wczytaj klucz profilu.','Could not verify the sign-in data. Retry online or load your profile key.','로그인 정보를 확인할 수 없습니다. 온라인에서 다시 시도하거나 프로필 키를 불러오세요.','ログイン情報を確認できませんでした。オンラインで再試行するか、鍵ファイルを読み込んでください。'],
+ firstOnline:['Do pierwszego logowania na tym urządzeniu i zmian hasła potrzebujesz internetu.','Connect to the internet to sign in on this device for the first time or to change your password.','이 기기에서 처음 로그인하거나 비밀번호를 바꾸려면 인터넷 연결이 필요합니다.','この端末での初回ログインとパスワードの変更には通信が必要です。'],
+ storageProblem:['Nie udało się zaktualizować pamięci urządzenia. Zachowaj klucz i sprawdź ustawienia pamięci przed wylogowaniem.','Device storage could not be updated. Save your key and check storage before signing out.','기기에 저장하지 못했습니다. 로그아웃하기 전에 키를 저장하고 저장 공간을 확인하세요.','端末に保存できませんでした。ログアウトする前に鍵を保存し、端末の空き容量を確認してください。'],
+ uncertainPass:['Utracono połączenie podczas zapisu. Sprawdź logowanie nowym hasłem przed wylogowaniem.','The connection was lost while saving. Check your new password on another device before signing out.','저장 도중 연결이 끊겼습니다. 로그아웃 전에 다른 기기에서 새 비밀번호를 확인하세요.','保存中に通信が切れました。ログアウト前に別の端末で新しいパスワードを確認してください。'],
+ passNotSaved:['Nie udało się zapisać hasła. Sprawdź połączenie i spróbuj ponownie.','Could not save your password. Check your connection and try again.','비밀번호를 저장하지 못했습니다. 연결을 확인하고 다시 시도하세요.','パスワードを保存できませんでした。通信を確認し、やり直してください。'],
+ saved:['Hasło zapisane. Na drugim urządzeniu zaloguj się nickiem i nowym hasłem.','Password saved. Use your player name and new password to sign in on another device.','비밀번호가 저장되었습니다. 다른 기기에서 닉네임과 새 비밀번호로 로그인하세요.','パスワードを保存しました。他の端末でもプレイヤー名と新しいパスワードでログインできます。'],
+ hint:['Zaloguj się tym samym nickiem i hasłem na stronie i w aplikacji.','Use the same player name and password on the web and in the app.','웹과 앱에서 같은 닉네임과 비밀번호로 로그인하세요.','ブラウザ版とアプリ版で、同じプレイヤー名とパスワードが使えます。'],
+ local:['Na tym urządzeniu','On this device','이 기기','この端末'],
+ old:['Starszy profil','Legacy profile','기존 프로필','以前のプロフィール'],
+ migrate:['Profil nadal działa na tym urządzeniu. Ustaw hasło, żeby na innym wystarczył nick i hasło.','Your profile still works here. Set a password to sign in with just your player name and password on other devices.','이 기기에서 기존 프로필을 계속 쓸 수 있습니다. 비밀번호를 설정하면 다른 기기에서도 닉네임과 비밀번호로 로그인할 수 있어요.','今の端末では引き続き遊べます。パスワードを設定すると、別の端末でも名前とパスワードでログインできます。'],
+ recovery:['Nie pamiętasz hasła? Wczytaj prywatny klucz profilu i ustaw nowe. Bez klucza nie ma resetu przez e-mail.','Forgot your password? Load your private profile key to set a new one. There is no email reset.','비밀번호를 잊으셨나요? 개인 프로필 키를 불러와 새로 설정하세요. 이메일 재설정은 지원하지 않습니다.','パスワードを忘れたら、プロフィールの鍵ファイルを読み込んで再設定してください。メールでの再設定はできません。'],
+ protect:['Po rejestracji pobierz prywatny klucz z sekcji „Kopia profilu”. To jedyny sposób na odzyskanie konta po utracie hasła.','After signing up, save your private key under Profile backup. You’ll need it to recover your profile if you forget your password.','가입 후 프로필 백업에서 개인 키를 저장하세요. 비밀번호를 잊었을 때 프로필을 복구하려면 이 키가 필요합니다.','登録後は「プロフィールのバックアップ」から鍵を保存してください。パスワードを忘れたときの復旧に必要です。'],
+ restored:['Wczytano prywatny klucz. Teraz możesz ustawić nowe hasło.','Private key accepted. You can now set a new password.','개인 키를 확인했습니다. 새 비밀번호를 설정할 수 있어요.','鍵を確認しました。新しいパスワードを設定できます。'],
+ keep:['Pobrane klucze i otwarte sesje pozostają ważne po zmianie hasła. Na innych urządzeniach zaloguj się online, żeby zaktualizować dostęp offline.','Profile keys and open sessions stay valid. Sign in online on other devices to refresh offline access.','키와 기존 로그인은 그대로 유지됩니다. 다른 기기의 오프라인 접속 정보를 갱신하려면 온라인에서 로그인하세요.','変更後も鍵とログイン中の端末は有効です。他の端末でオンラインログインすると、オフライン用の情報も更新されます。'],
+ offline:['Zalogowano offline. Otwierasz zapis z tego urządzenia.','Signed in offline. You are using the save on this device.','오프라인 로그인 상태입니다. 이 기기에 저장된 기록을 사용합니다.','オフラインでログインしました。端末内の記録を使用しています。'],
+ synced:['Na drugim urządzeniu zaloguj się tym samym nickiem i hasłem. Poczekaj na „Zapis w chmurze” przed zmianą urządzenia.','Sign in on the other device with the same player name and password. Wait for “Save synced” before switching.','다른 기기에서 같은 닉네임과 비밀번호로 로그인하세요. 기기를 바꾸기 전에 저장 동기화 완료를 확인하세요.','別の端末でも同じプレイヤー名とパスワードでログインしてください。端末を替える前に同期の完了を確認してください。']
+};
+const word18=k=>tr17(...text18[k]);
+function passField18(id,title,old){
+ const label=word18(title);
+ return '<div class="netInput11 passField18"><label for="'+id+'">'+label+'</label>'+
+ '<div><input id="'+id+'" type="password" maxlength="512" name="'+id+'" required autocomplete="'+(old?'current':'new')+'-password" spellcheck="false" autocapitalize="off" autocorrect="off" aria-describedby="hint18">'+
+ '<button type="button" class="view18" aria-controls="'+id+'" aria-pressed="false" aria-label="'+word18('show')+' · '+label+'" title="'+word18('show')+'">'+mark17('hide')+'</button></div></div>'
+}
+function tabs18(mode){
+ return '<div class="passTabs18">'+[['login',word18('login')],['signup',createLabel12()]].map(([act,label])=>
+   '<button type="button" data-do="social12" data-v="'+act+'" aria-pressed="'+(mode===act)+'">'+icon(act==='login'?'key13':'person5',18)+label+'</button>').join('')+'</div>'
+}
+function prompt18(mode,nick){
+ const create=mode==='signup',changing=!!account12,existing=changing&&activeLock18&&!activeLock18.recovery;
+ const btn=changing?(activeLock18?activeLock18.recovery?'reset':'change':'set'):create?'':'login';
+ const locals=!changing&&!create?previous18():[];
+ const list=locals.length?'<div class="localNames18"><b>'+word18('local')+'</b><div>'+locals.map(p=>fbtn12('switch','@'+safe(p.id)+(p.locked?'':' · '+word18('old')),p.id)).join('')+'</div></div>':'';
+ const name=changing?'<input type="text" name="username" autocomplete="username" value="'+safe(account12.id)+'" readonly hidden>':nick.replace('autocomplete="off"','autocomplete="username" name="username" required');
+ const fields=(existing?passField18('oldPass18','current',true):'')+passField18('password18',changing?'next':'password',!create&&!changing)+
+    ((changing||create)?passField18('repeat18','repeat',false):'');
+ const small=create||changing?word18('passLength'):word18('hint');
+ return (changing?'':tabs18(mode))+list+
+   '<form class="pass18" id="pass18" autocomplete="on" method="dialog" novalidate>'+
+    name+(create?'<small>'+failure12('nick')+'</small>':'')+fields+
+    '<small id="hint18">'+small+'</small>'+
+    fbtn12(changing?'savePass':create?'submit':'unlock',btn?word18(btn):createLabel12(),'',true)+
+    (changing?fbtn12('cancelPass',label12()):'')+
+   '</form>'+
+   '<p class="passNote18">'+word18(changing?'keep':create?'protect':'recovery')+'</p>'
+}
+function passOverview18(){
+ const a=activeLock18;
+ return '<section class="passOverview18"><div><strong>'+mark17(a?'lock':'unlock',17)+word18(a?'signed':'old')+'</strong>'+
+   '<small>'+word18(a?a.recovery?'restored':a.offline?'offline':'session':'migrate')+'</small></div>'+
+   fbtn12('editPass',word18(a?a.recovery?'reset':'change':'set'))+'</section>'+
+   (a?.storageProblem?'<p class="passNote18">'+word18('storageProblem')+'</p>':'')
+}
+function bindPass18(){
+ const form=$('#pass18');if(!form)return;
+ if(!dlg.dataset.clearPasswords18){
+   dlg.dataset.clearPasswords18='1';
+   dlg.addEventListener('close',()=>{if(!dlg.open)for(const input of dlg.querySelectorAll('.passField18 input'))input.value=''})
+ }
+ form.onsubmit=e=>{e.preventDefault();form.querySelector('.btn').click()};
+ for(const b of form.querySelectorAll('.view18'))b.onclick=()=>{
+   const control=document.getElementById(b.getAttribute('aria-controls')),masked=control.type==='password';
+   control.type=masked?'text':'password';
+   b.setAttribute('aria-pressed',String(masked));
+   b.innerHTML=mark17(masked?'show':'hide');
+   b.title=word18(masked?'hide':'show');
+   b.setAttribute('aria-label',b.title+' · '+control.labels[0].textContent)
+ }
+}
+function nextPassword18(){
+ const a=cleanPass18($('#password18').value,true);
+ if(a!==$('#repeat18').value.normalize('NFC'))throw Error('mismatch');
+ return a
+}
+async function authAction18(cmd,nick){
+ const view=$('#pass18');
+ if(cmd==='signup'||cmd==='login'){
+   if(!account12){socialPanel12(cmd,'');if(nick)$('#nick12').value=nick}
+   return
+ }
+ if(cmd==='editPass'){if(account12)socialPanel12('password');return}
+ if(cmd==='cancelPass'){if(account12)socialPanel12('profile');return}
+ if(cmd==='savePass')return savePassword18($('#oldPass18')?.value||'',nextPassword18(),view);
+ if(cmd==='submit'){
+    if(!idOK12(nick))throw Error('nick');
+    const pass=nextPassword18();
+    await create12(nick,pass);
+    home();socialPanel12('profile',word18('protect'));return
+ }
+ if(cmd==='unlock'){
+   if(await enterLock18(nick,$('#password18').value,view)){
+     home();socialPanel12('profile');await flush15()
+   }
+ }
+}
+function showSignIn18(id){
+ socialPanel12('login');
+ const name=$('#nick12');name.value=id;
+ $('#password18').focus()
 }
 
 // Strona komiksu, czytana od lewej do prawej. Wszystkie wartości wylicza bieżący kadr.
@@ -14084,7 +14447,7 @@ const pic11=(group,n,cls='',label='')=>'<span class="tile11 '+group+'Tile '+cls+
 const castPic11=(id,cls='')=>pic11(id>=9?'ally':'mentor',id>=9?id-9:id,cls,npc11(id));
 function actionIcon13(act,v,txt,cls){
  if(!['btn','plain'].includes(cls)||typeof txt!=='string'||txt.includes('<'))return '';
- const name=act==='social12'?({logout:'person5',find:'friend13',refresh:'restore13',submit:'edit13',backup:'key13',restore:'folder13',choose:'send13',play:'check13',remove:'close13',enter:'map5',forget:'close13',end:'close13',switch:'person5',legacy:'restore13'})[v]:
+ const name=act==='social12'?({unlock:'key13',savePass:'key13',editPass:'key13',cancelPass:'back13',logout:'person5',find:'friend13',refresh:'restore13',submit:'edit13',backup:'key13',restore:'folder13',choose:'send13',play:'check13',remove:'close13',enter:'map5',forget:'close13',end:'close13',switch:'person5',legacy:'restore13'})[v]:
  act==='link11'?({open:'friend13',refresh:'restore13',resume:'map5'})[v]:
  ({home:'home13',edit4:'edit13',files:'folder13',upload:'folder13',download:'save13',japan11:'map5',png:'image13',print:'pdf13',reset:'restore13',atlas:'map5',close:'back13'})[act];
  return name?'<span class="actionIcon13" aria-hidden="true">'+icon(name,18)+'</span>':''
@@ -14176,7 +14539,7 @@ function decorate11(name){
    const fields=$('.intro .fields');
    if(fields&&!window.MeijiExport&&!$('.apk12')){
      const label=L5('Pobierz APK','Download APK','APK 다운로드',"APKを入手");
-     fields.insertAdjacentHTML('beforeend','<a class="apk12" href="./Kroniki-Meiji-v13.apk?v=13.0" download="Kroniki-Meiji-v13.apk" role="button">'+icon('android13',23)+'<span>'+label+'</span><small>Android · V13</small></a>')
+     fields.insertAdjacentHTML('beforeend','<a class="apk12" href="./Kroniki-Meiji-v13.apk?v=13.1" download="Kroniki-Meiji-v13.apk" role="button">'+icon('android13',23)+'<span>'+label+'</span><small>Android · V13.1</small></a>')
    }
    const f=$('.foot');if(f)f.innerHTML='<div class="studio16"><span>'+L5('Projekt fanowski','A fan project by','팬 프로젝트 제작',"ファン作品・制作")+'</span><strong>Secret Passage Studio</strong><small>'+L5('Kroniki Meiji','Meiji Chronicles','메이지 연대기',"明治鬼狩録")+' &nbsp; / &nbsp; 1884 &nbsp; · &nbsp; V13</small></div>';
    const apk=$('.apk12');if(apk)apk.onkeydown=e=>{if(e.key===' '){e.preventDefault();apk.click()}}

@@ -4,7 +4,7 @@
 
 Fanowski projekt **Secret Passage Studio**. Przygoda dla jednej lub dwóch osób, dostępna po polsku, angielsku, koreańsku i japońsku. W stu decyzjach poprowadzisz własnego bohatera przez Japonię roku 1884.
 
-[Pobierz wersję 13 na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v13.apk?v=13.0)
+[Pobierz wersję 13.1 na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v13.apk?v=13.1)
 
 ## Jak zacząć
 
@@ -12,14 +12,23 @@ Wybierz **Stwórz postać**, żeby grać jako gość. Dobierz rysy twarzy, fryzu
 
 Wybierz **Karta i eksport**, by obejrzeć i pobrać kartę A4, jej wersję PNG lub postać na przezroczystym tle. Własny plik postaci JSON zachowuje wygląd i opisy. Aby przenieść całą wyprawę z odpowiedziami, skorzystaj z zapisu gry albo z synchronizacji profilu. Postacie z poprzednich wersji otwierają się w klasycznym kreatorze. Możesz przejść do nowej pracowni i wrócić do poprzedniego wyglądu.
 
-Przy przechodzeniu między stroną i aplikacją korzystaj z wersji 13 na obu urządzeniach. Starsza aplikacja nie zna nowych warstw portretu.
+Używaj wersji 13.1 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
 
 ## Profile i znajomi
 
-1. Wybierz **Utwórz profil**. Nick służy do zaproszeń. Imię bohatera wybierzesz w kreatorze.
+1. Otwórz **Zaloguj / Załóż profil → Utwórz profil**. Wybierz nick i unikalne hasło od 15 do 256 znaków. Możesz użyć kilku słów i spacji. Nick służy do logowania i zaproszeń. Imię bohatera wybierzesz w kreatorze.
 2. W zakładce **Postacie** utwórz nową postać lub wybierz **Przypisz postać gościa**, aby skopiować własny wcześniejszy zapis z urządzenia.
 3. Aby zagrać na dwóch urządzeniach, dodajcie się po nicku w zakładce **Znajomi**. Po przyjęciu zaproszenia wybierzcie **Zaproś do wyprawy**.
 4. W **Moich postaciach** otwórz kartę, wybierz **Pokaż znajomemu**, wskaż osobę i potwierdź podgląd. Znajomy znajdzie wynik w zakładce **Znajomi** pod przyciskiem **Karty znajomego**. Możesz udostępnić do ośmiu kart jednej osobie, aktualizować je lub wycofać.
+
+### Dostęp do profilu
+
+- **Masz starszy profil?** Na urządzeniu, na którym jeszcze działa, otwórz go i wybierz **Ustaw hasło**. Jeśli masz tylko plik klucza, wybierz **Wczytaj klucz profilu**, potem ustaw hasło. Postacie, odpowiedzi i znajomi pozostaną powiązani z tym samym kontem.
+- **Kopia zapasowa.** W profilu rozwiń **Kopia profilu → Pobierz klucz profilu**. Zachowaj plik poza folderem gry i nigdy nie udostępniaj go znajomym. Po utracie hasła możesz wczytać ten klucz i wybrać **Ustaw nowe hasło**. Bez prywatnego klucza nie ma resetu przez e-mail.
+- **Wspólne urządzenie.** Po grze wybierz **Wyloguj się**. Po odświeżeniu i zamknięciu gry profil chroniony hasłem wymaga ponownego logowania. Lokalna historia wypraw i zapisy gry pozostają na urządzeniu. Chroń również dostęp do telefonu i danych przeglądarki.
+- **Zmiana hasła.** W profilu wybierz **Zmień hasło**. Zmiana obowiązuje przy następnym logowaniu online. Wcześniej pobrane klucze i otwarte sesje nadal działają. Aby odświeżyć logowanie offline na drugim urządzeniu, zaloguj się tam przez internet.
+
+Gra korzysta z istniejącej bazy Firebase bez Firebase Authentication. Hasło służy do odszyfrowania klucza profilu na urządzeniu. Gra nie wysyła hasła do bazy. Użyj innego hasła niż w pozostałych usługach.
 
 ## Ranking graczy
 
@@ -31,10 +40,12 @@ Zakładka **Znajomi** porównuje twój najlepszy wynik z ukończonymi wyprawami,
 
 ## Kontynuacja na innym urządzeniu
 
-1. Na urządzeniu, na którym masz zapis, otwórz wersję 12.3 lub nowszą i wybierz swój profil. Zapis gościa skopiuj przez **Postacie → Przypisz postać gościa**.
+1. Otwórz swój profil na urządzeniu z zapisem. Jeśli postać należy do gościa, skopiuj ją przez **Postacie → Przypisz postać gościa**.
 2. Poczekaj na **Zapis w chmurze**. Po kliknięciu statusu możesz także wybrać **Synchronizuj teraz**.
-3. Na drugim urządzeniu wczytaj ten sam plik przez **Wczytaj klucz profilu**. Jeśli go nie masz, na pierwszym urządzeniu wejdź w **Profil → Kopia profilu → Pobierz klucz profilu**.
+3. Na drugim urządzeniu włącz internet i wybierz **Zaloguj / Załóż profil → Zaloguj się**. Wpisz ten sam nick i hasło. Po pierwszym logowaniu urządzenie może otworzyć swój zapis także offline, jeśli ma dostęp do gry.
 4. Wybierz **Kontynuuj**, **Moje postacie** lub **Wróć do duetu**. Przy kolejnych zmianach urządzenia wystarczy poczekać na potwierdzenie synchronizacji. Jeśli gra była otwarta, kliknij powiadomienie o nowym zapisie.
+
+**Wczytaj zapis** służy do ręcznego przywracania wyprawy z pliku. Jest przydatne dla gości, starszych zapisów i kopii awaryjnych. Przy zwykłej zmianie urządzenia wystarcza zalogowanie do zsynchronizowanego profilu.
 
 Pełne zapisy solo i duet na jednym ekranie synchronizują się automatycznie w ramach profilu. W grze online wróć do wspólnej wyprawy z listy znajomych. Tryb gościa zapisuje się na urządzeniu. Udostępniane karty nadal nie zawierają odpowiedzi ani pełnego zapisu.
 
