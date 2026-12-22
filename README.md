@@ -4,7 +4,7 @@
 
 Fanowski projekt **Secret Passage Studio**. Przygoda dla jednej lub dwóch osób, dostępna po polsku, angielsku, koreańsku i japońsku. W stu decyzjach poprowadzisz własnego bohatera przez Japonię roku 1884.
 
-[Pobierz wersję 13.2.0 na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v13.apk?v=13.2.0)
+[Pobierz wersję 22.0.0 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.0.0)
 
 ## Jak zacząć
 
@@ -12,7 +12,17 @@ Wybierz **Stwórz postać**, żeby grać jako gość. Dobierz rysy twarzy, fryzu
 
 Wybierz **Karta i eksport**, by obejrzeć i pobrać kartę A4, jej wersję PNG lub postać na przezroczystym tle. Własny plik postaci JSON zachowuje wygląd i opisy. Aby przenieść całą wyprawę z odpowiedziami, skorzystaj z zapisu gry albo z synchronizacji profilu. Postacie z poprzednich wersji otwierają się w klasycznym kreatorze. Możesz przejść do nowej pracowni i wrócić do poprzedniego wyglądu.
 
-Używaj wersji 13.2.0 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
+Używaj wersji 22.0.0 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
+
+## Druga służba · V22
+
+Po 100 decyzjach otwórz akta żyjącej postaci i wybierz **Wejdź do świata → Przyjmij służbę**. Wstępujesz ze stopniem najwyżej Hinoto. Przejście do służby jest jednorazowe. Dalsza gra lokalna zostaje na tym urządzeniu. Aby podróżować razem na Androidzie i w przeglądarce, wybierzcie tryb online na swoich profilach. [Serwer gry](https://websitegift-2df82156633c.herokuapp.com/) obsługuje wspólny świat.
+
+1. Przeczytaj pierwszy rozkaz i przyjmij go. Na mapie wybierz oznaczony cel i sposób podróży. Zestaw godzinę dotarcia z godziną zmierzchu. W sprawie Rin możesz poszukać dwóch tropów albo urządzić zasadzkę.
+2. Doba trwa cztery rzeczywiste godziny. Po wyjściu czas nadal płynie. Przed przerwą wróć do schronienia. Śmierć jest ostateczna.
+3. Spotkajcie się w tej samej miejscowości. W zakładce **Łowcy** zaproś drugą osobę do drużyny. Po przyjęciu rozkazu udostępnij go osobno. Podążanie wymaga zgody.
+4. W walce otwórz zakładkę kruka i wybierz adresata. Lot i droga ratownika zajmują czas. Pomoc może się spóźnić. Czuwanie w aplikacji trwa do dwóch godzin i wymaga zgody.
+5. Na stronie głównej **Sparing** pozwala przećwiczyć walkę bez ryzyka dla postaci i bez nagród.
 
 ## Profile i znajomi
 
