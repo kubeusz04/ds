@@ -1,10 +1,20 @@
-# Kroniki Meiji
+# Kroniki Meiji · Droga do Hashiry
 
 [Zagraj w przeglądarce](https://kubeusz04.github.io/ds/)
 
-Fanowski projekt **Secret Passage Studio**. Przygoda dla jednej lub dwóch osób, dostępna po polsku, angielsku i koreańsku.
+Fanowski projekt **Secret Passage Studio**. Przygoda dla jednej lub dwóch osób, dostępna po polsku, angielsku, koreańsku i japońsku. W stu decyzjach poprowadzisz własnego bohatera przez Japonię roku 1884.
 
-[Pobierz grę na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v12.apk?v=12.4)
+[Pobierz wersję 13 na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v13.apk?v=13.0)
+
+## Jak zacząć
+
+Wybierz **Stwórz postać**, żeby grać jako gość. Dobierz rysy twarzy, fryzurę, strój, broń i tło. Kliknij kłódkę, by zachować ulubione elementy podczas losowania. W zakładce **Bohater** możesz wpisać historię, cechy i umiejętności. O wyniku w grze decydują wybory podczas wyprawy. Wygląd i własne opisy nie dodają punktów.
+
+Wybierz **Karta i eksport**, by obejrzeć i pobrać kartę A4, jej wersję PNG lub postać na przezroczystym tle. Własny plik postaci JSON zachowuje wygląd i opisy. Aby przenieść całą wyprawę z odpowiedziami, skorzystaj z zapisu gry albo z synchronizacji profilu. Postacie z poprzednich wersji otwierają się w klasycznym kreatorze. Możesz przejść do nowej pracowni i wrócić do poprzedniego wyglądu.
+
+Przy przechodzeniu między stroną i aplikacją korzystaj z wersji 13 na obu urządzeniach. Starsza aplikacja nie zna nowych warstw portretu.
+
+## Profile i znajomi
 
 1. Wybierz **Utwórz profil**. Nick służy do zaproszeń. Imię bohatera wybierzesz w kreatorze.
 2. W zakładce **Postacie** utwórz nową postać lub wybierz **Przypisz postać gościa**, aby skopiować własny wcześniejszy zapis z urządzenia.
@@ -30,4 +40,12 @@ Pełne zapisy solo i duet na jednym ekranie synchronizują się automatycznie w 
 
 Po grze offline wróć do sieci na urządzeniu, na którym grasz. Jeżeli oba urządzenia zmieniły tę samą wyprawę, możesz pobrać obie kopie przed wyborem wersji do kontynuacji.
 
-Zachowaj prywatny klucz profilu w bezpiecznym miejscu. Nie dodawaj go do repozytorium.
+Zachowaj prywatny klucz profilu w bezpiecznym miejscu. Nie dodawaj go do repozytorium. W duecie online partner widzi imię, wygląd, wiek i wzrost postaci. Twoje opisy z kreatora pozostają na Twoim urządzeniu. Zachowaj je w osobnym pliku postaci JSON.
+
+## Twórzmy grę razem
+
+Tłumaczenia powstały z pomocą AI. Jeśli chcesz pomóc je poprawić, napisz do mnie. Udostępnię Ci teksty do korekty. Chętnie też wysłucham pomysłów fanów na kolejne przygody, stroje i zasady gry.
+
+[Wyślij e-mail](mailto:musicnokokyuichinokata@gmail.com) · [Secret Passage Studio na Ko-fi](https://ko-fi.com/secretpassagestudio)
+
+To niezależny projekt fanowski. Secret Passage Studio nie jest powiązane z twórcami ani wydawcami oryginału.
