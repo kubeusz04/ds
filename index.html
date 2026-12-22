@@ -9499,6 +9499,9 @@ function sceneSound11(r){
 const nib17=(()=>{
  const black='#19131e',r=n=>Math.round(n*10)/10;
  function mix(a,b,x=.5){
+   // Narzędzia SVG przyjmują też zapis #rgb. Rozwiń go przed obliczeniem kanałów.
+   const rgb6=s=>s.length===4?'#'+s[1]+s[1]+s[2]+s[2]+s[3]+s[3]:s;
+   a=rgb6(a);b=rgb6(b);
    const f=(s,i)=>parseInt(s.substring(i,i+2),16);
    return '#'+[1,3,5].map(i=>Math.max(0,Math.min(255,Math.round(f(a,i)*(1-x)+f(b,i)*x))).toString(16).padStart(2,'0')).join('')
  }
@@ -14148,7 +14151,7 @@ function afterPage17(name){
  if(name!=='home')return;
  const footer=$('.foot');if(!footer)return;
  const anchor=(i,t)=>'<a href="'+sponsorURL17+'" target="_blank" rel="noopener noreferrer" aria-label="'+t+'">'+mark17(i,19)+'<span>'+t+'</span></a>';
- footer.innerHTML='<div class="credits17"><div class="studio16"><span>'+tr17('Projekt fanowski','A fan project by','팬 프로젝트 제작','ファン作品・制作')+'</span><strong>Secret Passage Studio</strong><small>V13.1</small></div><p>'+
+ footer.innerHTML='<div class="credits17"><div class="studio16"><span>'+tr17('Projekt fanowski','A fan project by','팬 프로젝트 제작','ファン作品・制作')+'</span><strong>Secret Passage Studio</strong><small>V13.1.1</small></div><p>'+
    tr17('Wesprzyj rozwój gry lub odkryj inne projekty studia.','Help the game grow or explore more work from the studio.','게임의 발전을 응원하거나 스튜디오의 다른 작품을 만나 보세요.','ゲームの開発を応援したり、スタジオのほかの作品をのぞいてみませんか。')+
    '</p></div><div class="sponsors17">'+anchor('coffee',tr17('Wesprzyj twórcę','Support the Creator','창작자 후원하기','作者を応援する'))+
    anchor('spark',tr17('Odkryj inne projekty','Discover More Projects','다른 프로젝트 보기','ほかの作品を見る'))+'</div>'+community17()
@@ -14539,7 +14542,7 @@ function decorate11(name){
    const fields=$('.intro .fields');
    if(fields&&!window.MeijiExport&&!$('.apk12')){
      const label=L5('Pobierz APK','Download APK','APK 다운로드',"APKを入手");
-     fields.insertAdjacentHTML('beforeend','<a class="apk12" href="./Kroniki-Meiji-v13.apk?v=13.1" download="Kroniki-Meiji-v13.apk" role="button">'+icon('android13',23)+'<span>'+label+'</span><small>Android · V13.1</small></a>')
+     fields.insertAdjacentHTML('beforeend','<a class="apk12" href="./Kroniki-Meiji-v13.apk?v=13.1.1" download="Kroniki-Meiji-v13.apk" role="button">'+icon('android13',23)+'<span>'+label+'</span><small>Android · V13.1.1</small></a>')
    }
    const f=$('.foot');if(f)f.innerHTML='<div class="studio16"><span>'+L5('Projekt fanowski','A fan project by','팬 프로젝트 제작',"ファン作品・制作")+'</span><strong>Secret Passage Studio</strong><small>'+L5('Kroniki Meiji','Meiji Chronicles','메이지 연대기',"明治鬼狩録")+' &nbsp; / &nbsp; 1884 &nbsp; · &nbsp; V13</small></div>';
    const apk=$('.apk12');if(apk)apk.onkeydown=e=>{if(e.key===' '){e.preventDefault();apk.click()}}
