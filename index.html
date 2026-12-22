@@ -1380,7 +1380,70 @@ html:lang(ko){--body:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-s
  .hero14 h3{font-size:24px}
  .owner14 .btn,.welcome14 .btn,.tools14 .btn{font-size:18px}
 }
-:lang(ko) .tabs14 button,:lang(ko) .identity14 .plain,:lang(ko) .cabinet14 .plain{font-size:15px;letter-spacing:0}</style></head>
+:lang(ko) .tabs14 button,:lang(ko) .identity14 .plain,:lang(ko) .cabinet14 .plain{font-size:15px;letter-spacing:0}
+/* Ekran startowy i tablica wyników */
+.home .intro{--row16:75%}
+.home .intro :is(.identity14,.fields,.pairGo11,#begin,.cloud15){width:var(--row16);max-width:100%;margin-inline:auto}
+.home .intro :is(.identity14,.fields){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:9px;margin:9px auto 13px;padding:0}
+.home .intro .fields>:last-child:nth-child(odd){grid-column:1/-1}
+.home .intro .identity14 .plain,.home .intro .fields :is(.plain,.apk12),.rankAction16,.rankTabs16 button{
+ display:flex;align-items:center;justify-content:center;gap:7px;min-height:45px;padding:7px 9px;margin:0;
+ width:100%;max-width:none;box-sizing:border-box;cursor:pointer;line-height:1.04;
+ text-decoration:none;letter-spacing:.015em;text-transform:uppercase;
+ font:700 17px/1.1 var(--label);background:#fffdf6;color:#181616;
+ border:2px solid #171515;box-shadow:3px 3px #171515;transform:skew(-2deg);
+ overflow-wrap:anywhere;transition:box-shadow .12s,background-color .12s,translate .12s}
+.home .intro :is(.fields,.identity14) .plain::after{display:none}
+.home .intro .fields .apk12{background:#1c1a19;color:white;border-color:#1c1a19;display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:8px;row-gap:0;box-shadow:3px 3px var(--red)}
+.home .intro .apk12 span{color:white;text-decoration:none}
+.home .intro .apk12 small{font-size:12px;color:#f1ddce;letter-spacing:.02em}
+.home .intro .apk12 svg{grid-row:1/3;color:white}
+.home .intro .pairGo11,.home .intro #begin{box-sizing:border-box;margin-bottom:10px}
+.home .intro .pairGo11 b{min-width:0;overflow-wrap:anywhere}
+.home .intro .cloud15{border:2px solid;box-shadow:2px 2px var(--ink);min-height:38px;margin-bottom:10px}
+.home .intro .identity14:has(+.cloud15){margin-bottom:8px}
+.home .intro :is(.identity14,.fields) .plain:hover,.rankAction16:hover,.rankTabs16 button:hover{background:#fff0df;box-shadow:3px 3px var(--red)}
+.home .intro .fields .apk12:hover,.rankAction16.primary16:hover{background:#9e0a17;box-shadow:3px 3px var(--ink)}
+.home .intro :is(.identity14,.fields) :is(.plain,.apk12):active,.rankAction16:active,.rankTabs16 button:active{translate:2px 2px;box-shadow:1px 1px}
+.home .intro :is(a,button):focus-visible,.board16 button:focus-visible{outline:3px solid #a51721;outline-offset:4px}
+.home .foot{height:auto;max-width:100%;background:#fffdf8;padding:9px 14px;min-height:0}
+.studio16{display:grid;grid-template-columns:auto auto;gap:3px 7px;align-items:baseline;color:#1a1615;line-height:1.15;letter-spacing:.025em}
+.studio16 span{font:600 14px/1.2 var(--label)}
+.studio16 strong{font:700 17px/1.15 var(--label);color:var(--red);text-transform:none}
+.studio16 small{grid-column:1/-1;font:600 12px/1.2 var(--label);letter-spacing:.12em}
+.rankAction16{width:auto;margin:9px auto;font-size:17px}
+.rankAction16.primary16,.rankTabs16 button[aria-pressed=true]{color:white;background:#b4101f}
+.board16 .rankAction16{width:100%;margin:12px 0}
+.rankTabs16{display:grid;grid-template-columns:1fr 1fr auto;gap:7px}
+.rankTabs16 button{min-width:0;margin:0!important;min-height:43px;padding-inline:9px}
+.rankTabs16 .rankAction16 span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.board16 .rules16,.board16 .note16{display:block;color:#554d47;font:500 16px/1.35 var(--label);margin:17px 0 12px}
+.standings16{list-style:none;padding:0;margin:8px 0;border:2px solid var(--ink);background:#fffef9}
+.standings16 li{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 9px;font:700 18px/1.18 var(--label);text-align:left}
+.standings16 li+li{border-top:1px solid var(--ink)}
+.standings16 .me16{background:#ffefd6;box-shadow:inset 4px 0 #c51420}
+.standings16 strong{display:block;overflow-wrap:anywhere}
+.standings16 span,.points16 small{display:block;font:600 14px/1.2 var(--label);color:#594f49;margin-top:3px}
+.place16{display:grid;place-items:center;min-height:32px;font-size:21px}
+.medal16 .place16{background:#1c1917;color:#fff;transform:skew(-4deg)}
+.medal16:first-child .place16{background:var(--red)}
+.points16{text-align:right}
+.points16 b{color:#ab111c;font-size:22px}
+.rankInfo16,.yourPlace16,.rankEmpty16{padding:10px 12px;font:600 18px/1.24 var(--label);border:2px dashed #70685e}
+.yourPlace16,.rankInfo16{background:#171515;color:#fff;border:0;display:flex;justify-content:space-between}
+:lang(ko) :is(.rankAction16,.rankTabs16 button,.home .intro .fields .plain,.home .intro .apk12,.home .intro .identity14 .plain){font-size:15px;letter-spacing:0;word-break:keep-all}
+@media(max-width:1100px){.home .intro{--row16:86%}}
+@media(max-width:760px){
+ .home .intro{--row16:min(100%,360px)}
+ .home .intro .identity14 .plain,.home .intro .fields :is(.plain,.apk12){font-size:16px;min-height:47px;padding:6px;gap:6px}
+ .home .intro .fields .apk12{row-gap:0}
+ .home .foot{margin:8px auto 12px;width:fit-content}
+ .home .intro .pairGo11{min-height:44px;padding-block:6px}
+ .studio16 strong{font-size:16px}
+ .studio16 span{font-size:13px}
+ .standings16 li{grid-template-columns:30px minmax(0,1fr) auto;gap:8px}
+}
+@media(max-width:365px){.home .intro .identity14 .plain,.home .intro .fields :is(.plain,.apk12){padding-inline:3px;font-size:15px}.studio16{grid-template-columns:auto;text-align:center}}</style></head>
 <body>
 <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
 <symbol id="folder13" viewBox="0 0 24 24"><path d="M2 18V5a1 1 0 0 1 1-1h6l2 3h8a1 1 0 0 1 1 1v2M2 19l3-8h17l-3 9H3z"/><path d="M10 15h5m-2-2 2 2-2 2"/></symbol>
@@ -1401,6 +1464,7 @@ html:lang(ko){--body:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-s
 <symbol id="help13" viewBox="0 0 24 24"><path d="M5 21h14V6H5zM3 3h18v3H3zM3 18h18v3H3zM10 10a2.1 2.1 0 1 1 3 2l-1 1m0 2h.01"/></symbol>
 <symbol id="pdf13" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6"/></symbol>
 <symbol id="cloud15" viewBox="0 0 24 24"><path d="M7 17a5 5 0 0 1-1-10 7 7 0 0 1 13 2 4.1 4.1 0 0 1-1 8M8 17l3 3 6-7"/></symbol>
+<symbol id="cup16" viewBox="0 0 24 24"><path d="M6 3h12v5c0 4-2 7-6 7s-6-3-6-7zM6 5H2v2a5 5 0 0 0 6 5m10-7h4v2a5 5 0 0 1-6 5M12 15v4m-5 2h10m-8 0 1-2h4l1 2"/><path d="m12 6 2 2-2 2-2-2z" fill="currentColor"/></symbol>
 <symbol id="katana" viewBox="0 0 90 32"><path fill="currentColor" stroke="none" d="M1 29Q23 27 61 12L60 8Q18 23 1 29M57 5L63 19L66 18L60 4ZM62 7L85 0L87 5L64 12Z"/></symbol>
 <symbol id="arrow" viewBox="0 0 30 20"><path d="M1 10H28M19 2L28 10L19 18"/></symbol>
 <symbol id="up" viewBox="0 0 24 24"><path d="M3 14V21H21V14M12 16V3L6 9M12 3L18 9"/></symbol>
@@ -3811,7 +3875,7 @@ function home(){
  restoreSolo11();switchScope14();paused=null;if(active15(cloud15))later15(50);
  setPage('home',('<section class="intro"><h1 tabindex="-1"><span>'+L5("Droga do","Path to","주(柱)가")+'</span> '+L5("Hashiry","Hashira","되는 길")+'</h1><p>'+L5("Sto decyzji. Jedno życie.","One hundred choices. One life.","백 번의 선택, 단 한 번의 삶.")+'</p>')+
  (choices.length?'<button data-do="edit4" class="selected4"><canvas data-mini="'+actor+'"></canvas>'+safe(displayName(faceNow()))+'</button>':'')+
- homeIdentity14()+'<button id="begin" class="btn" data-do="resume">'+icon('katana',62)+progressLabel()+icon('arrow',31)+'</button>'+titlePair11()+networkTitle11()+'<div class="fields">'+upload+(choices.length?'<button class="plain" data-do="edit4">'+icon('edit13',19)+(L5("Zmień postać","Change character","캐릭터 변경")+'</button>'):'')+('</div></section><footer class="foot">'+L5("Wydanie mangowe","Manga edition","만화판")+'</footer>'))
+ homeIdentity14()+'<button id="begin" class="btn" data-do="resume">'+icon('katana',62)+progressLabel()+icon('arrow',31)+'</button>'+titlePair11()+networkTitle11()+'<button class="pairGo11 podium16" data-do="board16" data-v="public">'+icon('cup16',26)+'<b>'+rankTitle16()+'</b>'+icon('arrow',25)+'</button><div class="fields">'+upload+(choices.length?'<button class="plain" data-do="edit4">'+icon('edit13',19)+(L5("Zmień postać","Change character","캐릭터 변경")+'</button>'):'')+('</div></section><footer class="foot">'+L5("Wydanie mangowe","Manga edition","만화판")+'</footer>'))
 }
 function resume(){
  if(!net11&&(tandem11?faces:[faceNow()]).some(f=>!typedName13(f.name))){enterEditor();return}
@@ -4022,6 +4086,7 @@ function finish(){
 document.addEventListener('click',ev=>{
  const el=ev.target.closest('[data-do]');if(!el)return;let act=el.dataset.do;
  if(page==='busy'&&!['close','ok','sound','mixer','help'].includes(act))return;
+ if(act==='board16'){boardAction16(el.dataset.v);return}
  if(act==='cloud15'){cloudAct15(el.dataset.v).catch(()=>notice());return}
  if(act==='cab14'){runSocial12(()=>cabinetAction14(el));return}
  if(networkBtn11(act,el)||clockBtn11(act,el)||action11(act,el))return;
@@ -7010,6 +7075,159 @@ window.addEventListener('pageshow',onWake15);
 window.addEventListener('online',onWake15);
 window.addEventListener('offline',()=>{if(active15(cloud15)){cloud15.status='offline';paintCloud15()}});
 window.addEventListener('pagehide',()=>{if(active15(cloud15)&&count15(cloud15))flush15()});
+// Ranking publiczny składa się wyłącznie z dobrowolnych, podpisanych wyników.
+// Każde miejsce w rejestrze ma osobny bilet zapisu. Wycofanie zastępuje wpis pustym znacznikiem.
+const rankTitle16=()=>L5('Ranking graczy','Leaderboard','플레이어 랭킹');
+const publicTab16=()=>L5('Ogólny','Global','전체');
+const publishLabel16=()=>L5('Opublikuj wynik','Publish score','점수 공개');
+const retractLabel16=()=>L5('Wycofaj wynik','Remove score','점수 내리기');
+const slot16=i=>slot12('leaderboard/1/'+i);
+const result16=c=>({rank:c.rank,kills:c.kills,n:c.n,mode:c.mode});
+const enough16=c=>validCard14(c)&&c.final&&c.n>0;
+const better16=(a,b)=>b.rank-a.rank||b.kills-a.kills||b.n-a.n;
+const best16=cards=>cards.filter(enough16).sort(better16)[0];
+const rankButton16=(cmd,caption,kind='')=>'<button type="button" class="rankAction16 '+kind+'" data-do="board16" data-v="'+cmd+'">'+caption+'</button>';
+const ticket16=(k,i,rev)=>k.sign('public-leaderboard/v1/'+i+'/'+rev);
+const num16=(v,a,b)=>Number.isInteger(v)&&v>=a&&v<=b;
+function rankRows16(rows){
+ const byName=new Map();
+ for(const r of rows){
+   const old=byName.get(r.nick);
+   if(!old||better16(r,old)<0)byName.set(r.nick,r)
+ }
+ const list=[...byName.values()].sort((a,b)=>better16(a,b)||a.nick.localeCompare(b.nick));
+ let place=0;
+ return list.map((o,i)=>{
+   if(!i||better16(o,list[i-1]))place=i+1;
+   return {...o,place}
+ })
+}
+async function publicScore16(i,state){
+ if(!state||state.end||typeof state.box!=='string'||state.box.length>1800)return null;
+ try{
+   const {nick,score,sig}=parse12(state);
+   if(!idOK12(nick)||!score||typeof sig!=='string'||!num16(score.n,1,100)||!num16(score.rank,-1,10)||!num16(score.kills,0,100000)||!num16(score.mode,0,2))return null;
+   const data=result16(score);
+   if(!await checkProof12(nick,'public','score16',[i,state.rev,data],sig))return null;
+   return {nick,...data,i,rev:state.rev}
+ }catch(e){if(e.name==='AbortError'||e.message==='denied'||e.message?.startsWith('http')||e.message==='Failed to fetch')throw e;return null}
+}
+async function publicList16(keep=()=>true){
+ const entries=[];
+ for(let start=0;;start+=6){
+   if(!keep())throw Error('closed');
+   const group=await Promise.all(Array.from({length:6},async(_,off)=>{
+     const i=start+off,state=await wire11(await slot16(i),'/state');
+     return state?{score:await publicScore16(i,state)}:null
+   }));
+   for(const [offset,item] of group.entries()){
+     if(!item)return {entries,free:start+offset};
+     if(item.score)entries.push(item.score)
+   }
+ }
+}
+async function putScore16(user,i,rev,score){
+ const k=await seedKey15(user);
+ const record=score?{nick:user.id,score,sig:await autograph12(user,'public','score16',[i,rev,score])}:{removed:true,padding:deviceKey11()};
+ const packet={ticket:await ticket16(k,i,rev),next:await ticket16(k,i,rev+1),state:{rev,time:{'.sv':'timestamp'},end:false,box:b64out11(encode11(JSON.stringify(record)))}};
+ if(account12!==user)throw Error('changed');
+ await wire11(await slot16(i),'','PUT',packet)
+}
+async function changeScore16(user,score){
+ for(let attempt=0;attempt<4;attempt++){
+   const {entries,free}=await publicList16(()=>account12===user);
+   const owned=entries.filter(x=>x.nick===user.id);
+   try{
+     if(score){
+       const o=owned.shift();
+       if(o&&better16(o,score)<0)throw Error('higher');
+       await putScore16(user,o?.i??free,(o?.rev||0)+1,score)
+     }
+     for(const o of owned)await putScore16(user,o.i,o.rev+1,null);
+     return
+   }catch(e){if(e.message!=='denied'||attempt===3)throw e}
+ }
+}
+function podium16(rows){
+ if(!rows.length)return '<p class="rankEmpty16">'+L5('Jeszcze nie ma wyników. Ukończ wyprawę i otwórz akta, żeby dołączyć.','No scores yet. Finish a journey and open your report to join.','아직 등록된 점수가 없습니다. 여정을 마치고 기록을 열어 참여하세요.')+'</p>';
+ return '<ol class="standings16">'+rankRows16(rows).map(o=>{
+   const self=o.nick===account12?.id;
+   return '<li class="'+(self?'me16 ':'')+(o.place<=3?'medal16':'')+'"><b class="place16">'+o.place+'</b><div><strong>@'+safe(o.nick)+'</strong><span>'+(o.rank<0?L5('Bez rangi','Unranked','계급 없음'):ranks[o.rank])+' · '+modeName14(o)+' · '+o.n+'/100</span></div><div class="points16"><b>'+o.kills+'</b><small>'+L5('Demony','Demons','혈귀')+'</small></div></li>'
+ }).join('')+'</ol>'
+}
+let visit16=0,mode16='public',saving16=false;
+function boardShell16(mode,content){
+ const button=(id,label)=>'<button data-do="board16" data-v="'+id+'" aria-pressed="'+(mode===id)+'">'+label+'</button>';
+ const actions='<div class="rankTabs16">'+button('public',publicTab16())+button('friends',friends14())+rankButton16('refresh',icon('restore13',19)+'<span>'+L5('Odśwież','Refresh','새로고침')+'</span>')+'</div>';
+ panel5(rankTitle16(),'<section class="vault11 board16">'+actions+'<div id="ranking16">'+content+'</div></section>','leader16')
+}
+function scoreLine16(nick,c){
+ return podium16([{nick,...result16(c)}]).replace('<b class="place16">1</b>','<b class="place16">'+icon('cup16',21)+'</b>')
+}
+async function board16(mode='public',info=''){
+ const index=++visit16,user=account12,all=mode==='public';
+ mode16=mode;clearTimeout(poll12);
+ boardShell16(mode,'<p role="status">'+L5('Pobieram wyniki…','Loading scores…','점수를 불러오는 중…')+'</p>');
+ const shown=()=>visit16===index&&dlg.open&&!!$('#ranking16')&&user===account12;
+ try{
+   let rows=[];
+   if(all)rows=(await publicList16(shown)).entries;
+   else if(user){
+     await listFriends12();
+     for(const nick of [user.id,...accepted14()]){
+       const top=best16(nick===user.id?book14:shared14(nick,nick));
+       if(top)rows.push({nick,...result16(top)})
+     }
+   }
+   if(!shown())return;
+   const top=best16(book14),mine=rankRows16(rows).find(o=>o.nick===user?.id);
+   let h=info?'<p role="status" class="rankInfo16">'+safe(info)+'</p>':'';
+   h+='<p class="rules16">'+(all?
+     L5('Publiczne wyniki zakończonych wypraw. Jeden najlepszy wynik na gracza.','Public scores from completed journeys. One best score per player.','완료한 여정의 공개 기록입니다. 플레이어마다 최고 기록 하나만 표시합니다.'):
+     L5('Twój najlepszy wynik i zakończone wyprawy, które znajomi ci udostępnili.','Your best score and completed journeys shared with you by friends.','내 최고 기록과 친구들이 나에게 공유한 완료 기록입니다.'))+' '+
+     L5('Decydują kolejno ranga, liczba pokonanych demonów i liczba odpowiedzi.','Rank comes first, then demons slain, then answers given.','계급, 처치한 혈귀 수, 답변 수 순으로 정합니다.')+'</p>';
+   if(mine)h+='<div class="yourPlace16">'+L5('Twoje miejsce','Your position','내 순위')+' <b>#'+mine.place+'</b></div>';
+   h+=podium16(rows);
+   if(!user)h+=rankButton16('account',L5('Wybierz lub utwórz profil','Choose or create a profile','프로필 선택 또는 만들기'),'primary16');
+   else if(all){
+     if(top&&(!mine||better16(top,mine)<0||better16(top,mine)===0&&top.mode!==mine.mode))h+=rankButton16('preview',mine?L5('Zaktualizuj wynik','Update score','점수 업데이트'):publishLabel16(),'primary16');
+     else if(!top&&rows.length)h+='<p>'+L5('Otwórz końcowe akta swojej postaci, żeby opublikować wynik.','Open your final character report to publish a score.','최종 캐릭터 기록을 열면 점수를 공개할 수 있습니다.')+'</p>';
+     if(mine)h+=rankButton16('withdraw',retractLabel16());
+   }else h+=rankButton16('share',L5('Moje postacie','My characters','내 캐릭터'),'primary16');
+   if(all)h+='<small class="note16">'+L5('Wyniki zgłaszają gracze. Gra nie sprawdza przebiegu wypraw na serwerze.','Scores are submitted by players. The server does not verify gameplay.','플레이어가 제출한 점수입니다. 서버에서 플레이 내용을 검증하지 않습니다.')+'</small>';
+   $('#ranking16').innerHTML=h
+ }catch{
+   if(shown())$('#ranking16').innerHTML='<p>'+L5('Nie udało się pobrać rankingu. Sprawdź połączenie i odśwież.','Could not load scores. Check your connection and refresh.','랭킹을 불러오지 못했습니다. 연결을 확인하고 새로고침하세요.')+'</p>'
+ }
+}
+async function confirmScore16(user,score){
+ if(saving16||user!==account12||!user)return;
+ saving16=true;
+ const token=++visit16;
+ panel5(rankTitle16(),'<p id="rankWait16" role="status">'+L5('Zapisuję…','Saving…','저장 중…')+'</p>','leader16');
+ let message;
+ try{
+    await changeScore16(user,score);
+    message=score?L5('Wynik opublikowany.','Score published.','점수를 공개했습니다.'):L5('Wynik wycofany.','Score removed.','점수를 내렸습니다.')
+ }catch(err){
+    message=err.message==='higher'?L5('W rankingu masz już lepszy wynik.','You already have a higher score.','더 높은 점수가 이미 있습니다.'):L5('Nie udało się zapisać zmiany. Odśwież ranking.','Could not save your change. Refresh the board.','변경 사항을 저장하지 못했습니다. 새로고침하세요.')
+ }finally{saving16=false}
+ if(visit16===token&&dlg.open&&$('#rankWait16')&&user===account12)board16('public',message)
+}
+function boardAction16(cmd){
+ if(cmd==='refresh')return board16(mode16);
+ if(cmd==='share')return gallery14();
+ if(cmd==='account')return socialPanel12('signup');
+ if(cmd==='withdraw'||cmd==='preview'){
+   const user=account12,top=best16(book14),remove=cmd==='withdraw';
+   if(!user||(!remove&&!top))return;
+   const score=remove?null:result16(top);
+   const body=remove?'<p>'+L5('Usunąć swój wynik z rankingu ogólnego? Twoje zapisy pozostaną na profilu.','Remove your public score? Your saved games will stay on your profile.','전체 랭킹에서 점수를 내릴까요? 프로필의 저장 기록은 유지됩니다.')+'</p>':
+     '<div class="board16">'+scoreLine16(user.id,score)+'<p>'+L5('Każdy zobaczy twój nick, rangę, tryb, liczbę odpowiedzi i pokonanych demonów. Imię postaci, wybory i plik zapisu pozostaną prywatne. Możesz wycofać wynik w każdej chwili.','Everyone can see your nickname, rank, mode, number of answers and demons slain. Your character name, choices and save file stay private. Remove your score anytime.','닉네임, 계급, 모드, 답변 수와 처치한 혈귀 수가 모두에게 공개됩니다. 캐릭터 이름, 선택과 저장 파일은 공개되지 않습니다. 언제든 점수를 내릴 수 있습니다.')+'</p></div>';
+   popup(rankTitle16(),body,remove?retractLabel16():publishLabel16(),()=>confirmScore16(user,score));return
+ }
+ return board16(cmd==='friends'?'friends':'public')
+}
 // Trzy odseparowane zapisy: postacie solo, duet na jednym ekranie i pokój dwóch urządzeń.
 // Operacje są przypisane do roli i kadru. Serwer przyjmuje całą następną rewizję albo żadną jej część.
 const netKey11='korpus.v11.internet';
@@ -8349,6 +8567,7 @@ function decorate11(name){
     const t=$('.right4 h1');
     t.insertAdjacentHTML('afterend','<div class="role14">'+icon('person5',18)+(account12?L5('Przypisano do profilu','Assigned to','연결된 프로필')+' · '+tag14():L5('Gość · zapis tylko na urządzeniu','Guest · device save only','게스트 · 이 기기에만 저장'))+'</div>')
  }
+ if(name==='result'&&$('.end'))$('.end').insertAdjacentHTML('afterbegin',rankButton16('public',icon('cup16',20)+rankTitle16()));
  if(name==='result'&&account12&&$('.end')){
    const i=net11?net11.id:tandem11?localRole14():actor;
    const c=book14.find(o=>o.run===run14(trips[i],i,net11?2:tandem11?1:0));
@@ -8359,9 +8578,10 @@ function decorate11(name){
    const fields=$('.intro .fields');
    if(fields&&!window.MeijiExport&&!$('.apk12')){
      const label=L5('Pobierz APK','Download APK','APK 다운로드');
-     fields.insertAdjacentHTML('beforeend','<a class="apk12" href="./Kroniki-Meiji-v12.apk?v=12.3" download="Kroniki-Meiji-v12.apk">'+icon('android13',23)+'<span>'+label+'</span><small>Android · 31 MB</small></a>')
+     fields.insertAdjacentHTML('beforeend','<a class="apk12" href="./Kroniki-Meiji-v12.apk?v=12.4" download="Kroniki-Meiji-v12.apk" role="button">'+icon('android13',23)+'<span>'+label+'</span><small>Android · 31 MB</small></a>')
    }
-   const f=$('.foot');if(f)f.innerHTML=L5('Kroniki Meiji','Meiji Chronicles','메이지 연대기')+' &nbsp; / &nbsp; 1884 &nbsp; — &nbsp; V12.3'
+   const f=$('.foot');if(f)f.innerHTML='<div class="studio16"><span>'+L5('Projekt fanowski','A fan project by','팬 프로젝트 제작')+'</span><strong>Secret Passage Studio</strong><small>'+L5('Kroniki Meiji','Meiji Chronicles','메이지 연대기')+' &nbsp; / &nbsp; 1884 &nbsp; · &nbsp; V12.4</small></div>';
+   const apk=$('.apk12');if(apk)apk.onkeydown=e=>{if(e.key===' '){e.preventDefault();apk.click()}}
  }
  if(!['play','result'].includes(name)||!here11())return;
  const r=activeJourney(),x=r.state.x;
