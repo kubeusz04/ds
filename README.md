@@ -4,7 +4,7 @@
 
 Fanowski projekt **Secret Passage Studio**. Przygoda dla jednej lub dwóch osób, dostępna po polsku, angielsku, koreańsku i japońsku. W stu decyzjach poprowadzisz własnego bohatera przez Japonię roku 1884.
 
-[Pobierz wersję 13.1.1 na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v13.apk?v=13.1.1)
+[Pobierz wersję 13.2.0 na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v13.apk?v=13.2.0)
 
 ## Jak zacząć
 
@@ -12,7 +12,7 @@ Wybierz **Stwórz postać**, żeby grać jako gość. Dobierz rysy twarzy, fryzu
 
 Wybierz **Karta i eksport**, by obejrzeć i pobrać kartę A4, jej wersję PNG lub postać na przezroczystym tle. Własny plik postaci JSON zachowuje wygląd i opisy. Aby przenieść całą wyprawę z odpowiedziami, skorzystaj z zapisu gry albo z synchronizacji profilu. Postacie z poprzednich wersji otwierają się w klasycznym kreatorze. Możesz przejść do nowej pracowni i wrócić do poprzedniego wyglądu.
 
-Używaj wersji 13.1.1 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
+Używaj wersji 13.2.0 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
 
 ## Profile i znajomi
 
