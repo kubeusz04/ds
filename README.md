@@ -2,21 +2,26 @@
 
 [Zagraj w przeglądarce](https://kubeusz04.github.io/ds/)
 
-Fanowski projekt **Secret Passage Studio**. Przygoda dla jednej lub dwóch osób, dostępna po polsku, angielsku, koreańsku i japońsku. W stu decyzjach poprowadzisz własnego bohatera przez Japonię roku 1884.
+Fanowski projekt **Secret Passage Studio**. Kampania fabularna i wspólny świat, dostępne po polsku, angielsku, koreańsku i japońsku. W stu decyzjach poprowadzisz własnego bohatera przez Japonię roku 1884.
 
-[Pobierz wersję 22.0.1 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.0.1)
+[Pobierz wersję 22.1.0 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.1.0)
 
 ## Jak zacząć
 
-Wybierz **Stwórz postać**, żeby grać jako gość. Dobierz rysy twarzy, fryzurę, strój, broń i tło. Kliknij kłódkę, by zachować ulubione elementy podczas losowania. W zakładce **Bohater** możesz wpisać historię, cechy i umiejętności. O wyniku w grze decydują wybory podczas wyprawy. Wygląd i własne opisy nie dodają punktów.
+Wybierz **Zacznij grę**. Przy zapisanej kampanii przejdź do **Nowa gra**.
+
+- **Standard Mode** — przejdź 100 decyzji i zbuduj przewagę treningiem oraz wyborami. Jeśli przeżyjesz, po finale gra automatycznie przeniesie cię do multiplayera z wypracowaną rangą, maksymalnie Hinoto. Gość musi się zalogować lub założyć profil. Śmierć blokuje przejście, nawet jeśli dokończysz prognozę.
+- **Skip the Plot** — po zalogowaniu i stworzeniu postaci trafiasz prosto do multiplayera. Rozpoczynasz od Mizunoto z zerowym doświadczeniem i reputacją, 16 cechami po 15/100 oraz pierwszą formą Oddechu Wody na 10/100. Ćwicz ostatnią formę do 50, by poznać kolejną. Odpocznij przed patrolem.
+
+**Kreator.** Dobierz rysy twarzy, fryzurę, strój, broń i tło. Kliknij kłódkę, by zachować ulubione elementy podczas losowania. W zakładce **Bohater** możesz wpisać historię, cechy i umiejętności. O wyniku w grze decydują wybory podczas wyprawy. Wygląd i własne opisy nie dodają punktów.
 
 Wybierz **Karta i eksport**, by obejrzeć i pobrać kartę A4, jej wersję PNG lub postać na przezroczystym tle. Własny plik postaci JSON zachowuje wygląd i opisy. Aby przenieść całą wyprawę z odpowiedziami, skorzystaj z zapisu gry albo z synchronizacji profilu. Postacie z poprzednich wersji otwierają się w klasycznym kreatorze. Możesz przejść do nowej pracowni i wrócić do poprzedniego wyglądu.
 
-Używaj wersji 22.0.1 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
+Używaj wersji 22.1.0 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
 
-## Druga służba · V22
+## Wspólny świat
 
-Po 100 decyzjach otwórz akta żyjącej postaci i wybierz **Wejdź do świata → Przyjmij służbę**. Wstępujesz ze stopniem najwyżej Hinoto. Przejście do służby jest jednorazowe. Dalsza gra lokalna zostaje na tym urządzeniu. Aby podróżować razem na Androidzie i w przeglądarce, wybierzcie tryb online na swoich profilach. [Serwer gry](https://websitegift-2df82156633c.herokuapp.com/) obsługuje wspólny świat.
+Jeden profil ma jednego aktywnego łowcę online. Wybierz **Kontynuuj online** na dowolnym urządzeniu po zalogowaniu. Zapisanej postaci nie można zastąpić, rozpoczynając kolejny tryb. [Serwer gry](https://websitegift-2df82156633c.herokuapp.com/) rozstrzyga akcje wszystkich uczestników.
 
 1. Przeczytaj pierwszy rozkaz i przyjmij go. Na mapie wybierz oznaczony cel i sposób podróży. Zestaw godzinę dotarcia z godziną zmierzchu. W sprawie Rin możesz poszukać dwóch tropów albo urządzić zasadzkę.
 2. Doba trwa cztery rzeczywiste godziny. Po wyjściu czas nadal płynie. Przed przerwą wróć do schronienia. Śmierć jest ostateczna.
@@ -28,7 +33,7 @@ Po 100 decyzjach otwórz akta żyjącej postaci i wybierz **Wejdź do świata �
 
 1. Otwórz **Zaloguj / Załóż profil → Utwórz profil**. Wybierz nick i unikalne hasło od 15 do 256 znaków. Możesz użyć kilku słów i spacji. Nick służy do logowania i zaproszeń. Imię bohatera wybierzesz w kreatorze.
 2. W zakładce **Postacie** utwórz nową postać lub wybierz **Przypisz postać gościa**, aby skopiować własny wcześniejszy zapis z urządzenia.
-3. Aby zagrać na dwóch urządzeniach, dodajcie się po nicku w zakładce **Znajomi**. Po przyjęciu zaproszenia wybierzcie **Zaproś do wyprawy**.
+3. Aby zagrać razem, wejdźcie na swoich profilach do wspólnego świata. Wystarczy spotkać się w jednej miejscowości. Dwie dorosłe, wolne postacie mogą wziąć ślub w tym samym chramie przez **Łowcy → Złóż przysięgę**. Druga osoba musi przyjąć propozycję. Nie ma wymogu przyjaźni ani minimalnej więzi.
 4. W **Moich postaciach** otwórz kartę, wybierz **Pokaż znajomemu**, wskaż osobę i potwierdź podgląd. Znajomy znajdzie wynik w zakładce **Znajomi** pod przyciskiem **Karty znajomego**. Możesz udostępnić do ośmiu kart jednej osobie, aktualizować je lub wycofać.
 
 ### Dostęp do profilu
@@ -53,15 +58,15 @@ Zakładka **Znajomi** porównuje twój najlepszy wynik z ukończonymi wyprawami,
 1. Otwórz swój profil na urządzeniu z zapisem. Jeśli postać należy do gościa, skopiuj ją przez **Postacie → Przypisz postać gościa**.
 2. Poczekaj na **Zapis w chmurze**. Po kliknięciu statusu możesz także wybrać **Synchronizuj teraz**.
 3. Na drugim urządzeniu włącz internet i wybierz **Zaloguj / Załóż profil → Zaloguj się**. Wpisz ten sam nick i hasło. Po pierwszym logowaniu urządzenie może otworzyć swój zapis także offline, jeśli ma dostęp do gry.
-4. Wybierz **Kontynuuj**, **Moje postacie** lub **Wróć do duetu**. Przy kolejnych zmianach urządzenia wystarczy poczekać na potwierdzenie synchronizacji. Jeśli gra była otwarta, kliknij powiadomienie o nowym zapisie.
+4. Wybierz **Kontynuuj**, **Moje postacie** lub **Kontynuuj online**. Przy kolejnych zmianach urządzenia wystarczy poczekać na potwierdzenie synchronizacji. Jeśli gra była otwarta, kliknij powiadomienie o nowym zapisie.
 
 **Wczytaj zapis** służy do ręcznego przywracania wyprawy z pliku. Jest przydatne dla gości, starszych zapisów i kopii awaryjnych. Przy zwykłej zmianie urządzenia wystarcza zalogowanie do zsynchronizowanego profilu.
 
-Pełne zapisy solo i duet na jednym ekranie synchronizują się automatycznie w ramach profilu. W grze online wróć do wspólnej wyprawy z listy znajomych. Tryb gościa zapisuje się na urządzeniu. Udostępniane karty nadal nie zawierają odpowiedzi ani pełnego zapisu.
+Nowych kampanii w duecie nie można już zakładać. Zachowano obsługę wcześniejszych zapisów. Tryb gościa zapisuje się na urządzeniu. Udostępniane karty nadal nie zawierają odpowiedzi ani pełnego zapisu.
 
 Po grze offline wróć do sieci na urządzeniu, na którym grasz. Jeżeli oba urządzenia zmieniły tę samą wyprawę, możesz pobrać obie kopie przed wyborem wersji do kontynuacji.
 
-Zachowaj prywatny klucz profilu w bezpiecznym miejscu. Nie dodawaj go do repozytorium. W duecie online partner widzi imię, wygląd, wiek i wzrost postaci. Twoje opisy z kreatora pozostają na Twoim urządzeniu. Zachowaj je w osobnym pliku postaci JSON.
+Zachowaj prywatny klucz profilu w bezpiecznym miejscu. Nie dodawaj go do repozytorium. We wspólnym świecie inni gracze widzą pseudonim, imię i działania postaci. Twoje opisy z kreatora pozostają na Twoim urządzeniu. Zachowaj je w osobnym pliku postaci JSON.
 
 ## Twórzmy grę razem
 
