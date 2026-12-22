@@ -4,7 +4,11 @@
 
 Fanowski projekt **Secret Passage Studio**. Kampania fabularna i wspólny świat, dostępne po polsku, angielsku, koreańsku i japońsku. W stu decyzjach poprowadzisz własnego bohatera przez Japonię roku 1884.
 
-[Pobierz wersję 22.1.1 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.1.1)
+[Pobierz wersję 22.2.0 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.2.0)
+
+## Szybsze wyprawy w 22.2
+
+Zajęcia zajmują 5–18 sekund. W trakcie pracy lub drogi otwórz **Meldunki Korpusu** i na podstawie zeznań wybierz właściwą trasę. W zakładce **Zajęcia → Służba w terenie** znajdziesz też zioła, sidła, naprawę pancerza i pogłoski. Po rozkazie kolejne zlecenie pojawia się po 15–35 sekundach aktywnej służby poza walką. Awanse wymagają więcej ukończonych zleceń. Sprawdź wymagania w aktach.
 
 ## Jak zacząć
 
@@ -17,7 +21,7 @@ Wybierz **Zacznij grę**. Przy zapisanej kampanii przejdź do **Nowa gra**.
 
 Wybierz **Karta i eksport**, by obejrzeć i pobrać kartę A4, jej wersję PNG lub postać na przezroczystym tle. Własny plik postaci JSON zachowuje wygląd i opisy. Aby przenieść całą wyprawę z odpowiedziami, skorzystaj z zapisu gry albo z synchronizacji profilu. Postacie z poprzednich wersji otwierają się w klasycznym kreatorze. Możesz przejść do nowej pracowni i wrócić do poprzedniego wyglądu.
 
-Używaj wersji 22.1.1 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
+Używaj wersji 22.2.0 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
 
 ## Wspólny świat
 
