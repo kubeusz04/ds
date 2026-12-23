@@ -4,7 +4,13 @@
 
 Fanowski projekt **Secret Passage Studio**. Kampania fabularna i wspólny świat, dostępne po polsku, angielsku, koreańsku i japońsku. W stu decyzjach poprowadzisz własnego bohatera przez Japonię roku 1884.
 
-[Pobierz wersję 22.2.0 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.2.0)
+[Pobierz wersję 22.2.2 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.2.2)
+
+## Walka w 22.2.2
+
+W **Sparingu** możesz bez ryzyka przejść samouczek na pełnoekranowej planszy. Dotknij pola, żeby sprawdzić koszt ruchu, i dotknij ponownie, żeby ruszyć. Wybierz na sylwetce demona jedną z ośmiu stref i zdecyduj, czy wykonać cięcie, technikę oddechu czy próbę ścięcia.
+
+Ruch łowców, szarże demonów, kontry i uniki mają teraz krótkie animacje. Każdy z 14 oddechów ma własny motyw. Możesz działać w trakcie animacji. Gra respektuje systemowe ograniczenie ruchu.
 
 ## Szybsze wyprawy w 22.2
 
@@ -21,7 +27,7 @@ Wybierz **Zacznij grę**. Przy zapisanej kampanii przejdź do **Nowa gra**.
 
 Wybierz **Karta i eksport**, by obejrzeć i pobrać kartę A4, jej wersję PNG lub postać na przezroczystym tle. Własny plik postaci JSON zachowuje wygląd i opisy. Aby przenieść całą wyprawę z odpowiedziami, skorzystaj z zapisu gry albo z synchronizacji profilu. Postacie z poprzednich wersji otwierają się w klasycznym kreatorze. Możesz przejść do nowej pracowni i wrócić do poprzedniego wyglądu.
 
-Używaj wersji 22.2.0 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
+Używaj wersji 22.2.2 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
 
 ## Wspólny świat
 
