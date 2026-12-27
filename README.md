@@ -4,9 +4,19 @@
 
 Fanowski projekt **Secret Passage Studio**. Kampania fabularna i wspólny świat, dostępne po polsku, angielsku, koreańsku i japońsku. W stu decyzjach poprowadzisz własnego bohatera przez Japonię roku 1884.
 
-[Pobierz wersję 22.2.4 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.2.4)
+[Pobierz wersję 22.3.0 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.3.0)
 
-## Demony w 22.2.4
+## Plan obrony w 22.3.0
+
+Czerwone liczby na planszy pokazują kolejne kroki demona, jeśli zakończysz turę teraz. Dotknij sąsiedniego pola, aby porównać ryzyko trafienia po kroku, po uniku i bez ruchu. Prognoza zmienia się po wydaniu PA i po działaniach drużyny. Dotknij wskaźnika ryzyka lub otwórz **Obronę**, żeby zaplanować manewr. Każdy łowca może użyć jednego manewru na rundę.
+
+- **Przechwyć · 4 PA** — pilnuj sąsiedniego pola. Gdy demon wejdzie na nie w trakcie pościgu, ciężkiego ataku lub polowania na cywila, przerwiesz atak i odsłonisz demona na kolejną rundę. Ruch łowcy anuluje czatowanie. Potem potrzebujesz rundy przerwy.
+- **Odepchnij · 4 PA i 8 obserwacji** — wepchnij sąsiedniego demona w sidła lub glicynię. Zderzenie z murem, drzewem albo bramą uszkadza pancerz o 20 punktów i odsłania przeciwnika.
+- **Sprowokuj · 3 PA** — z maksymalnie trzech pól przejmij pościg za innym łowcą albo uratuj cywila. Demon ruszy za tobą i zaatakuje tułów. Drużyna może go sprowokować raz na rundę.
+
+Gdy demon szykuje Krwawą Sztukę, zgromadź co najmniej 8 punktów obserwacji i traf go w oczy. Zużyjesz 8 punktów i zmienisz Sztukę w zwykły pościg. Samo wyjście poza zasięg ciosu nie chroni przed efektami Sztuki. Przy ciężkim ciosie zejdź z oznaczonego pola, aby wykorzystać odsłonięcie przeciwnika w kolejnej rundzie.
+
+## Odmiany demonów
 
 Osiem odmian demona można spotkać z sześcioma różnymi taktykami. W zakładce **Ostrze** rozwiń **Rozpoznanie** pod sylwetką. Sprawdź, co wzmacnia przeciwnika, jak wybiera cel i jakich Krwawych Sztuk może użyć. Pasek nad planszą pokazuje zamiar na najbliższą turę.
 
@@ -33,7 +43,7 @@ Wybierz **Zacznij grę**. Przy zapisanej kampanii przejdź do **Nowa gra**.
 
 Wybierz **Karta i eksport**, by obejrzeć i pobrać kartę A4, jej wersję PNG lub postać na przezroczystym tle. Własny plik postaci JSON zachowuje wygląd i opisy. Aby przenieść całą wyprawę z odpowiedziami, skorzystaj z zapisu gry albo z synchronizacji profilu. Postacie z poprzednich wersji otwierają się w klasycznym kreatorze. Możesz przejść do nowej pracowni i wrócić do poprzedniego wyglądu.
 
-Używaj wersji 22.2.4 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
+Używaj wersji 22.3.0 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
 
 ## Wspólny świat
 
