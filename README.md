@@ -1,10 +1,20 @@
 # Kroniki Meiji · Droga do Hashiry
 
-[Zagraj w przeglądarce](https://kubeusz04.github.io/ds/)
+[Zagraj na GitHub Pages](https://kubeusz04.github.io/ds/?v=22.4.0) · [Zagraj na Heroku](https://websitegift-2df82156633c.herokuapp.com/?v=22.4.0) · [Pobierz APK 22.4.0 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.4.0)
 
-Fanowski projekt **Secret Passage Studio**. Kampania fabularna i wspólny świat, dostępne po polsku, angielsku, koreańsku i japońsku. W stu decyzjach poprowadzisz własnego bohatera przez Japonię roku 1884.
+Fanowski projekt **Secret Passage Studio**. Kampania fabularna i wspólny świat są dostępne po polsku, angielsku, koreańsku i japońsku.
 
-[Pobierz wersję 22.3.0 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.3.0)
+## Siódma miska · 22.4.0
+
+Zima 1884 roku. W księdze zajazdu widzisz własne pismo. „Weszło sześć osób”. Ktoś dopisał „wszyscy”. Z kuchni wraca siódma miska, a chłopiec przy piecu pyta o swoją siostrę.
+
+Wybierz **Zacznij grę → Tryb standardowy**. Jeśli masz już wyprawę, wybierz **Nowa gra → Tryb standardowy**. Wcześniejsze kampanie i zapisane duety zachowują swoje reguły. Możesz do nich wrócić przez **Moje postacie** lub wczytać zapis z pliku.
+
+- **Oglądaj i porównuj.** Odwróć miski, sprawdź żetony, odtwórz rytm, zestaw dwa ślady w zakładce **Tropy**. Do rozwiązania zagadek wystarczą obraz i tekst. Czytanie nie zużywa ruchu.
+- **Sprawdzaj plan.** Przez 100 scen rozstawiasz straż, sterujesz wodą w młynie, ustawiasz lampy i ćwiczysz z młodszym patrolem. W trudniejszych scenach możesz cofnąć ostatni ruch, zanim wybierzesz **Wydaj rozkazy**.
+- **Zobacz, kto wrócił.** Po pięciu okresach służby czekają cztery możliwe zakończenia o świcie. Wyprawa może też zakończyć się wcześniej. W dzienniku i mandze PDF znajdziesz ślady własnych decyzji.
+
+Gra zapisuje również rozkazy w trakcie układania planu. Kopię pobierzesz przez **Zapis**. Na Androidzie zainstaluj aktualizację na dotychczasowej aplikacji, żeby zachować miejscowe zapisy.
 
 ## Plan obrony w 22.3.0
 
@@ -36,14 +46,14 @@ Zajęcia zajmują 5–18 sekund. W trakcie pracy lub drogi otwórz **Meldunki Ko
 
 Wybierz **Zacznij grę**. Przy zapisanej kampanii przejdź do **Nowa gra**.
 
-- **Standard Mode** — przejdź 100 decyzji i zbuduj przewagę treningiem oraz wyborami. Jeśli przeżyjesz, po finale gra automatycznie przeniesie cię do multiplayera z wypracowaną rangą, maksymalnie Hinoto. Gość musi się zalogować lub założyć profil. Śmierć blokuje przejście, nawet jeśli dokończysz prognozę.
+- **Tryb standardowy** — jeśli przeżyjesz finał „Siódmej miski”, dokończ meldunek i w epilogu wybierz **Wejdź do świata**. Zachowasz wypracowaną rangę do Hinoto włącznie. Możesz grać lokalnie albo zalogować się do multiplayera. Porównanie innych rozkazów po wcześniejszym zakończeniu nie zmienia losu postaci.
 - **Skip the Plot** — po zalogowaniu i stworzeniu postaci trafiasz prosto do multiplayera. Rozpoczynasz od Mizunoto z zerowym doświadczeniem i reputacją, 16 cechami po 15/100 oraz pierwszą formą Oddechu Wody na 10/100. Ćwicz ostatnią formę do 50, by poznać kolejną. Odpocznij przed patrolem.
 
 **Kreator.** Dobierz rysy twarzy, fryzurę, strój, broń i tło. Kliknij kłódkę, by zachować ulubione elementy podczas losowania. W zakładce **Bohater** możesz wpisać historię, cechy i umiejętności. O wyniku w grze decydują wybory podczas wyprawy. Wygląd i własne opisy nie dodają punktów.
 
 Wybierz **Karta i eksport**, by obejrzeć i pobrać kartę A4, jej wersję PNG lub postać na przezroczystym tle. Własny plik postaci JSON zachowuje wygląd i opisy. Aby przenieść całą wyprawę z odpowiedziami, skorzystaj z zapisu gry albo z synchronizacji profilu. Postacie z poprzednich wersji otwierają się w klasycznym kreatorze. Możesz przejść do nowej pracowni i wrócić do poprzedniego wyglądu.
 
-Używaj wersji 22.3.0 lub nowszej na obu urządzeniach. Starsze wydania mogą nie rozpoznać hasła i nowych warstw portretu.
+Do przenoszenia „Siódmej miski” między urządzeniami używaj na obu wersji 22.4.0 lub nowszej. Starsze wydania nie obsługują nowych scen.
 
 ## Wspólny świat
 
@@ -77,7 +87,7 @@ Ranking **Ogólny** można przeglądać także jako gość. Aby do niego dołąc
 
 Każdy profil ma jedno miejsce. Decydują kolejno ranga, liczba pokonanych demonów i liczba odpowiedzi. Identyczne wyniki zajmują to samo miejsce. Gracze zobaczą też nick i tryb gry. Imię bohatera, odpowiedzi i zapis zostają prywatne. Możesz zaktualizować swój rekord lub wycofać go bez utraty zapisu.
 
-Zakładka **Znajomi** porównuje twój najlepszy wynik z ukończonymi wyprawami, które znajomi ci udostępnili. Udostępnienie karty znajomemu nie publikuje jej w rankingu ogólnym. Gra sprawdza podpis profilu pod publicznym wpisem. Serwer nie weryfikuje przebiegu wypraw.
+Zakładka **Znajomi** porównuje twój najlepszy wynik z ukończonymi wyprawami, które znajomi ci udostępnili. Udostępnienie karty znajomemu nie publikuje jej w rankingu ogólnym. Ranking sprawdza podpis profilu pod publicznym wpisem. Przy wejściu do wspólnego świata serwer osobno odtwarza przebieg wyprawy z zapisu.
 
 ## Kontynuacja na innym urządzeniu
 
