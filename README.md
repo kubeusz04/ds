@@ -1,20 +1,24 @@
-# Kroniki Meiji · Droga do Hashiry
+# Kroniki Meiji · Głosy spod śniegu
 
-[Zagraj na GitHub Pages](https://kubeusz04.github.io/ds/?v=22.4.0) · [Zagraj na Heroku](https://websitegift-2df82156633c.herokuapp.com/?v=22.4.0) · [Pobierz APK 22.4.0 na Androida · 40 MB](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.4.0)
+**22.6.0** · Secret Passage Studio
 
-Fanowski projekt **Secret Passage Studio**. Kampania fabularna i wspólny świat są dostępne po polsku, angielsku, koreańsku i japońsku.
+[Graj na GitHub Pages](https://kubeusz04.github.io/ds/?v=22.6.0) · [Graj na Heroku](https://websitegift-2df82156633c.herokuapp.com/?v=22.6.0) · [Pobierz APK na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.6.0)
 
-## Siódma miska · 22.4.0
+W grudniu 1884 roku cieśla z doliny Kiso bierze do naprawy wóz wędrownego teatru. Jego syn słyszy pod sceną coś, czego nie powinno tam być. Jeszcze tej samej nocy zmarły sąsiad odzywa się do niego z kuchni.
 
-Zima 1884 roku. W księdze zajazdu widzisz własne pismo. „Weszło sześć osób”. Ktoś dopisał „wszyscy”. Z kuchni wraca siódma miska, a chłopiec przy piecu pyta o swoją siostrę.
+## Jak rozpocząć opowieść
 
-Wybierz **Zacznij grę → Tryb standardowy**. Jeśli masz już wyprawę, wybierz **Nowa gra → Tryb standardowy**. Wcześniejsze kampanie i zapisane duety zachowują swoje reguły. Możesz do nich wrócić przez **Moje postacie** lub wczytać zapis z pliku.
+Wybierz język polski, angielski, japoński lub koreański i naciśnij **Zacznij opowieść**. W domu Kajich możesz stanąć do walki, uciec albo przyjąć krew demona. Na schodach Naoto może też zginąć. Wtedy jego historia się kończy.
 
-- **Oglądaj i porównuj.** Odwróć miski, sprawdź żetony, odtwórz rytm, zestaw dwa ślady w zakładce **Tropy**. Do rozwiązania zagadek wystarczą obraz i tekst. Czytanie nie zużywa ruchu.
-- **Sprawdzaj plan.** Przez 100 scen rozstawiasz straż, sterujesz wodą w młynie, ustawiasz lampy i ćwiczysz z młodszym patrolem. W trudniejszych scenach możesz cofnąć ostatni ruch, zanim wybierzesz **Wydaj rozkazy**.
-- **Zobacz, kto wrócił.** Po pięciu okresach służby czekają cztery możliwe zakończenia o świcie. Wyprawa może też zakończyć się wcześniej. W dzienniku i mandze PDF znajdziesz ślady własnych decyzji.
+- **Rozdziały** pozwalają wrócić do wcześniejszej sceny, przejść do bieżącej decyzji lub zacząć wybraną drogę od nowa.
+- **Rozdroże** prowadzi do wyboru w domu Kajich. Zachowuje decyzje na pozostałych drogach.
+- **Aa** zmienia rozmiar pisma.
 
-Gra zapisuje również rozkazy w trakcie układania planu. Kopię pobierzesz przez **Zapis**. Na Androidzie zainstaluj aktualizację na dotychczasowej aplikacji, żeby zachować miejscowe zapisy.
+## Po zakończeniu historii
+
+Jeśli Naoto przeżył, wybierz **Wejdź do świata**, aby dalej grać nim solo lub z innymi graczami. Od przebiegu historii zależy, z czym rozpocznie służbę. Po przemianie Naoto służy pod przybranym imieniem. Planuj podróże z uwzględnieniem światła dnia i pilnuj głodu podczas odpoczynku.
+
+Gra zapisuje miejsce lektury i wybory na urządzeniu, osobno dla każdego profilu. Każda z dwóch stron i aplikacja na Androidzie mają własną pamięć lokalną.
 
 ## Plan obrony w 22.3.0
 
@@ -42,18 +46,15 @@ W **Sparingu** możesz bez ryzyka przejść samouczek na pełnoekranowej planszy
 
 Zajęcia zajmują 5–18 sekund. W trakcie pracy lub drogi otwórz **Meldunki Korpusu** i na podstawie zeznań wybierz właściwą trasę. W zakładce **Zajęcia → Służba w terenie** znajdziesz też zioła, sidła, naprawę pancerza i pogłoski. Po rozkazie kolejne zlecenie pojawia się po 15–35 sekundach aktywnej służby poza walką. Awanse wymagają więcej ukończonych zleceń. Sprawdź wymagania w aktach.
 
-## Jak zacząć
+## Pozostałe tryby
 
-Wybierz **Zacznij grę**. Przy zapisanej kampanii przejdź do **Nowa gra**.
+Na ekranie tytułowym wybierz **Wybierz tryb gry** lub **Sparing**.
 
-- **Tryb standardowy** — jeśli przeżyjesz finał „Siódmej miski”, dokończ meldunek i w epilogu wybierz **Wejdź do świata**. Zachowasz wypracowaną rangę do Hinoto włącznie. Możesz grać lokalnie albo zalogować się do multiplayera. Porównanie innych rozkazów po wcześniejszym zakończeniu nie zmienia losu postaci.
 - **Skip the Plot** — po zalogowaniu i stworzeniu postaci trafiasz prosto do multiplayera. Rozpoczynasz od Mizunoto z zerowym doświadczeniem i reputacją, 16 cechami po 15/100 oraz pierwszą formą Oddechu Wody na 10/100. Ćwicz ostatnią formę do 50, by poznać kolejną. Odpocznij przed patrolem.
 
 **Kreator.** Dobierz rysy twarzy, fryzurę, strój, broń i tło. Kliknij kłódkę, by zachować ulubione elementy podczas losowania. W zakładce **Bohater** możesz wpisać historię, cechy i umiejętności. O wyniku w grze decydują wybory podczas wyprawy. Wygląd i własne opisy nie dodają punktów.
 
 Wybierz **Karta i eksport**, by obejrzeć i pobrać kartę A4, jej wersję PNG lub postać na przezroczystym tle. Własny plik postaci JSON zachowuje wygląd i opisy. Aby przenieść całą wyprawę z odpowiedziami, skorzystaj z zapisu gry albo z synchronizacji profilu. Postacie z poprzednich wersji otwierają się w klasycznym kreatorze. Możesz przejść do nowej pracowni i wrócić do poprzedniego wyglądu.
-
-Do przenoszenia „Siódmej miski” między urządzeniami używaj na obu wersji 22.4.0 lub nowszej. Starsze wydania nie obsługują nowych scen.
 
 ## Wspólny świat
 
