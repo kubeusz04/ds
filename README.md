@@ -1,8 +1,8 @@
 # Kroniki Meiji · Głosy spod śniegu
 
-**22.6.0** · Secret Passage Studio
+**22.7.0** · Secret Passage Studio
 
-[Graj na GitHub Pages](https://kubeusz04.github.io/ds/?v=22.6.0) · [Graj na Heroku](https://websitegift-2df82156633c.herokuapp.com/?v=22.6.0) · [Pobierz APK na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.6.0)
+[Graj na GitHub Pages](https://kubeusz04.github.io/ds/?v=22.7.0) · [Graj na Heroku](https://websitegift-2df82156633c.herokuapp.com/?v=22.7.0) · [Pobierz APK na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.7.0)
 
 W grudniu 1884 roku cieśla z doliny Kiso bierze do naprawy wóz wędrownego teatru. Jego syn słyszy pod sceną coś, czego nie powinno tam być. Jeszcze tej samej nocy zmarły sąsiad odzywa się do niego z kuchni.
 
@@ -50,7 +50,14 @@ Zajęcia zajmują 5–18 sekund. W trakcie pracy lub drogi otwórz **Meldunki Ko
 
 Na ekranie tytułowym wybierz **Wybierz tryb gry** lub **Sparing**.
 
-- **Skip the Plot** — po zalogowaniu i stworzeniu postaci trafiasz prosto do multiplayera. Rozpoczynasz od Mizunoto z zerowym doświadczeniem i reputacją, 16 cechami po 15/100 oraz pierwszą formą Oddechu Wody na 10/100. Ćwicz ostatnią formę do 50, by poznać kolejną. Odpocznij przed patrolem.
+- **Drugi dzwonek** — 25 decyzji podczas eskorty leków. Zaczynasz co najmniej jako Kanoto, z dwiema formami. Od 32 punktów oceny otrzymujesz Kanoe, od 41 Tsuchinoto. Każdy wybór wzmacnia dwie cechy. Postęp przed stworzeniem postaci zapisuje się na tym urządzeniu osobno dla każdego profilu. Do gry online zaloguj się przed rozpoczęciem.
+- **Skip the Plot** — po zalogowaniu i stworzeniu postaci trafiasz do multiplayera jako Mizunoto z zerowym doświadczeniem, jedną formą i najniższym zakresem cech.
+
+## Los łowcy
+
+Przy przyjęciu nowej postaci do służby gra jednorazowo losuje 16 cech, oddech, modyfikator opanowania form, pieniądze i szybkość kruka. Odkrywaj wyniki po kolei albo wszystkie naraz. Zajrzyj do akt, aby wrócić do początkowych wyników. Odświeżenie strony i ponowne połączenie z tym samym światem zachowują wyniki.
+
+Każda cecha otrzymuje osobny rzut od 1 do 12. Po „Głosach spod śniegu” osiąga 46–80, z wyjątkiem fabularnego urazu słuchu. W „Drugim dzwonku” zakres wynosi 28–45, a w Skip the Plot 12–23. Oddech jest losowany z 12 szkół z uwzględnieniem cech. Słońce i Księżyc pozostają specjalnymi ścieżkami w świecie gry. Doprowadź ostatnią znaną formę do 50 podczas treningu, aby poznać kolejną w swojej szkole.
 
 **Kreator.** Dobierz rysy twarzy, fryzurę, strój, broń i tło. Kliknij kłódkę, by zachować ulubione elementy podczas losowania. W zakładce **Bohater** możesz wpisać historię, cechy i umiejętności. O wyniku w grze decydują wybory podczas wyprawy. Wygląd i własne opisy nie dodają punktów.
 
