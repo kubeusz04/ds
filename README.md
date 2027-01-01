@@ -1,8 +1,8 @@
 # Kroniki Meiji · Głosy spod śniegu
 
-**22.7.0** · Secret Passage Studio
+**22.7.1** · Secret Passage Studio
 
-[Graj na GitHub Pages](https://kubeusz04.github.io/ds/?v=22.7.0) · [Graj na Heroku](https://websitegift-2df82156633c.herokuapp.com/?v=22.7.0) · [Pobierz APK na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.7.0)
+[Graj na GitHub Pages](https://kubeusz04.github.io/ds/?v=22.7.1) · [Graj na Heroku](https://websitegift-2df82156633c.herokuapp.com/?v=22.7.1) · [Pobierz APK na Androida](https://kubeusz04.github.io/ds/Kroniki-Meiji-v22.apk?v=22.7.1)
 
 W grudniu 1884 roku cieśla z doliny Kiso bierze do naprawy wóz wędrownego teatru. Jego syn słyszy pod sceną coś, czego nie powinno tam być. Jeszcze tej samej nocy zmarły sąsiad odzywa się do niego z kuchni.
 
@@ -52,6 +52,10 @@ Na ekranie tytułowym wybierz **Wybierz tryb gry** lub **Sparing**.
 
 - **Drugi dzwonek** — 25 decyzji podczas eskorty leków. Zaczynasz co najmniej jako Kanoto, z dwiema formami. Od 32 punktów oceny otrzymujesz Kanoe, od 41 Tsuchinoto. Każdy wybór wzmacnia dwie cechy. Postęp przed stworzeniem postaci zapisuje się na tym urządzeniu osobno dla każdego profilu. Do gry online zaloguj się przed rozpoczęciem.
 - **Skip the Plot** — po zalogowaniu i stworzeniu postaci trafiasz do multiplayera jako Mizunoto z zerowym doświadczeniem, jedną formą i najniższym zakresem cech.
+
+## Animacje rzutów w 22.7.1
+
+Rzuć kością dla pojedynczej cechy lub odsłoń pozostałe wyniki razem. Finał losowania oddechu pokazuje portret łowcy i emblemat szkoły. Możesz pominąć pokaz przyciskiem lub klawiszem Esc. Powtórka oddechu odtwarza zapisany wynik. Gra uwzględnia systemowe ograniczenie animacji.
 
 ## Los łowcy
 
